@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from robotic_arm_msgs/action/MoveToPosition.action
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/JointState.idl"
+
+module robotic_arm_msgs {
+  module action {
+    struct MoveToPosition_Goal {
+      sensor_msgs::msg::JointState goal_pose;
+    };
+    struct MoveToPosition_Result {
+      boolean result;
+    };
+    struct MoveToPosition_Feedback {
+      sensor_msgs::msg::JointState feedback;
+    };
+  };
+};

@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robotic_arm_msgs/action/detail/move_to_named_position__type_support_c.cpp.o"
+  "CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robotic_arm_msgs/action/detail/move_to_named_position__type_support_c.cpp.o.d"
+  "CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robotic_arm_msgs/action/detail/move_to_position__type_support_c.cpp.o"
+  "CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robotic_arm_msgs/action/detail/move_to_position__type_support_c.cpp.o.d"
+  "CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/clear_json_position_data__type_support_c.cpp.o"
+  "CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/clear_json_position_data__type_support_c.cpp.o.d"
+  "CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/edit_validated_positions__type_support_c.cpp.o"
+  "CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/edit_validated_positions__type_support_c.cpp.o.d"
+  "CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/validate_position__type_support_c.cpp.o"
+  "CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/validate_position__type_support_c.cpp.o.d"
+  "librobotic_arm_msgs__rosidl_typesupport_fastrtps_c.pdb"
+  "librobotic_arm_msgs__rosidl_typesupport_fastrtps_c.so"
+  "rosidl_typesupport_fastrtps_c/robotic_arm_msgs/action/detail/move_to_named_position__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/robotic_arm_msgs/action/detail/move_to_named_position__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/robotic_arm_msgs/action/detail/move_to_position__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/robotic_arm_msgs/action/detail/move_to_position__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/clear_json_position_data__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/clear_json_position_data__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/edit_validated_positions__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/edit_validated_positions__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/validate_position__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/robotic_arm_msgs/srv/detail/validate_position__type_support_c.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/robotic_arm_msgs__rosidl_typesupport_fastrtps_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

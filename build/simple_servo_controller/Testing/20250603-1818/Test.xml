@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20250603-1818-Experimental"
+	Name="shourya-srivastava-Ubuntu"
+	Generator="ctest-3.28.3"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="13.3.0"
+	OSName="Linux"
+	Hostname="shourya-srivastava-Ubuntu"
+	OSRelease="6.11.0-25-generic"
+	OSVersion="#25~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Apr 15 17:20:50 UTC 2"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="78"
+	ProcessorCacheSize="3072"
+	NumberOfLogicalCPU="4"
+	NumberOfPhysicalCPU="2"
+	TotalVirtualMemory="4095"
+	TotalPhysicalMemory="7861"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="1699.99"
+	>
+	<Testing>
+		<StartDateTime>Jun 03 23:48 IST</StartDateTime>
+		<StartTestTime>1748974709</StartTestTime>
+		<TestList>
+			<Test>./test_load_simple_servo_controller</Test>
+			<Test>./cppcheck</Test>
+			<Test>./lint_cmake</Test>
+			<Test>./uncrustify</Test>
+			<Test>./xmllint</Test>
+		</TestList>
+		<Test Status="failed">
+			<Name>test_load_simple_servo_controller</Name>
+			<Path>.</Path>
+			<FullName>./test_load_simple_servo_controller</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_cmake_gmock/test_load_simple_servo_controller.txt" "--command" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_load_simple_servo_controller" "--gtest_output=xml:/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="text/string" name="Exit Code">
+					<Value>Failed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Exit Value">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.8558</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_cmake_gmock/test_load_simple_servo_controller.txt" "--command" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_load_simple_servo_controller" "--gtest_output=xml:/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller':
+ - /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_load_simple_servo_controller --gtest_output=xml:/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml
+Running main() from gmock_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TestLoadSimpleServoController
+[ RUN      ] TestLoadSimpleServoController.load_controller
+[INFO] [1748974710.209711880] [test_controller_manager]: Using Steady (Monotonic) clock for triggering controller manager cycles.
+[INFO] [1748974710.219986549] [test_controller_manager]: Loading hardware 'TestActuatorHardware' 
+[ERROR] [1748974710.220144478] [test_controller_manager]: Caught exception of type : N9pluginlib20LibraryLoadExceptionE while loading hardware: According to the loaded plugin descriptions the class test_actuator with base class type hardware_interface::ActuatorInterface does not exist. Declared types are 
+[INFO] [1748974710.234566146] [test_controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[INFO] [1748974710.241007715] [test_controller_manager]: Loading controller 'test_simple_servo_controller'
+[ERROR] [1748974710.241281947] [test_controller_manager]: Loader for controller 'test_simple_servo_controller' (type 'SimpleServoController/ServoController') not found.
+[INFO] [1748974710.241436108] [test_controller_manager]: Available classes:
+[INFO] [1748974710.241529925] [test_controller_manager]:   effort_controllers/GripperActionController
+[INFO] [1748974710.241664723] [test_controller_manager]:   effort_controllers/JointGroupEffortController
+[INFO] [1748974710.241727120] [test_controller_manager]:   forward_command_controller/ForwardCommandController
+[INFO] [1748974710.241778705] [test_controller_manager]:   forward_command_controller/MultiInterfaceForwardCommandController
+[INFO] [1748974710.241835337] [test_controller_manager]:   gpio_controllers/GpioCommandController
+[INFO] [1748974710.241890582] [test_controller_manager]:   gps_sensor_broadcaster/GPSSensorBroadcaster
+[INFO] [1748974710.241949286] [test_controller_manager]:   imu_sensor_broadcaster/IMUSensorBroadcaster
+[INFO] [1748974710.242029648] [test_controller_manager]:   joint_state_broadcaster/JointStateBroadcaster
+[INFO] [1748974710.242088333] [test_controller_manager]:   joint_trajectory_controller/JointTrajectoryController
+[INFO] [1748974710.242155507] [test_controller_manager]:   parallel_gripper_action_controller/GripperActionController
+[INFO] [1748974710.242173523] [test_controller_manager]:   pose_broadcaster/PoseBroadcaster
+[INFO] [1748974710.242185465] [test_controller_manager]:   position_controllers/GripperActionController
+[INFO] [1748974710.242197373] [test_controller_manager]:   position_controllers/JointGroupPositionController
+[INFO] [1748974710.242208914] [test_controller_manager]:   range_sensor_broadcaster/RangeSensorBroadcaster
+[INFO] [1748974710.242221316] [test_controller_manager]:   simple_servo_controller/ServoController
+[INFO] [1748974710.242233092] [test_controller_manager]:   tricycle_controller/TricycleController
+[INFO] [1748974710.242244691] [test_controller_manager]:   velocity_controllers/JointGroupVelocityController
+[INFO] [1748974710.242265642] [test_controller_manager]:   ackermann_steering_controller/AckermannSteeringController
+[INFO] [1748974710.242277864] [test_controller_manager]:   admittance_controller/AdmittanceController
+[INFO] [1748974710.242289444] [test_controller_manager]:   bicycle_steering_controller/BicycleSteeringController
+[INFO] [1748974710.242301134] [test_controller_manager]:   diff_drive_controller/DiffDriveController
+[INFO] [1748974710.242329484] [test_controller_manager]:   force_torque_sensor_broadcaster/ForceTorqueSensorBroadcaster
+[INFO] [1748974710.242342143] [test_controller_manager]:   mecanum_drive_controller/MecanumDriveController
+[INFO] [1748974710.242353939] [test_controller_manager]:   pid_controller/PidController
+[INFO] [1748974710.242366602] [test_controller_manager]:   tricycle_steering_controller/TricycleSteeringController
+/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/test/test_load_SimpleServoController.cpp:35: Failure
+Expected: (cm.load_controller( "test_simple_servo_controller", "SimpleServoController/ServoController")) != (nullptr), actual: (nullptr) vs (nullptr)
+
+[INFO] [1748974710.243610163] [test_controller_manager.pal_statistics]: Async messages lost 0
+[INFO] [1748974710.243681487] [test_controller_manager.pal_statistics]: publish_async_failures_ 0
+[  FAILED  ] TestLoadSimpleServoController.load_controller (257 ms)
+[----------] 1 test from TestLoadSimpleServoController (257 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (257 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestLoadSimpleServoController.load_controller
+
+ 1 FAILED TEST
+-- run_test.py: return code 1
+-- run_test.py: inject classname prefix into gtest result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml'
+-- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>gmock</Label>
+			</Labels>
+		</Test>
+		<Test Status="passed">
+			<Name>cppcheck</Name>
+			<Path>.</Path>
+			<FullName>./cppcheck</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/cppcheck.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/jazzy/bin/ament_cppcheck" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/cppcheck.xunit.xml" "--include_dirs" "/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/include"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>1.31392</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/cppcheck.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/jazzy/bin/ament_cppcheck" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/cppcheck.xunit.xml" "--include_dirs" "/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/include"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller':
+ - /opt/ros/jazzy/bin/ament_cppcheck --xunit-file /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/cppcheck.xunit.xml --include_dirs /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/include
+cppcheck 2.13.0 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/cppcheck.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>cppcheck</Label>
+				<Label>linter</Label>
+			</Labels>
+		</Test>
+		<Test Status="passed">
+			<Name>lint_cmake</Name>
+			<Path>.</Path>
+			<FullName>./lint_cmake</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/lint_cmake.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/jazzy/bin/ament_lint_cmake" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/lint_cmake.xunit.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.959338</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/lint_cmake.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/jazzy/bin/ament_lint_cmake" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/lint_cmake.xunit.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller':
+ - /opt/ros/jazzy/bin/ament_lint_cmake --xunit-file /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/lint_cmake.xunit.xml
+
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/lint_cmake.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>lint_cmake</Label>
+				<Label>linter</Label>
+			</Labels>
+		</Test>
+		<Test Status="failed">
+			<Name>uncrustify</Name>
+			<Path>.</Path>
+			<FullName>./uncrustify</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/jazzy/bin/ament_uncrustify" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="text/string" name="Exit Code">
+					<Value>Failed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Exit Value">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>1.06034</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/jazzy/bin/ament_uncrustify" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller':
+ - /opt/ros/jazzy/bin/ament_uncrustify --xunit-file /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml
+Code style divergence in file 'include/simple_servo_controller/ServoController.hpp':
+
+--- include/simple_servo_controller/ServoController.hpp
++++ include/simple_servo_controller/ServoController.hpp.uncrustify
+@@ -9,8 +9,10 @@
+-namespace simple_servo_controller{
+-    class ServoController : public controller_interface::ControllerInterface
+-    {
+-        public:
+-            ServoController() : controller_interface::ControllerInterface() {}
+-            controller_interface::CallbackReturn on_init() override;
+-            controller_interface::InterfaceConfiguration command_interface_configuration() const override;
+-            controller_interface::InterfaceConfiguration state_interface_configuration() const override;
++namespace simple_servo_controller
++{
++class ServoController : public controller_interface::ControllerInterface
++{
++public:
++  ServoController()
++  : controller_interface::ControllerInterface() {}
++  controller_interface::CallbackReturn on_init() override;
++  controller_interface::InterfaceConfiguration command_interface_configuration() const override;
++  controller_interface::InterfaceConfiguration state_interface_configuration() const override;
+@@ -18,4 +20,9 @@
+-            controller_interface::CallbackReturn on_configure(const rclcpp_lifecycle::State&amp; privous_state) override;
+-            controller_interface::CallbackReturn on_activate(const rclcpp_lifecycle::State&amp; privous_state) override;
+-            controller_interface::CallbackReturn on_deactivate(const rclcpp_lifecycle::State&amp; privous_state) override;
+-            controller_interface::return_type update(const rclcpp::Time&amp; time, const rclcpp::Duration&amp; period) override;
++  controller_interface::CallbackReturn on_configure(
++    const rclcpp_lifecycle::State &amp; privous_state) override;
++  controller_interface::CallbackReturn on_activate(
++    const rclcpp_lifecycle::State &amp; privous_state) override;
++  controller_interface::CallbackReturn on_deactivate(
++    const rclcpp_lifecycle::State &amp; privous_state) override;
++  controller_interface::return_type update(
++    const rclcpp::Time &amp; time,
++    const rclcpp::Duration &amp; period) override;
+@@ -23,6 +30,6 @@
+-        private:
+-           string jointName;
+-           std::reference_wrapper&lt;hardware_interface::LoanedCommandInterface&gt; joint_pos_();
+-            
+-            
+-    };
++private:
++  string jointName;
++  std::reference_wrapper&lt;hardware_interface::LoanedCommandInterface&gt; joint_pos_();
++
++
++};
+
+Code style divergence in file 'src/ServoController.cpp':
+
+--- src/ServoController.cpp
++++ src/ServoController.cpp.uncrustify
+@@ -9,4 +9,5 @@
+-namespace simple_servo_controller{
+-    controller_interface::CallbackReturn ServoController::on_init()
+-    {
+-        controller_interface::ControllerInterface::on_init();
++namespace simple_servo_controller
++{
++controller_interface::CallbackReturn ServoController::on_init()
++{
++  controller_interface::ControllerInterface::on_init();
+@@ -14,2 +15,2 @@
+-        jointName = auto_declare&lt;std::string&gt;("joints", "servoJoint");
+-       return controller_interface::CallbackReturn::SUCCESS;
++  jointName = auto_declare&lt;std::string&gt;("joints", "servoJoint");
++  return controller_interface::CallbackReturn::SUCCESS;
+@@ -17,4 +18,5 @@
+-    controller_interface::CallbackReturn ServoController::on_configure(const rclcpp_lifecycle::State&amp; privous_state)
+-    {
+-        return controller_interface::CallbackReturn::SUCCESS;
+-    }
++controller_interface::CallbackReturn ServoController::on_configure(
++  const rclcpp_lifecycle::State &amp; privous_state)
++{
++  return controller_interface::CallbackReturn::SUCCESS;
++}
+@@ -22,4 +24,5 @@
+-    controller_interface::CallbackReturn ServoController::on_deactivate(const rclcpp_lifecycle::State&amp; previous_state)
+-    {
+-        return controller_interface::CallbackReturn::SUCCESS;
+-    }
++controller_interface::CallbackReturn ServoController::on_deactivate(
++  const rclcpp_lifecycle::State &amp; previous_state)
++{
++  return controller_interface::CallbackReturn::SUCCESS;
++}
+@@ -27,16 +30,18 @@
+-    controller_interface::CallbackReturn ServoController::on_activate(const rclcpp_lifecycle::State &amp;privous_state)
+-    {
+-        return controller_interface::CallbackReturn::SUCCESS;
+-    }
+-    controller_interface::InterfaceConfiguration ServoController::command_interface_configuration() const
+-    {
+-        controller_interface::InterfaceConfiguration conf;
+-        conf.type = controller_interface::interface_configuration_type::INDIVIDUAL;
+-        conf.names.reserve(1);
+-        conf.names.push_back(jointName + "/position");
+-        return conf;
+-    }
+-    controller_interface::InterfaceConfiguration ServoController::state_interface_configuration() const
+-    {
+-        return {};
+-    }
++controller_interface::CallbackReturn ServoController::on_activate(
++  const rclcpp_lifecycle::State &amp; privous_state)
++{
++  return controller_interface::CallbackReturn::SUCCESS;
++}
++controller_interface::InterfaceConfiguration ServoController::command_interface_configuration()
++const
++{
++  controller_interface::InterfaceConfiguration conf;
++  conf.type = controller_interface::interface_configuration_type::INDIVIDUAL;
++  conf.names.reserve(1);
++  conf.names.push_back(jointName + "/position");
++  return conf;
++}
++controller_interface::InterfaceConfiguration ServoController::state_interface_configuration() const
++{
++  return {};
++}
+@@ -45,4 +50,5 @@
+-    controller_interface::return_type ServoController::update(const rclcpp::Time&amp; time, const rclcpp::Duration&amp; period) 
+-    {
+-        for(double i = 0; i &lt; 180; i++)
+-        {
++controller_interface::return_type ServoController::update(
++  const rclcpp::Time &amp; time,
++  const rclcpp::Duration &amp; period)
++{
++  for(double i = 0; i &lt; 180; i++) {
+@@ -50,6 +56,5 @@
+-            joint_pos_().get().set_value(i);
+-            rclcpp::sleep_for(chrono::microseconds(200));
+-            RCLCPP_INFO(get_node()-&gt;get_logger(), "Current angle: %i", i);
+-        }   
+-        for(double i = 180; i &gt; 0; i--)
+-        {
++    joint_pos_().get().set_value(i);
++    rclcpp::sleep_for(chrono::microseconds(200));
++    RCLCPP_INFO(get_node()-&gt;get_logger(), "Current angle: %i", i);
++  }
++  for(double i = 180; i &gt; 0; i--) {
+@@ -57,5 +62,5 @@
+-            joint_pos_().get().set_value(i);
+-            rclcpp::sleep_for(chrono::microseconds(200));
+-            RCLCPP_INFO(get_node()-&gt;get_logger(), "Current angle: %i", i);
+-        }   
+-    }
++    joint_pos_().get().set_value(i);
++    rclcpp::sleep_for(chrono::microseconds(200));
++    RCLCPP_INFO(get_node()-&gt;get_logger(), "Current angle: %i", i);
++  }
++}
+@@ -64 +69,2 @@
+-PLUGINLIB_EXPORT_CLASS(simple_servo_controller::ServoController, controller_interface::ControllerInterface);
++PLUGINLIB_EXPORT_CLASS(simple_servo_controller::ServoController,
++  controller_interface::ControllerInterface);
+
+Code style divergence in file 'test/test_load_SimpleServoController.cpp':
+
+--- test/test_load_SimpleServoController.cpp
++++ test/test_load_SimpleServoController.cpp.uncrustify
+@@ -34 +34 @@
+- 
++
+@@ -41 +41 @@
+-}
++}
+
+3 files with code style divergence
+-- run_test.py: return code 1
+-- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>linter</Label>
+				<Label>uncrustify</Label>
+			</Labels>
+		</Test>
+		<Test Status="passed">
+			<Name>xmllint</Name>
+			<Path>.</Path>
+			<FullName>./xmllint</FullName>
+			<FullCommandLine>/usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/xmllint.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_xmllint/xmllint.txt" "--command" "/opt/ros/jazzy/bin/ament_xmllint" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/xmllint.xunit.xml"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>1.7705</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/xmllint.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_xmllint/xmllint.txt" "--command" "/opt/ros/jazzy/bin/ament_xmllint" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/xmllint.xunit.xml"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value>-- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller':
+ - /opt/ros/jazzy/bin/ament_xmllint --xunit-file /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/xmllint.xunit.xml
+File 'SimpleServoController.xml' is valid
+
+File 'package.xml' is valid
+
+No problems found
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/xmllint.xunit.xml'
+</Value>
+				</Measurement>
+			</Results>
+			<Labels>
+				<Label>linter</Label>
+				<Label>xmllint</Label>
+			</Labels>
+		</Test>
+		<EndDateTime>Jun 03 23:48 IST</EndDateTime>
+		<EndTestTime>1748974715</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

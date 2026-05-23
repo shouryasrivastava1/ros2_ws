@@ -1,0 +1,346 @@
+[0.000000] (-) TimerEvent: {}
+[0.011360] (-) JobUnselected: {'identifier': 'apriltag'}
+[0.011558] (-) JobUnselected: {'identifier': 'cource_msgs'}
+[0.011642] (-) JobUnselected: {'identifier': 'cource_pkg'}
+[0.011692] (-) JobUnselected: {'identifier': 'demo_control'}
+[0.011740] (-) JobUnselected: {'identifier': 'hexapod_Sim'}
+[0.011787] (-) JobUnselected: {'identifier': 'hexapod_control'}
+[0.011831] (-) JobUnselected: {'identifier': 'hexapod_kinematics'}
+[0.011877] (-) JobUnselected: {'identifier': 'hexapod_msgs'}
+[0.011916] (-) JobUnselected: {'identifier': 'robotic_arm'}
+[0.011953] (-) JobUnselected: {'identifier': 'robotic_arm_api'}
+[0.011995] (-) JobUnselected: {'identifier': 'robotic_arm_msgs'}
+[0.012036] (-) JobUnselected: {'identifier': 'simple_servo_controller'}
+[0.012111] (-) JobUnselected: {'identifier': 'simple_servo_hardware_interface'}
+[0.012152] (-) JobUnselected: {'identifier': 'test'}
+[0.012207] (test_pkg) JobQueued: {'identifier': 'test_pkg', 'dependencies': OrderedDict()}
+[0.012267] (test_pkg) JobStarted: {'identifier': 'test_pkg'}
+[0.052325] (test_pkg) JobProgress: {'identifier': 'test_pkg', 'progress': 'cmake'}
+[0.057517] (test_pkg) JobProgress: {'identifier': 'test_pkg', 'progress': 'build'}
+[0.061140] (test_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg', '--', '-j4', '-l4'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1764268022', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '4887', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/x86_64-linux-gnu/pkgconfig:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/pkgconfig', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '2', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:aT9}?uK(40ZBM5-fVNfp?5Aro2)r2P$U*AwQDO3E', 'PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin:/home/shourya_srivastava/.spicetify', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/0', 'PYTHONPATH': '/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/lib/python3.12/site-packages:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099859] (-) TimerEvent: {}
+[0.201840] (-) TimerEvent: {}
+[0.305244] (-) TimerEvent: {}
+[0.386574] (test_pkg) StdoutLine: {'line': b'[ 25%] Built target at\n'}
+[0.407190] (-) TimerEvent: {}
+[0.507873] (-) TimerEvent: {}
+[0.566040] (test_pkg) StdoutLine: {'line': b'[ 50%] Built target mt\n'}
+[0.607927] (-) TimerEvent: {}
+[0.704519] (test_pkg) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/turdf.dir/src/urdf_test.cpp.o\x1b[0m\n'}
+[0.711250] (-) TimerEvent: {}
+[0.811858] (-) TimerEvent: {}
+[0.915117] (-) TimerEvent: {}
+[1.015499] (-) TimerEvent: {}
+[1.116554] (-) TimerEvent: {}
+[1.217078] (-) TimerEvent: {}
+[1.318871] (-) TimerEvent: {}
+[1.419867] (-) TimerEvent: {}
+[1.521749] (-) TimerEvent: {}
+[1.623127] (-) TimerEvent: {}
+[1.724121] (-) TimerEvent: {}
+[1.825545] (-) TimerEvent: {}
+[1.927159] (-) TimerEvent: {}
+[2.030342] (-) TimerEvent: {}
+[2.132840] (-) TimerEvent: {}
+[2.233562] (-) TimerEvent: {}
+[2.335142] (-) TimerEvent: {}
+[2.437629] (-) TimerEvent: {}
+[2.539155] (-) TimerEvent: {}
+[2.639662] (-) TimerEvent: {}
+[2.741335] (-) TimerEvent: {}
+[2.841793] (-) TimerEvent: {}
+[2.943133] (-) TimerEvent: {}
+[3.049880] (-) TimerEvent: {}
+[3.150363] (-) TimerEvent: {}
+[3.254207] (-) TimerEvent: {}
+[3.354724] (-) TimerEvent: {}
+[3.455838] (-) TimerEvent: {}
+[3.559140] (-) TimerEvent: {}
+[3.666834] (-) TimerEvent: {}
+[3.767326] (-) TimerEvent: {}
+[3.869909] (-) TimerEvent: {}
+[3.975344] (-) TimerEvent: {}
+[4.075861] (-) TimerEvent: {}
+[4.176712] (-) TimerEvent: {}
+[4.281696] (-) TimerEvent: {}
+[4.382675] (-) TimerEvent: {}
+[4.486469] (-) TimerEvent: {}
+[4.586907] (-) TimerEvent: {}
+[4.688226] (-) TimerEvent: {}
+[4.788816] (-) TimerEvent: {}
+[4.892130] (-) TimerEvent: {}
+[4.992568] (-) TimerEvent: {}
+[5.093012] (-) TimerEvent: {}
+[5.193746] (-) TimerEvent: {}
+[5.294703] (-) TimerEvent: {}
+[5.397455] (-) TimerEvent: {}
+[5.498340] (-) TimerEvent: {}
+[5.601326] (-) TimerEvent: {}
+[5.701825] (-) TimerEvent: {}
+[5.802343] (-) TimerEvent: {}
+[5.904144] (-) TimerEvent: {}
+[6.004575] (-) TimerEvent: {}
+[6.107540] (-) TimerEvent: {}
+[6.208298] (-) TimerEvent: {}
+[6.309118] (-) TimerEvent: {}
+[6.412306] (-) TimerEvent: {}
+[6.512863] (-) TimerEvent: {}
+[6.613427] (-) TimerEvent: {}
+[6.715203] (-) TimerEvent: {}
+[6.819178] (-) TimerEvent: {}
+[6.919679] (-) TimerEvent: {}
+[7.020148] (-) TimerEvent: {}
+[7.124152] (-) TimerEvent: {}
+[7.224652] (-) TimerEvent: {}
+[7.327139] (-) TimerEvent: {}
+[7.427598] (-) TimerEvent: {}
+[7.528597] (-) TimerEvent: {}
+[7.629389] (-) TimerEvent: {}
+[7.730900] (-) TimerEvent: {}
+[7.833561] (-) TimerEvent: {}
+[7.936122] (-) TimerEvent: {}
+[8.037269] (-) TimerEvent: {}
+[8.139411] (-) TimerEvent: {}
+[8.239909] (-) TimerEvent: {}
+[8.343180] (-) TimerEvent: {}
+[8.443770] (-) TimerEvent: {}
+[8.547481] (-) TimerEvent: {}
+[8.647857] (-) TimerEvent: {}
+[8.748293] (-) TimerEvent: {}
+[8.848696] (-) TimerEvent: {}
+[8.949039] (-) TimerEvent: {}
+[9.049429] (-) TimerEvent: {}
+[9.149815] (-) TimerEvent: {}
+[9.250129] (-) TimerEvent: {}
+[9.350535] (-) TimerEvent: {}
+[9.450888] (-) TimerEvent: {}
+[9.551343] (-) TimerEvent: {}
+[9.651888] (-) TimerEvent: {}
+[9.754359] (-) TimerEvent: {}
+[9.761305] (test_pkg) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[9.761741] (test_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27\x1b[m\x1b[K,\n'}
+[9.762003] (test_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171\x1b[m\x1b[K,\n'}
+[9.762303] (test_pkg) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:1\x1b[m\x1b[K:\n'}
+[9.762669] (test_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid parser::\x1b[01;32m\x1b[Kcallback\x1b[m\x1b[K(std_msgs::msg::String_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[9.763037] (test_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:25:41:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%s\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kchar*\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.767796] (test_pkg) StderrLine: {'line': b'   25 |         RCLCPP_INFO(this->get_logger(), \x1b[01;35m\x1b[K"%s"\x1b[m\x1b[K, Urdf) ;\n'}
+[9.768075] (test_pkg) StderrLine: {'line': b'      |                                         \x1b[01;35m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[9.769147] (test_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:25:43:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[9.770310] (test_pkg) StderrLine: {'line': b'   25 |         RCLCPP_INFO(this->get_logger(), "\x1b[01;36m\x1b[K%s\x1b[m\x1b[K", Urdf) ;\n'}
+[9.771965] (test_pkg) StderrLine: {'line': b'      |                                          \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[9.772249] (test_pkg) StderrLine: {'line': b'      |                                           \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[9.772486] (test_pkg) StderrLine: {'line': b'      |                                           \x1b[01;36m\x1b[Kchar*\x1b[m\x1b[K\n'}
+[9.772701] (test_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:29:45:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%i\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<std::shared_ptr<urdf::Link> >::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[9.772912] (test_pkg) StderrLine: {'line': b'   29 |             RCLCPP_INFO(this->get_logger(), \x1b[01;35m\x1b[K"number of joints: %i"\x1b[m\x1b[K,\x1b[32m\x1b[Kroot->child_links.size()\x1b[m\x1b[K) ;\n'}
+[9.775652] (test_pkg) StderrLine: {'line': b'      |                                             \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[9.776067] (test_pkg) StderrLine: {'line': b'      |                                                                                          \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[9.776377] (test_pkg) StderrLine: {'line': b'      |                                                                                          \x1b[32m\x1b[Kstd::vector<std::shared_ptr<urdf::Link> >::size_type {aka long unsigned int}\x1b[m\x1b[K\n'}
+[9.776677] (test_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:29:65:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[9.776918] (test_pkg) StderrLine: {'line': b'   29 |             RCLCPP_INFO(this->get_logger(), "number of joints: \x1b[01;36m\x1b[K%i\x1b[m\x1b[K",root->child_links.size()) ;\n'}
+[9.777211] (test_pkg) StderrLine: {'line': b'      |                                                                \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[9.777510] (test_pkg) StderrLine: {'line': b'      |                                                                 \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[9.777806] (test_pkg) StderrLine: {'line': b'      |                                                                 \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[9.780860] (test_pkg) StderrLine: {'line': b'      |                                                                \x1b[32m\x1b[K%li\x1b[m\x1b[K\n'}
+[9.854905] (-) TimerEvent: {}
+[9.955534] (-) TimerEvent: {}
+[10.058339] (-) TimerEvent: {}
+[10.158981] (-) TimerEvent: {}
+[10.260130] (-) TimerEvent: {}
+[10.360810] (-) TimerEvent: {}
+[10.462262] (-) TimerEvent: {}
+[10.562716] (-) TimerEvent: {}
+[10.663482] (-) TimerEvent: {}
+[10.764879] (-) TimerEvent: {}
+[10.865790] (-) TimerEvent: {}
+[10.966207] (-) TimerEvent: {}
+[11.066974] (-) TimerEvent: {}
+[11.167584] (-) TimerEvent: {}
+[11.268414] (-) TimerEvent: {}
+[11.369132] (-) TimerEvent: {}
+[11.471209] (-) TimerEvent: {}
+[11.571829] (-) TimerEvent: {}
+[11.672402] (-) TimerEvent: {}
+[11.772998] (-) TimerEvent: {}
+[11.873832] (-) TimerEvent: {}
+[11.974885] (-) TimerEvent: {}
+[12.076170] (-) TimerEvent: {}
+[12.178134] (-) TimerEvent: {}
+[12.278525] (-) TimerEvent: {}
+[12.379009] (-) TimerEvent: {}
+[12.479523] (-) TimerEvent: {}
+[12.580027] (-) TimerEvent: {}
+[12.680553] (-) TimerEvent: {}
+[12.781642] (-) TimerEvent: {}
+[12.884370] (-) TimerEvent: {}
+[12.985156] (-) TimerEvent: {}
+[13.086478] (-) TimerEvent: {}
+[13.187723] (-) TimerEvent: {}
+[13.288553] (-) TimerEvent: {}
+[13.389891] (-) TimerEvent: {}
+[13.490868] (-) TimerEvent: {}
+[13.591919] (-) TimerEvent: {}
+[13.692507] (-) TimerEvent: {}
+[13.793490] (-) TimerEvent: {}
+[13.894007] (-) TimerEvent: {}
+[13.994505] (-) TimerEvent: {}
+[14.094946] (-) TimerEvent: {}
+[14.196160] (-) TimerEvent: {}
+[14.296605] (-) TimerEvent: {}
+[14.397464] (-) TimerEvent: {}
+[14.499128] (-) TimerEvent: {}
+[14.599684] (-) TimerEvent: {}
+[14.701464] (-) TimerEvent: {}
+[14.801860] (-) TimerEvent: {}
+[14.902390] (-) TimerEvent: {}
+[15.003685] (-) TimerEvent: {}
+[15.105321] (-) TimerEvent: {}
+[15.206304] (-) TimerEvent: {}
+[15.307183] (-) TimerEvent: {}
+[15.408946] (-) TimerEvent: {}
+[15.509477] (-) TimerEvent: {}
+[15.610021] (-) TimerEvent: {}
+[15.711039] (-) TimerEvent: {}
+[15.813912] (-) TimerEvent: {}
+[15.914598] (-) TimerEvent: {}
+[16.015124] (-) TimerEvent: {}
+[16.116570] (-) TimerEvent: {}
+[16.217728] (-) TimerEvent: {}
+[16.318212] (-) TimerEvent: {}
+[16.418667] (-) TimerEvent: {}
+[16.519738] (-) TimerEvent: {}
+[16.620980] (-) TimerEvent: {}
+[16.721939] (-) TimerEvent: {}
+[16.823139] (-) TimerEvent: {}
+[16.924162] (-) TimerEvent: {}
+[17.025150] (-) TimerEvent: {}
+[17.125581] (-) TimerEvent: {}
+[17.226491] (-) TimerEvent: {}
+[17.327407] (-) TimerEvent: {}
+[17.427843] (-) TimerEvent: {}
+[17.530390] (-) TimerEvent: {}
+[17.630915] (-) TimerEvent: {}
+[17.732169] (-) TimerEvent: {}
+[17.832874] (-) TimerEvent: {}
+[17.933364] (-) TimerEvent: {}
+[18.033824] (-) TimerEvent: {}
+[18.134294] (-) TimerEvent: {}
+[18.235684] (-) TimerEvent: {}
+[18.336716] (-) TimerEvent: {}
+[18.437712] (-) TimerEvent: {}
+[18.538460] (-) TimerEvent: {}
+[18.639746] (-) TimerEvent: {}
+[18.740140] (-) TimerEvent: {}
+[18.842145] (-) TimerEvent: {}
+[18.942642] (-) TimerEvent: {}
+[19.043126] (-) TimerEvent: {}
+[19.143570] (-) TimerEvent: {}
+[19.244211] (-) TimerEvent: {}
+[19.344768] (-) TimerEvent: {}
+[19.445271] (-) TimerEvent: {}
+[19.545913] (-) TimerEvent: {}
+[19.646316] (-) TimerEvent: {}
+[19.746871] (-) TimerEvent: {}
+[19.848252] (-) TimerEvent: {}
+[19.949591] (-) TimerEvent: {}
+[20.050441] (-) TimerEvent: {}
+[20.150887] (-) TimerEvent: {}
+[20.251540] (-) TimerEvent: {}
+[20.353159] (-) TimerEvent: {}
+[20.453653] (-) TimerEvent: {}
+[20.554727] (-) TimerEvent: {}
+[20.656081] (-) TimerEvent: {}
+[20.758253] (-) TimerEvent: {}
+[20.858681] (-) TimerEvent: {}
+[20.959155] (-) TimerEvent: {}
+[21.059583] (-) TimerEvent: {}
+[21.161333] (-) TimerEvent: {}
+[21.261793] (-) TimerEvent: {}
+[21.363191] (-) TimerEvent: {}
+[21.463689] (-) TimerEvent: {}
+[21.564143] (-) TimerEvent: {}
+[21.665250] (-) TimerEvent: {}
+[21.765978] (-) TimerEvent: {}
+[21.866584] (-) TimerEvent: {}
+[21.966980] (-) TimerEvent: {}
+[22.067457] (-) TimerEvent: {}
+[22.168136] (-) TimerEvent: {}
+[22.269163] (-) TimerEvent: {}
+[22.369946] (-) TimerEvent: {}
+[22.470850] (-) TimerEvent: {}
+[22.571241] (-) TimerEvent: {}
+[22.671718] (-) TimerEvent: {}
+[22.773154] (-) TimerEvent: {}
+[22.873588] (-) TimerEvent: {}
+[22.974141] (-) TimerEvent: {}
+[23.075287] (-) TimerEvent: {}
+[23.176428] (-) TimerEvent: {}
+[23.278160] (-) TimerEvent: {}
+[23.378694] (-) TimerEvent: {}
+[23.480082] (-) TimerEvent: {}
+[23.581713] (-) TimerEvent: {}
+[23.682107] (-) TimerEvent: {}
+[23.782588] (-) TimerEvent: {}
+[23.883003] (-) TimerEvent: {}
+[23.983369] (-) TimerEvent: {}
+[24.083719] (-) TimerEvent: {}
+[24.184078] (-) TimerEvent: {}
+[24.284421] (-) TimerEvent: {}
+[24.384757] (-) TimerEvent: {}
+[24.485088] (-) TimerEvent: {}
+[24.585413] (-) TimerEvent: {}
+[24.685807] (-) TimerEvent: {}
+[24.786542] (-) TimerEvent: {}
+[24.889132] (-) TimerEvent: {}
+[24.989697] (-) TimerEvent: {}
+[25.090961] (-) TimerEvent: {}
+[25.195124] (-) TimerEvent: {}
+[25.296150] (-) TimerEvent: {}
+[25.398389] (-) TimerEvent: {}
+[25.499875] (-) TimerEvent: {}
+[25.600529] (-) TimerEvent: {}
+[25.702182] (-) TimerEvent: {}
+[25.802764] (-) TimerEvent: {}
+[25.829814] (test_pkg) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable turdf\x1b[0m\n'}
+[25.902915] (-) TimerEvent: {}
+[26.005197] (-) TimerEvent: {}
+[26.105799] (-) TimerEvent: {}
+[26.206621] (-) TimerEvent: {}
+[26.310128] (-) TimerEvent: {}
+[26.412468] (-) TimerEvent: {}
+[26.512936] (-) TimerEvent: {}
+[26.615215] (-) TimerEvent: {}
+[26.717191] (-) TimerEvent: {}
+[26.784967] (test_pkg) StdoutLine: {'line': b'[ 75%] Built target turdf\n'}
+[26.817332] (-) TimerEvent: {}
+[26.881220] (test_pkg) StdoutLine: {'line': b'[100%] Built target pub\n'}
+[26.924802] (test_pkg) CommandEnded: {'returncode': 0}
+[26.925756] (-) TimerEvent: {}
+[26.926009] (test_pkg) JobProgress: {'identifier': 'test_pkg', 'progress': 'install'}
+[26.963480] (test_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1764268022', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '4887', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/x86_64-linux-gnu/pkgconfig:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/pkgconfig', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '2', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:aT9}?uK(40ZBM5-fVNfp?5Aro2)r2P$U*AwQDO3E', 'PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin:/home/shourya_srivastava/.spicetify', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/0', 'PYTHONPATH': '/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/lib/python3.12/site-packages:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[26.993368] (test_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[26.996257] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/pub\n'}
+[26.996606] (test_pkg) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/turdf\n'}
+[27.011608] (test_pkg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/turdf" to ""\n'}
+[27.015292] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/mt\n'}
+[27.015638] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/at\n'}
+[27.015885] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/urdf\n'}
+[27.016169] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/urdf/meow.urdf\n'}
+[27.017368] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/ament_index/resource_index/package_run_dependencies/test_pkg\n'}
+[27.017752] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/ament_index/resource_index/parent_prefix_path/test_pkg\n'}
+[27.022026] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/ament_prefix_path.sh\n'}
+[27.023466] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/ament_prefix_path.dsv\n'}
+[27.023835] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/path.sh\n'}
+[27.024914] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/path.dsv\n'}
+[27.025222] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.bash\n'}
+[27.025438] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.sh\n'}
+[27.025648] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.zsh\n'}
+[27.025891] (-) TimerEvent: {}
+[27.026170] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.dsv\n'}
+[27.026726] (test_pkg) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/package.dsv\n'}
+[27.027476] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/ament_index/resource_index/packages/test_pkg\n'}
+[27.027706] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/cmake/test_pkgConfig.cmake\n'}
+[27.027915] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/cmake/test_pkgConfig-version.cmake\n'}
+[27.028140] (test_pkg) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/package.xml\n'}
+[27.028342] (test_pkg) CommandEnded: {'returncode': 0}
+[27.110659] (test_pkg) JobEnded: {'identifier': 'test_pkg', 'rc': 0}
+[27.114431] (-) EventReactorShutdown: {}

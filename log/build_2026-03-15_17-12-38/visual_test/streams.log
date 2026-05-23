@@ -1,0 +1,52 @@
+[0.051s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4
+[0.461s] [ 50%] [32mBuilding CXX object CMakeFiles/test1.dir/src/test.cpp.o[0m
+[11.419s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:[m[K In member function ‘[01m[Kvoid arm_test::arm::[01;32m[KPeroform_kinematics[m[K(geometry_msgs::msg::Pose)[m[K’:
+[11.420s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:75:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktheta1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[11.420s]    75 |         double [01;35m[Ktheta1[m[K = atan2(pose.position.z, L);
+[11.424s]       |                [01;35m[K^~~~~~[m[K
+[11.424s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:76:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KH[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[11.424s]    76 |         double [01;35m[KH[m[K = sqrt(pow(pose.position.z,2 ) + pow(L, 2));
+[11.431s]       |                [01;35m[K^[m[K
+[11.435s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:[m[K In member function ‘[01m[Kdouble arm_test::arm::[01;32m[Kslerp[m[K(double, double, double)[m[K’:
+[11.436s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:121:25:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ks[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.436s]   121 |     double slerp([01;35m[Kdouble s[m[K, double e, double t)
+[11.436s]       |                  [01;35m[K~~~~~~~^[m[K
+[11.436s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:121:35:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ke[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.437s]   121 |     double slerp(double s, [01;35m[Kdouble e[m[K, double t)
+[11.437s]       |                            [01;35m[K~~~~~~~^[m[K
+[11.452s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:[m[K In member function ‘[01m[Kgeometry_msgs::msg::Pose arm_test::arm::[01;32m[KPlerp[m[K(geometry_msgs::msg::Pose, geometry_msgs::msg::Pose, double)[m[K’:
+[11.453s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:132:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kresult[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[11.453s]   132 |         Pose [01;35m[Kresult[m[K = Pose();
+[11.453s]       |              [01;35m[K^~~~~~[m[K
+[11.454s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:139:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+[11.454s]   139 |     [01;35m[K}[m[K
+[11.454s]       |     [01;35m[K^[m[K
+[11.454s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:[m[K In member function ‘[01m[Kvoid arm_test::arm::[01;32m[KMoveTo[m[K(geometry_msgs::msg::Pose, double)[m[K’:
+[11.454s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:140:22:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktarget[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.471s]   140 |     void MoveTo([01;35m[KPose target[m[K, double steps){
+[11.471s]       |                 [01;35m[K~~~~~^~~~~~[m[K
+[23.782s] [100%] [32m[1mLinking CXX executable test1[0m
+[24.935s] [100%] Built target test1
+[25.013s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4
+[25.083s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/visual_test
+[25.171s] -- Install configuration: ""
+[25.172s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/lib/visual_test/test1
+[25.181s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/visual_test/lib/visual_test/test1" to ""
+[25.182s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/launch
+[25.183s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/launch/display.launch.py
+[25.186s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/ament_index/resource_index/package_run_dependencies/visual_test
+[25.187s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/ament_index/resource_index/parent_prefix_path/visual_test
+[25.191s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/ament_prefix_path.sh
+[25.192s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/ament_prefix_path.dsv
+[25.193s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/path.sh
+[25.194s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/path.dsv
+[25.199s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.bash
+[25.206s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.sh
+[25.207s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.zsh
+[25.210s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.dsv
+[25.211s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/package.dsv
+[25.212s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/ament_index/resource_index/packages/visual_test
+[25.213s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/cmake/visual_testConfig.cmake
+[25.221s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/cmake/visual_testConfig-version.cmake
+[25.223s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/package.xml
+[25.231s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/visual_test

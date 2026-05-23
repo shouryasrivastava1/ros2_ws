@@ -1,0 +1,14 @@
+from robotic_arm_msgs.action._move_to_named_position import MoveToNamedPosition  # noqa: F401
+from robotic_arm_msgs.action._move_to_named_position import MoveToNamedPosition_GetResult_Event  # noqa: F401
+from robotic_arm_msgs.action._move_to_named_position import MoveToNamedPosition_GetResult_Request  # noqa: F401
+from robotic_arm_msgs.action._move_to_named_position import MoveToNamedPosition_GetResult_Response  # noqa: F401
+from robotic_arm_msgs.action._move_to_named_position import MoveToNamedPosition_SendGoal_Event  # noqa: F401
+from robotic_arm_msgs.action._move_to_named_position import MoveToNamedPosition_SendGoal_Request  # noqa: F401
+from robotic_arm_msgs.action._move_to_named_position import MoveToNamedPosition_SendGoal_Response  # noqa: F401
+from robotic_arm_msgs.action._move_to_position import MoveToPosition  # noqa: F401
+from robotic_arm_msgs.action._move_to_position import MoveToPosition_GetResult_Event  # noqa: F401
+from robotic_arm_msgs.action._move_to_position import MoveToPosition_GetResult_Request  # noqa: F401
+from robotic_arm_msgs.action._move_to_position import MoveToPosition_GetResult_Response  # noqa: F401
+from robotic_arm_msgs.action._move_to_position import MoveToPosition_SendGoal_Event  # noqa: F401
+from robotic_arm_msgs.action._move_to_position import MoveToPosition_SendGoal_Request  # noqa: F401
+from robotic_arm_msgs.action._move_to_position import MoveToPosition_SendGoal_Response  # noqa: F401

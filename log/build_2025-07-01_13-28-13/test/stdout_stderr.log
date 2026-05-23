@@ -1,0 +1,26 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Configuring done (1.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/test
+[ 33%] [32mBuilding CXX object CMakeFiles/meow.dir/src/TEST.cpp.o[0m
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/TEST.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/TEST.cpp:10:5:[m[K [01;31m[Kerror: [m[K‘[01m[KMainWindow[m[K’ was not declared in this scope; did you mean ‘[01m[KQWindow[m[K’?
+   10 |     [01;31m[KMainWindow[m[K window;
+      |     [01;31m[K^~~~~~~~~~[m[K
+      |     [32m[KQWindow[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/TEST.cpp:11:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kwindow[m[K’ was not declared in this scope; did you mean ‘[01m[KQWindow[m[K’?
+   11 |     [01;31m[Kwindow[m[K.show();
+      |     [01;31m[K^~~~~~[m[K
+      |     [32m[KQWindow[m[K
+gmake[2]: *** [CMakeFiles/meow.dir/build.make:76: CMakeFiles/meow.dir/src/TEST.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/meow.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

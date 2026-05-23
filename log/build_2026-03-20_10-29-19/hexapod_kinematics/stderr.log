@@ -1,0 +1,48 @@
+In file included from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:1[m[K:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:[m[K In constructor ‘[01m[KHexaKinematics::Kinematics::[01;32m[KKinematics[m[K(int&, hexapod_msgs::msg::LegInfo&, int&, int&, int&)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:61:18:[m[K [01;35m[Kwarning: [m[K‘[01m[KHexaKinematics::Kinematics::COXA_SERVO_OFFSET[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   61 |             int& [01;35m[KCOXA_SERVO_OFFSET[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:60:18:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kint& HexaKinematics::Kinematics::FEMUR_SERVO_OFFSET[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   60 |             int& [01;35m[KFEMUR_SERVO_OFFSET[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:6:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+    6 | [01;35m[KKinematics[m[K::Kinematics(int &leg_id, LegInfo &state, int &coxa_offset, int &femur_offset, int &tibia_offset) : LegState(&state),
+      | [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:60:18:[m[K [01;35m[Kwarning: [m[K‘[01m[KHexaKinematics::Kinematics::FEMUR_SERVO_OFFSET[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   60 |             int& [01;35m[KFEMUR_SERVO_OFFSET[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:59:18:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kint& HexaKinematics::Kinematics::TIBIA_SERVO_OFFSET[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   59 |             int& [01;35m[KTIBIA_SERVO_OFFSET[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:6:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+    6 | [01;35m[KKinematics[m[K::Kinematics(int &leg_id, LegInfo &state, int &coxa_offset, int &femur_offset, int &tibia_offset) : LegState(&state),
+      | [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:59:18:[m[K [01;35m[Kwarning: [m[K‘[01m[KHexaKinematics::Kinematics::TIBIA_SERVO_OFFSET[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   59 |             int& [01;35m[KTIBIA_SERVO_OFFSET[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:56:17:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kint HexaKinematics::Kinematics::Leg_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   56 |             int [01;35m[KLeg_id[m[K = 0;
+      |                 [01;35m[K^~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:6:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+    6 | [01;35m[KKinematics[m[K::Kinematics(int &leg_id, LegInfo &state, int &coxa_offset, int &femur_offset, int &tibia_offset) : LegState(&state),
+      | [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:[m[K In member function ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KMoveTo[m[K(int, int, int, double)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:136:17:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kangle[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+  136 |             int [01;35m[Kangle[m[K;
+      |                 [01;35m[K^~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:[m[K In member function ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[Kqerp[m[K(geometry_msgs::msg::Point, geometry_msgs::msg::Point, geometry_msgs::msg::Point, double, double, int)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:183:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kresult[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+  183 |     auto [01;35m[Kresult[m[K = geometry_msgs::msg::Point();
+      |          [01;35m[K^~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:[m[K At global scope:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:213:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[Kupdatepos[m[K()[m[K’
+  213 | void [01;31m[KKinematics[m[K::updatepos()
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:213:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[Kupdatepos[m[K()[m[K’
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:35:11:[m[K [01;36m[Knote: [m[K‘[01m[Kclass HexaKinematics::Kinematics[m[K’ defined here
+   35 |     class [01;36m[KKinematics[m[K
+      |           [01;36m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/HexaKinematicsSolver.dir/build.make:76: CMakeFiles/HexaKinematicsSolver.dir/src/HexaKinematics.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/HexaKinematicsSolver.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,35 @@
+QMainWindow{
+    background-color: burlywood;
+}
+
+ QPushButton{
+    background-color: red;
+    border-radius: 8px;
+}
+
+QPushButton:hover{
+    background-color: blue;
+}
+
+QLabel{
+    color: aqua;
+    font-size: small;
+    font-weight: bold;
+}
+
+QSlider::groove:horizontal {
+    border: 1px solid #262626;
+    height: 8px;            /* Smaller groove is standard */
+    background: #444;
+    margin: 0 18px;         /* Matches handle width / 2 */
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background-color: pink;
+    border: 1px solid #666;
+    width: 16px;
+    height: 16px;
+    margin: -4px 0;         /* Centers the handle on the groove */
+    border-radius: 8px;
+}

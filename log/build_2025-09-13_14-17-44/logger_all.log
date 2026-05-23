@@ -1,0 +1,126 @@
+[0.635s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--base-paths', 'src/ros2_hexapod', '--packages-select', 'hexapod_control']
+[0.636s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['src/ros2_hexapod'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['hexapod_control'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7bac636bd130>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7bac63693b30>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7bac63693b30>>, mixin_verb=('build',))
+[0.819s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.820s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.820s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.820s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.820s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.821s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod'
+[0.821s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extensions ['ignore', 'ignore_ament_install']
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extension 'ignore'
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extension 'ignore_ament_install'
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extensions ['colcon_pkg']
+[0.822s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extension 'colcon_pkg'
+[0.823s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extensions ['colcon_meta']
+[0.823s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extension 'colcon_meta'
+[0.823s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extensions ['ros']
+[0.823s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extension 'ros'
+[0.933s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extensions ['cmake', 'python']
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extension 'cmake'
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extension 'python'
+[0.934s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extensions ['python_setup_py']
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod) by extension 'python_setup_py'
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_Sim) by extensions ['ignore', 'ignore_ament_install']
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_Sim) by extension 'ignore'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_Sim) by extension 'ignore_ament_install'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_Sim) by extensions ['colcon_pkg']
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_Sim) by extension 'colcon_pkg'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_Sim) by extensions ['colcon_meta']
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_Sim) by extension 'colcon_meta'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_Sim) by extensions ['ros']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_Sim) by extension 'ros'
+[0.947s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_hexapod/hexapod_Sim' with type 'ros.ament_cmake' and name 'hexapod_Sim'
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_control) by extensions ['ignore', 'ignore_ament_install']
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_control) by extension 'ignore'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_control) by extension 'ignore_ament_install'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_control) by extensions ['colcon_pkg']
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_control) by extension 'colcon_pkg'
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_control) by extensions ['colcon_meta']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_control) by extension 'colcon_meta'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_control) by extensions ['ros']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_control) by extension 'ros'
+[0.953s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_hexapod/hexapod_control' with type 'ros.ament_cmake' and name 'hexapod_control'
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_kinematics) by extensions ['ignore', 'ignore_ament_install']
+[0.953s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_kinematics) by extension 'ignore'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_kinematics) by extension 'ignore_ament_install'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_kinematics) by extensions ['colcon_pkg']
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_kinematics) by extension 'colcon_pkg'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_kinematics) by extensions ['colcon_meta']
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_kinematics) by extension 'colcon_meta'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_kinematics) by extensions ['ros']
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_kinematics) by extension 'ros'
+[0.956s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_hexapod/hexapod_kinematics' with type 'ros.ament_cmake' and name 'hexapod_kinematics'
+[0.957s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.957s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_msgs) by extension 'ignore'
+[0.957s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_msgs) by extension 'ignore_ament_install'
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_msgs) by extensions ['colcon_pkg']
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_msgs) by extension 'colcon_pkg'
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_msgs) by extensions ['colcon_meta']
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_msgs) by extension 'colcon_meta'
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_msgs) by extensions ['ros']
+[0.958s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_hexapod/hexapod_msgs) by extension 'ros'
+[0.961s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_hexapod/hexapod_msgs' with type 'ros.ament_cmake' and name 'hexapod_msgs'
+[0.961s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.026s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'hexapod_msgs' in 'src/ros2_hexapod/hexapod_msgs'
+[1.027s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'hexapod_Sim' in 'src/ros2_hexapod/hexapod_Sim'
+[1.027s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'hexapod_kinematics' in 'src/ros2_hexapod/hexapod_kinematics'
+[1.028s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.028s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.037s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 14 installed packages in /home/shourya_srivastava/Documents/ros2_ws/install
+[1.045s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 358 installed packages in /opt/ros/jazzy
+[1.051s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'hexapod_control' build argument 'cmake_args' from command line to 'None'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'hexapod_control' build argument 'cmake_target' from command line to 'None'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'hexapod_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'hexapod_control' build argument 'cmake_clean_cache' from command line to 'False'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'hexapod_control' build argument 'cmake_clean_first' from command line to 'False'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'hexapod_control' build argument 'cmake_force_configure' from command line to 'False'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'hexapod_control' build argument 'ament_cmake_args' from command line to 'None'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'hexapod_control' build argument 'catkin_cmake_args' from command line to 'None'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'hexapod_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.337s] DEBUG:colcon.colcon_core.verb:Building package 'hexapod_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shourya_srivastava/Documents/ros2_ws/build/hexapod_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control', 'merge_install': False, 'path': '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_control', 'symlink_install': False, 'test_result_base': None}
+[1.338s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.340s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.341s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_control' with build type 'ament_cmake'
+[1.342s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_control'
+[1.356s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.358s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.358s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.479s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/hexapod_control': CMAKE_PREFIX_PATH=/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/lib/python3.12/site-packages:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/hexapod_control -- -j4 -l4
+[18.076s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hexapod_control)
+[18.077s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/hexapod_control' returned '2': CMAKE_PREFIX_PATH=/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/lib/python3.12/site-packages:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/hexapod_control -- -j4 -l4
+[18.081s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control' for CMake module files
+[18.082s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control' for CMake config files
+[18.083s] Level 1:colcon.colcon_core.shell:create_environment_hook('hexapod_control', 'cmake_prefix_path')
+[18.083s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/share/hexapod_control/hook/cmake_prefix_path.ps1'
+[18.085s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/share/hexapod_control/hook/cmake_prefix_path.dsv'
+[18.088s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/share/hexapod_control/hook/cmake_prefix_path.sh'
+[18.091s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/lib'
+[18.092s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/bin'
+[18.092s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/lib/pkgconfig/hexapod_control.pc'
+[18.092s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/lib/python3.12/site-packages'
+[18.093s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/bin'
+[18.094s] INFO:colcon.colcon_core.shell:Creating package script '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/share/hexapod_control/package.ps1'
+[18.096s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/share/hexapod_control/package.dsv'
+[18.098s] INFO:colcon.colcon_core.shell:Creating package script '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/share/hexapod_control/package.sh'
+[18.100s] INFO:colcon.colcon_core.shell:Creating package script '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/share/hexapod_control/package.bash'
+[18.103s] INFO:colcon.colcon_core.shell:Creating package script '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/share/hexapod_control/package.zsh'
+[18.107s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control/share/colcon-core/packages/hexapod_control)
+[18.118s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[18.118s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[18.118s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[18.119s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[18.140s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[18.141s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[18.141s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[18.173s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[18.173s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shourya_srivastava/Documents/ros2_ws/install/local_setup.ps1'
+[18.176s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/shourya_srivastava/Documents/ros2_ws/install/_local_setup_util_ps1.py'
+[18.179s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shourya_srivastava/Documents/ros2_ws/install/setup.ps1'
+[18.184s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shourya_srivastava/Documents/ros2_ws/install/local_setup.sh'
+[18.188s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/shourya_srivastava/Documents/ros2_ws/install/_local_setup_util_sh.py'
+[18.192s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shourya_srivastava/Documents/ros2_ws/install/setup.sh'
+[18.198s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shourya_srivastava/Documents/ros2_ws/install/local_setup.bash'
+[18.200s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shourya_srivastava/Documents/ros2_ws/install/setup.bash'
+[18.205s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shourya_srivastava/Documents/ros2_ws/install/local_setup.zsh'
+[18.207s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shourya_srivastava/Documents/ros2_ws/install/setup.zsh'

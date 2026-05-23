@@ -1,0 +1,17 @@
+[0.031s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4
+[0.321s] [ 50%] [32mBuilding CXX object CMakeFiles/test1.dir/src/test.cpp.o[0m
+[4.772s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:[m[K In member function ‘[01m[Kvoid arm_test::arm::[01;32m[KPeroform_kinematics[m[K(geometry_msgs::msg::Pose&)[m[K’:
+[4.772s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:92:26:[m[K [01;31m[Kerror: [m[K‘[01m[KMM_PI[m[K’ was not declared in this scope; did you mean ‘[01m[KM_PI[m[K’?
+[4.772s]    92 |         double theta3 = ([01;31m[KMM_PI[m[K)-acos((pow(Rdata.a1, 2) + pow(B, 2) - pow(Rdata.a2, 2))/(2*Rdata.a1*B));
+[4.772s]       |                          [01;31m[K^~~~~[m[K
+[4.773s]       |                          [32m[KM_PI[m[K
+[4.775s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:66:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktheta1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.775s]    66 |         double [01;35m[Ktheta1[m[K = atan2(pose.position.z, L);
+[4.775s]       |                [01;35m[K^~~~~~[m[K
+[4.775s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/test.cpp:67:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KH[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[4.776s]    67 |         double [01;35m[KH[m[K = sqrt(pow(pose.position.z,2 ) + pow(L, 2));
+[4.776s]       |                [01;35m[K^[m[K
+[6.521s] gmake[2]: *** [CMakeFiles/test1.dir/build.make:76: CMakeFiles/test1.dir/src/test.cpp.o] Error 1
+[6.521s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/test1.dir/all] Error 2
+[6.521s] gmake: *** [Makefile:146: all] Error 2
+[6.525s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4

@@ -1,0 +1,121 @@
+[0.000000] (-) TimerEvent: {}
+[0.001984] (-) JobUnselected: {'identifier': 'simple_servo_controller'}
+[0.002128] (simple_servo_hardware_interface) JobQueued: {'identifier': 'simple_servo_hardware_interface', 'dependencies': OrderedDict()}
+[0.003222] (simple_servo_hardware_interface) JobStarted: {'identifier': 'simple_servo_hardware_interface'}
+[0.033060] (simple_servo_hardware_interface) JobProgress: {'identifier': 'simple_servo_hardware_interface', 'progress': 'cmake'}
+[0.034248] (simple_servo_hardware_interface) Command: {'cmd': ['/usr/bin/cmake', '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface', '-DCMAKE_INSTALL_PREFIX=/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1749015030', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '19748', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/1', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '3', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:P+}aLfiVUS83B@Lt_s&n>bYrJQ%}t|b!I3DvCwZY', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/1', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099880] (-) TimerEvent: {}
+[0.200590] (-) TimerEvent: {}
+[0.301363] (-) TimerEvent: {}
+[0.402258] (-) TimerEvent: {}
+[0.502858] (-) TimerEvent: {}
+[0.603517] (-) TimerEvent: {}
+[0.704231] (-) TimerEvent: {}
+[0.804676] (-) TimerEvent: {}
+[0.906390] (-) TimerEvent: {}
+[1.008132] (-) TimerEvent: {}
+[1.112840] (-) TimerEvent: {}
+[1.193662] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[1.217091] (-) TimerEvent: {}
+[1.320070] (-) TimerEvent: {}
+[1.421073] (-) TimerEvent: {}
+[1.526307] (-) TimerEvent: {}
+[1.627091] (-) TimerEvent: {}
+[1.728651] (-) TimerEvent: {}
+[1.829665] (-) TimerEvent: {}
+[1.930792] (-) TimerEvent: {}
+[2.032168] (-) TimerEvent: {}
+[2.071085] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[2.132392] (-) TimerEvent: {}
+[2.136064] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.232573] (-) TimerEvent: {}
+[2.333083] (-) TimerEvent: {}
+[2.433653] (-) TimerEvent: {}
+[2.534609] (-) TimerEvent: {}
+[2.635109] (-) TimerEvent: {}
+[2.645885] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.680070] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.681268] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.682917] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.704975] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.735249] (-) TimerEvent: {}
+[2.835746] (-) TimerEvent: {}
+[2.936110] (-) TimerEvent: {}
+[2.947620] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.977308] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.978660] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.982284] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.036231] (-) TimerEvent: {}
+[3.069330] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[3.136329] (-) TimerEvent: {}
+[3.236725] (-) TimerEvent: {}
+[3.337064] (-) TimerEvent: {}
+[3.406954] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[3.437176] (-) TimerEvent: {}
+[3.537547] (-) TimerEvent: {}
+[3.637897] (-) TimerEvent: {}
+[3.738215] (-) TimerEvent: {}
+[3.811713] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[3.838313] (-) TimerEvent: {}
+[3.938675] (-) TimerEvent: {}
+[4.039061] (-) TimerEvent: {}
+[4.072677] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[4.134177] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[4.139197] (-) TimerEvent: {}
+[4.213651] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.239320] (-) TimerEvent: {}
+[4.300800] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.339427] (-) TimerEvent: {}
+[4.439933] (-) TimerEvent: {}
+[4.540498] (-) TimerEvent: {}
+[4.633428] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[4.640767] (-) TimerEvent: {}
+[4.650657] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[4.740866] (-) TimerEvent: {}
+[4.841252] (-) TimerEvent: {}
+[4.942558] (-) TimerEvent: {}
+[5.045032] (-) TimerEvent: {}
+[5.107456] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[5.145135] (-) TimerEvent: {}
+[5.163522] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[5.219197] (simple_servo_hardware_interface) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[5.245234] (-) TimerEvent: {}
+[5.345541] (-) TimerEvent: {}
+[5.445918] (-) TimerEvent: {}
+[5.491324] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 28.1.9 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)\n'}
+[5.546032] (-) TimerEvent: {}
+[5.601421] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found hardware_interface: 4.28.1 (/opt/ros/jazzy/share/hardware_interface/cmake)\n'}
+[5.646160] (-) TimerEvent: {}
+[5.746564] (-) TimerEvent: {}
+[5.847016] (-) TimerEvent: {}
+[5.947333] (-) TimerEvent: {}
+[6.047834] (-) TimerEvent: {}
+[6.148222] (-) TimerEvent: {}
+[6.248555] (-) TimerEvent: {}
+[6.348905] (-) TimerEvent: {}
+[6.449289] (-) TimerEvent: {}
+[6.549926] (-) TimerEvent: {}
+[6.650259] (-) TimerEvent: {}
+[6.750640] (-) TimerEvent: {}
+[6.783901] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:14 (find_package):\n'}
+[6.784353] (simple_servo_hardware_interface) StderrLine: {'line': b'  By not providing "Findlibserial.cmake" in CMAKE_MODULE_PATH this project\n'}
+[6.784599] (simple_servo_hardware_interface) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[6.784840] (simple_servo_hardware_interface) StderrLine: {'line': b'  "libserial", but CMake did not find one.\n'}
+[6.785099] (simple_servo_hardware_interface) StderrLine: {'line': b'\n'}
+[6.785320] (simple_servo_hardware_interface) StderrLine: {'line': b'  Could not find a package configuration file provided by "libserial" with\n'}
+[6.785576] (simple_servo_hardware_interface) StderrLine: {'line': b'  any of the following names:\n'}
+[6.785833] (simple_servo_hardware_interface) StderrLine: {'line': b'\n'}
+[6.786177] (simple_servo_hardware_interface) StderrLine: {'line': b'    libserialConfig.cmake\n'}
+[6.786386] (simple_servo_hardware_interface) StderrLine: {'line': b'    libserial-config.cmake\n'}
+[6.786636] (simple_servo_hardware_interface) StderrLine: {'line': b'\n'}
+[6.786878] (simple_servo_hardware_interface) StderrLine: {'line': b'  Add the installation prefix of "libserial" to CMAKE_PREFIX_PATH or set\n'}
+[6.787074] (simple_servo_hardware_interface) StderrLine: {'line': b'  "libserial_DIR" to a directory containing one of the above files.  If\n'}
+[6.787247] (simple_servo_hardware_interface) StderrLine: {'line': b'  "libserial" provides a separate development package or SDK, be sure it has\n'}
+[6.787422] (simple_servo_hardware_interface) StderrLine: {'line': b'  been installed.\n'}
+[6.787614] (simple_servo_hardware_interface) StderrLine: {'line': b'\n'}
+[6.787817] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[0m\n'}
+[6.788042] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[6.806612] (simple_servo_hardware_interface) CommandEnded: {'returncode': 1}
+[6.850888] (-) TimerEvent: {}
+[6.863405] (simple_servo_hardware_interface) JobEnded: {'identifier': 'simple_servo_hardware_interface', 'rc': 1}
+[6.874134] (-) EventReactorShutdown: {}

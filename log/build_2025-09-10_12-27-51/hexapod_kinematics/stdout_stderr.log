@@ -1,0 +1,69 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found hexapod_msgs: 0.0.0 (/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/share/hexapod_msgs/cmake)
+-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Configuring done (1.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/hexapod_kinematics
+[ 50%] [32mBuilding CXX object CMakeFiles/HexaKinematicsSolver.dir/src/HexaKinematics.cpp.o[0m
+In file included from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:1[m[K:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:63:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kmutex[m[K’ in namespace ‘[01m[Kstd[m[K’ does not name a type
+   63 |             std::[01;31m[Kmutex[m[K mute;
+      |                  [01;31m[K^~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:7:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::mutex[m[K’ is defined in header ‘[01m[K<mutex>[m[K’; did you forget to ‘[01m[K#include <mutex>[m[K’?
+    6 | #include <iostream>
+  +++ |+[32m[K#include <mutex>[m[K
+    7 | #include "memory"
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:[m[K In constructor ‘[01m[KHexaKinematics::Kinematics::[01;32m[KKinematics[m[K(int&, hexapod_msgs::msg::LegInfo&, int&, int&, int&)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:60:18:[m[K [01;35m[Kwarning: [m[K‘[01m[KHexaKinematics::Kinematics::COXA_SERVO_OFFSET[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   60 |             int& [01;35m[KCOXA_SERVO_OFFSET[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:59:18:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kint& HexaKinematics::Kinematics::FEMUR_SERVO_OFFSET[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   59 |             int& [01;35m[KFEMUR_SERVO_OFFSET[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:7:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+    7 | [01;35m[KKinematics[m[K::Kinematics(int &leg_id, LegInfo &state, int &coxa_offset, int &femur_offset, int &tibia_offset) : LegState(&state),
+      | [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:59:18:[m[K [01;35m[Kwarning: [m[K‘[01m[KHexaKinematics::Kinematics::FEMUR_SERVO_OFFSET[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   59 |             int& [01;35m[KFEMUR_SERVO_OFFSET[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:58:18:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kint& HexaKinematics::Kinematics::TIBIA_SERVO_OFFSET[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   58 |             int& [01;35m[KTIBIA_SERVO_OFFSET[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:7:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+    7 | [01;35m[KKinematics[m[K::Kinematics(int &leg_id, LegInfo &state, int &coxa_offset, int &femur_offset, int &tibia_offset) : LegState(&state),
+      | [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:58:18:[m[K [01;35m[Kwarning: [m[K‘[01m[KHexaKinematics::Kinematics::TIBIA_SERVO_OFFSET[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   58 |             int& [01;35m[KTIBIA_SERVO_OFFSET[m[K;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:55:17:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kint HexaKinematics::Kinematics::Leg_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   55 |             int [01;35m[KLeg_id[m[K = 0;
+      |                 [01;35m[K^~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:7:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+    7 | [01;35m[KKinematics[m[K::Kinematics(int &leg_id, LegInfo &state, int &coxa_offset, int &femur_offset, int &tibia_offset) : LegState(&state),
+      | [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:[m[K In member function ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KPerformKinematics[m[K(geometry_msgs::msg::Point, int)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:20:10:[m[K [01;31m[Kerror: [m[K‘[01m[Klock_guard[m[K’ is not a member of ‘[01m[Kstd[m[K’
+   20 |     std::[01;31m[Klock_guard[m[K<std::mutex> lock(mutex);
+      |          [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::lock_guard[m[K’ is defined in header ‘[01m[K<mutex>[m[K’; did you forget to ‘[01m[K#include <mutex>[m[K’?
+    1 | #include "hexapod_kinematics/HexaKinematics.hpp"
+  +++ |+[32m[K#include <mutex>[m[K
+    2 | 
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:20:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kmutex[m[K’ is not a member of ‘[01m[Kstd[m[K’
+   20 |     std::lock_guard<std::[01;31m[Kmutex[m[K> lock(mutex);
+      |                          [01;31m[K^~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:20:26:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::mutex[m[K’ is defined in header ‘[01m[K<mutex>[m[K’; did you forget to ‘[01m[K#include <mutex>[m[K’?
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:20:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kmutex[m[K’ was not declared in this scope
+   20 |     std::lock_guard<std::mutex> lock([01;31m[Kmutex[m[K);
+      |                                      [01;31m[K^~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:20:38:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::mutex[m[K’ is defined in header ‘[01m[K<mutex>[m[K’; did you forget to ‘[01m[K#include <mutex>[m[K’?
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:20:33:[m[K [01;31m[Kerror: [m[K‘[01m[Klock[m[K’ was not declared in this scope
+   20 |     std::lock_guard<std::mutex> [01;31m[Klock[m[K(mutex);
+      |                                 [01;31m[K^~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:20:33:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::lock[m[K’ is defined in header ‘[01m[K<mutex>[m[K’; did you forget to ‘[01m[K#include <mutex>[m[K’?
+gmake[2]: *** [CMakeFiles/HexaKinematicsSolver.dir/build.make:76: CMakeFiles/HexaKinematicsSolver.dir/src/HexaKinematics.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/HexaKinematicsSolver.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

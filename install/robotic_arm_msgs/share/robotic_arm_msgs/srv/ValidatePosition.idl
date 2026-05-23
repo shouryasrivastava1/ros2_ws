@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from robotic_arm_msgs/srv/ValidatePosition.srv
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/JointState.idl"
+
+module robotic_arm_msgs {
+  module srv {
+    struct ValidatePosition_Request {
+      string position_name;
+
+      sensor_msgs::msg::JointState state;
+    };
+    struct ValidatePosition_Response {
+      boolean result;
+    };
+  };
+};

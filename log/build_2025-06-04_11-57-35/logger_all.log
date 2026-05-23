@@ -1,0 +1,103 @@
+[0.319s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--base-path', 'src/ros2_control_learn', '--packages-select', 'simple_servo_hardware_interface']
+[0.319s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['src/ros2_control_learn'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['simple_servo_hardware_interface'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x77f37c3a8470>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x77f37c37ee10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x77f37c37ee10>>, mixin_verb=('build',))
+[0.428s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.429s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.429s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.429s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.429s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.429s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn'
+[0.429s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extensions ['ignore', 'ignore_ament_install']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extension 'ignore'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extension 'ignore_ament_install'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extensions ['colcon_pkg']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extension 'colcon_pkg'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extensions ['colcon_meta']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extension 'colcon_meta'
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extensions ['ros']
+[0.430s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extension 'ros'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extensions ['cmake', 'python']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extension 'cmake'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extension 'python'
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extensions ['python_setup_py']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn) by extension 'python_setup_py'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_controller) by extension 'ignore'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_controller) by extension 'ignore_ament_install'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_controller) by extensions ['colcon_pkg']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_controller) by extension 'colcon_pkg'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_controller) by extensions ['colcon_meta']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_controller) by extension 'colcon_meta'
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_controller) by extensions ['ros']
+[0.482s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_controller) by extension 'ros'
+[0.487s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_control_learn/simple_servo_controller' with type 'ros.ament_cmake' and name 'simple_servo_controller'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_hardware_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_hardware_interface) by extension 'ignore'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_hardware_interface) by extension 'ignore_ament_install'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_hardware_interface) by extensions ['colcon_pkg']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_hardware_interface) by extension 'colcon_pkg'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_hardware_interface) by extensions ['colcon_meta']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_hardware_interface) by extension 'colcon_meta'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_hardware_interface) by extensions ['ros']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_learn/simple_servo_hardware_interface) by extension 'ros'
+[0.490s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_control_learn/simple_servo_hardware_interface' with type 'ros.ament_cmake' and name 'simple_servo_hardware_interface'
+[0.490s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.536s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'simple_servo_controller' in 'src/ros2_control_learn/simple_servo_controller'
+[0.537s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.537s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.541s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/shourya_srivastava/Documents/ros2_ws/install
+[0.546s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 369 installed packages in /opt/ros/jazzy
+[0.548s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.697s] Level 5:colcon.colcon_core.verb:set package 'simple_servo_hardware_interface' build argument 'cmake_args' from command line to 'None'
+[0.697s] Level 5:colcon.colcon_core.verb:set package 'simple_servo_hardware_interface' build argument 'cmake_target' from command line to 'None'
+[0.697s] Level 5:colcon.colcon_core.verb:set package 'simple_servo_hardware_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.697s] Level 5:colcon.colcon_core.verb:set package 'simple_servo_hardware_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.697s] Level 5:colcon.colcon_core.verb:set package 'simple_servo_hardware_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.697s] Level 5:colcon.colcon_core.verb:set package 'simple_servo_hardware_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.697s] Level 5:colcon.colcon_core.verb:set package 'simple_servo_hardware_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.697s] Level 5:colcon.colcon_core.verb:set package 'simple_servo_hardware_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.697s] Level 5:colcon.colcon_core.verb:set package 'simple_servo_hardware_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.698s] DEBUG:colcon.colcon_core.verb:Building package 'simple_servo_hardware_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface', 'merge_install': False, 'path': '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface', 'symlink_install': False, 'test_result_base': None}
+[0.698s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.699s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.700s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface' with build type 'ament_cmake'
+[0.700s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface'
+[0.704s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.705s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.705s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.726s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface -DCMAKE_INSTALL_PREFIX=/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface
+[3.128s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface -DCMAKE_INSTALL_PREFIX=/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface
+[3.131s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface -- -j4 -l4
+[15.211s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface -- -j4 -l4
+[15.232s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface
+[15.254s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface
+[15.255s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(simple_servo_hardware_interface)
+[15.260s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface' for CMake module files
+[15.261s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface' for CMake config files
+[15.262s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/bin'
+[15.262s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib/pkgconfig/simple_servo_hardware_interface.pc'
+[15.262s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib/python3.12/site-packages'
+[15.263s] Level 1:colcon.colcon_core.environment:checking '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/bin'
+[15.263s] INFO:colcon.colcon_core.shell:Creating package script '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/package.ps1'
+[15.265s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/package.dsv'
+[15.266s] INFO:colcon.colcon_core.shell:Creating package script '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/package.sh'
+[15.267s] INFO:colcon.colcon_core.shell:Creating package script '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/package.bash'
+[15.268s] INFO:colcon.colcon_core.shell:Creating package script '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/package.zsh'
+[15.269s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/colcon-core/packages/simple_servo_hardware_interface)
+[15.279s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[15.280s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[15.280s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[15.280s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[15.295s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[15.295s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[15.295s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[15.330s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[15.331s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shourya_srivastava/Documents/ros2_ws/install/local_setup.ps1'
+[15.334s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/shourya_srivastava/Documents/ros2_ws/install/_local_setup_util_ps1.py'
+[15.340s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shourya_srivastava/Documents/ros2_ws/install/setup.ps1'
+[15.344s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shourya_srivastava/Documents/ros2_ws/install/local_setup.sh'
+[15.348s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/shourya_srivastava/Documents/ros2_ws/install/_local_setup_util_sh.py'
+[15.350s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shourya_srivastava/Documents/ros2_ws/install/setup.sh'
+[15.356s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shourya_srivastava/Documents/ros2_ws/install/local_setup.bash'
+[15.358s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shourya_srivastava/Documents/ros2_ws/install/setup.bash'
+[15.362s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/shourya_srivastava/Documents/ros2_ws/install/local_setup.zsh'
+[15.364s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/shourya_srivastava/Documents/ros2_ws/install/setup.zsh'

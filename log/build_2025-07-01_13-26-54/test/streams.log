@@ -1,0 +1,53 @@
+[0.038s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/shourya_srivastava/Documents/ros2_ws/src/test -DCMAKE_INSTALL_PREFIX=/home/shourya_srivastava/Documents/ros2_ws/install/test
+[1.068s] -- The C compiler identification is GNU 13.3.0
+[1.808s] -- The CXX compiler identification is GNU 13.3.0
+[1.882s] -- Detecting C compiler ABI info
+[2.199s] -- Detecting C compiler ABI info - done
+[2.226s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.227s] -- Detecting C compile features
+[2.229s] -- Detecting C compile features - done
+[2.261s] -- Detecting CXX compiler ABI info
+[2.567s] -- Detecting CXX compiler ABI info - done
+[2.590s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.591s] -- Detecting CXX compile features
+[2.592s] -- Detecting CXX compile features - done
+[2.683s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[3.180s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.654s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[3.940s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[4.015s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[4.125s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.215s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.596s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[4.613s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[5.116s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[5.188s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[5.264s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.595s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[5.724s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[6.065s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[6.069s] -- Found Threads: TRUE  
+[6.168s] -- Performing Test HAVE_STDATOMIC
+[6.734s] -- Performing Test HAVE_STDATOMIC - Success
+[6.737s] -- Found WrapAtomic: TRUE  
+[6.857s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[6.861s] -- Found WrapOpenGL: TRUE  
+[7.016s] -- Found XKB: /usr/lib/x86_64-linux-gnu/libxkbcommon.so (found suitable version "1.6.0", minimum required is "0.5.0") 
+[7.122s] -- Found WrapVulkanHeaders: /usr/include  
+[7.444s] -- Configuring done (7.4s)
+[7.483s] -- Generating done (0.0s)
+[7.484s] [31mCMake Error at CMakeLists.txt:28 (target_link_libraries):
+[7.484s]   Target "meow" links to:
+[7.484s] 
+[7.484s]     Qt5::Widgets
+[7.485s] 
+[7.485s]   but the target was not found.  Possible reasons include:
+[7.485s] 
+[7.485s]     * There is a typo in the target name.
+[7.485s]     * A find_package call is missing for an IMPORTED target.
+[7.486s]     * An ALIAS target is missing.
+[7.488s] 
+[7.488s] 
+[7.488s] [0m
+[7.489s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[7.521s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/test' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/shourya_srivastava/Documents/ros2_ws/src/test -DCMAKE_INSTALL_PREFIX=/home/shourya_srivastava/Documents/ros2_ws/install/test

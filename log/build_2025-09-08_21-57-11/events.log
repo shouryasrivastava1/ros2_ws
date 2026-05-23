@@ -1,0 +1,578 @@
+[0.000000] (-) TimerEvent: {}
+[0.000819] (apriltag) JobQueued: {'identifier': 'apriltag', 'dependencies': OrderedDict()}
+[0.000970] (apriltag) JobStarted: {'identifier': 'apriltag'}
+[0.064415] (apriltag) JobProgress: {'identifier': 'apriltag', 'progress': 'cmake'}
+[0.065454] (apriltag) Command: {'cmd': ['/usr/bin/cmake', '/home/shourya_srivastava/Documents/ros2_ws/src/libraries/apriltag', '-DCMAKE_INSTALL_PREFIX=/home/shourya_srivastava/Documents/ros2_ws/install/apriltag'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/apriltag', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1757346096', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava/Documents/ros2_ws/src/libraries', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '12002', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '2', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:gs0%~%jc{EhEk$xL5yi_t2NF{Ey3?)EdbtXy>Gs9', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/apriltag', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/0', 'PYTHONPATH': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.098432] (-) TimerEvent: {}
+[0.198813] (-) TimerEvent: {}
+[0.299244] (-) TimerEvent: {}
+[0.399737] (-) TimerEvent: {}
+[0.500040] (-) TimerEvent: {}
+[0.600420] (-) TimerEvent: {}
+[0.700801] (-) TimerEvent: {}
+[0.801244] (-) TimerEvent: {}
+[0.901613] (-) TimerEvent: {}
+[1.002010] (-) TimerEvent: {}
+[1.102566] (-) TimerEvent: {}
+[1.202998] (-) TimerEvent: {}
+[1.303603] (-) TimerEvent: {}
+[1.404765] (-) TimerEvent: {}
+[1.505395] (-) TimerEvent: {}
+[1.584428] (apriltag) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[1.605710] (-) TimerEvent: {}
+[1.697195] (apriltag) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.706333] (-) TimerEvent: {}
+[1.807043] (-) TimerEvent: {}
+[1.907791] (-) TimerEvent: {}
+[2.008357] (-) TimerEvent: {}
+[2.108788] (-) TimerEvent: {}
+[2.207842] (apriltag) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.209043] (-) TimerEvent: {}
+[2.250339] (apriltag) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.254772] (apriltag) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.259304] (apriltag) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.265544] (apriltag) StdoutLine: {'line': b"-- Setting build type to 'Release' as none was specified.\n"}
+[2.273614] (apriltag) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[2.311263] (-) TimerEvent: {}
+[2.411954] (-) TimerEvent: {}
+[2.514769] (-) TimerEvent: {}
+[2.615185] (-) TimerEvent: {}
+[2.716171] (-) TimerEvent: {}
+[2.753548] (apriltag) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[2.761539] (apriltag) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[2.816728] (-) TimerEvent: {}
+[2.919364] (-) TimerEvent: {}
+[3.019835] (-) TimerEvent: {}
+[3.138189] (-) TimerEvent: {}
+[3.239428] (-) TimerEvent: {}
+[3.340345] (-) TimerEvent: {}
+[3.441531] (-) TimerEvent: {}
+[3.547397] (-) TimerEvent: {}
+[3.648428] (-) TimerEvent: {}
+[3.749003] (-) TimerEvent: {}
+[3.849627] (-) TimerEvent: {}
+[3.951793] (-) TimerEvent: {}
+[4.053337] (-) TimerEvent: {}
+[4.153721] (-) TimerEvent: {}
+[4.256180] (-) TimerEvent: {}
+[4.356645] (-) TimerEvent: {}
+[4.457247] (-) TimerEvent: {}
+[4.557569] (-) TimerEvent: {}
+[4.660863] (-) TimerEvent: {}
+[4.761309] (-) TimerEvent: {}
+[4.861916] (-) TimerEvent: {}
+[4.963932] (-) TimerEvent: {}
+[5.065961] (-) TimerEvent: {}
+[5.166320] (-) TimerEvent: {}
+[5.266814] (-) TimerEvent: {}
+[5.367812] (-) TimerEvent: {}
+[5.468381] (-) TimerEvent: {}
+[5.568755] (-) TimerEvent: {}
+[5.669147] (-) TimerEvent: {}
+[5.769523] (-) TimerEvent: {}
+[5.870044] (-) TimerEvent: {}
+[5.970712] (-) TimerEvent: {}
+[6.074624] (-) TimerEvent: {}
+[6.175158] (-) TimerEvent: {}
+[6.276176] (-) TimerEvent: {}
+[6.335239] (apriltag) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[6.376649] (-) TimerEvent: {}
+[6.407253] (apriltag) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[6.476809] (-) TimerEvent: {}
+[6.577534] (-) TimerEvent: {}
+[6.678141] (-) TimerEvent: {}
+[6.782906] (-) TimerEvent: {}
+[6.814185] (apriltag) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[6.866620] (apriltag) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[6.868953] (apriltag) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[6.873850] (apriltag) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[6.890915] (-) TimerEvent: {}
+[6.904994] (apriltag) StdoutLine: {'line': b'-- Configuring done (6.5s)\n'}
+[6.991475] (-) TimerEvent: {}
+[7.091834] (apriltag) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[7.092321] (-) TimerEvent: {}
+[7.106984] (apriltag) StdoutLine: {'line': b'-- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/apriltag\n'}
+[7.186166] (apriltag) CommandEnded: {'returncode': 0}
+[7.187234] (apriltag) JobProgress: {'identifier': 'apriltag', 'progress': 'build'}
+[7.187304] (apriltag) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shourya_srivastava/Documents/ros2_ws/build/apriltag', '--', '-j4', '-l4'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/apriltag', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1757346096', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava/Documents/ros2_ws/src/libraries', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '12002', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '2', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:gs0%~%jc{EhEk$xL5yi_t2NF{Ey3?)EdbtXy>Gs9', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/apriltag', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/0', 'PYTHONPATH': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[7.194215] (-) TimerEvent: {}
+[7.294716] (-) TimerEvent: {}
+[7.374384] (apriltag) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/apriltag.c.o\x1b[0m\n'}
+[7.394836] (-) TimerEvent: {}
+[7.496206] (-) TimerEvent: {}
+[7.596786] (-) TimerEvent: {}
+[7.697181] (-) TimerEvent: {}
+[7.797577] (-) TimerEvent: {}
+[7.898193] (-) TimerEvent: {}
+[8.000237] (-) TimerEvent: {}
+[8.100655] (-) TimerEvent: {}
+[8.201024] (-) TimerEvent: {}
+[8.301570] (-) TimerEvent: {}
+[8.402140] (-) TimerEvent: {}
+[8.502527] (-) TimerEvent: {}
+[8.603086] (-) TimerEvent: {}
+[8.703682] (-) TimerEvent: {}
+[8.805116] (-) TimerEvent: {}
+[8.908209] (-) TimerEvent: {}
+[9.009280] (-) TimerEvent: {}
+[9.112121] (-) TimerEvent: {}
+[9.213579] (-) TimerEvent: {}
+[9.314474] (-) TimerEvent: {}
+[9.416040] (-) TimerEvent: {}
+[9.516503] (-) TimerEvent: {}
+[9.616848] (-) TimerEvent: {}
+[9.717250] (-) TimerEvent: {}
+[9.818247] (-) TimerEvent: {}
+[9.920209] (-) TimerEvent: {}
+[10.020680] (-) TimerEvent: {}
+[10.123223] (-) TimerEvent: {}
+[10.223781] (-) TimerEvent: {}
+[10.327179] (-) TimerEvent: {}
+[10.427652] (-) TimerEvent: {}
+[10.528172] (-) TimerEvent: {}
+[10.628711] (-) TimerEvent: {}
+[10.729337] (-) TimerEvent: {}
+[10.829813] (-) TimerEvent: {}
+[10.909993] (apriltag) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/apriltag_quad_thresh.c.o\x1b[0m\n'}
+[10.930164] (-) TimerEvent: {}
+[11.030632] (-) TimerEvent: {}
+[11.131043] (-) TimerEvent: {}
+[11.231785] (-) TimerEvent: {}
+[11.333203] (-) TimerEvent: {}
+[11.433757] (-) TimerEvent: {}
+[11.534272] (-) TimerEvent: {}
+[11.634864] (-) TimerEvent: {}
+[11.738475] (-) TimerEvent: {}
+[11.839121] (-) TimerEvent: {}
+[11.939656] (-) TimerEvent: {}
+[12.043180] (-) TimerEvent: {}
+[12.143667] (-) TimerEvent: {}
+[12.244117] (-) TimerEvent: {}
+[12.345352] (-) TimerEvent: {}
+[12.445859] (-) TimerEvent: {}
+[12.546391] (-) TimerEvent: {}
+[12.651165] (-) TimerEvent: {}
+[12.751560] (-) TimerEvent: {}
+[12.852085] (-) TimerEvent: {}
+[12.955018] (-) TimerEvent: {}
+[13.056336] (-) TimerEvent: {}
+[13.156751] (-) TimerEvent: {}
+[13.257407] (-) TimerEvent: {}
+[13.358017] (-) TimerEvent: {}
+[13.458669] (-) TimerEvent: {}
+[13.559196] (-) TimerEvent: {}
+[13.659791] (-) TimerEvent: {}
+[13.763126] (-) TimerEvent: {}
+[13.864063] (-) TimerEvent: {}
+[13.964729] (-) TimerEvent: {}
+[14.065653] (-) TimerEvent: {}
+[14.166294] (-) TimerEvent: {}
+[14.266779] (-) TimerEvent: {}
+[14.367232] (-) TimerEvent: {}
+[14.467603] (-) TimerEvent: {}
+[14.568300] (-) TimerEvent: {}
+[14.669690] (-) TimerEvent: {}
+[14.687985] (apriltag) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/g2d.c.o\x1b[0m\n'}
+[14.769887] (-) TimerEvent: {}
+[14.870857] (-) TimerEvent: {}
+[14.972276] (-) TimerEvent: {}
+[15.075771] (-) TimerEvent: {}
+[15.176333] (-) TimerEvent: {}
+[15.278200] (-) TimerEvent: {}
+[15.332806] (apriltag) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/getopt.c.o\x1b[0m\n'}
+[15.378322] (-) TimerEvent: {}
+[15.478783] (-) TimerEvent: {}
+[15.579476] (-) TimerEvent: {}
+[15.679982] (-) TimerEvent: {}
+[15.780576] (-) TimerEvent: {}
+[15.909715] (-) TimerEvent: {}
+[16.010198] (-) TimerEvent: {}
+[16.111239] (-) TimerEvent: {}
+[16.211746] (-) TimerEvent: {}
+[16.212081] (apriltag) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/homography.c.o\x1b[0m\n'}
+[16.311924] (-) TimerEvent: {}
+[16.412959] (-) TimerEvent: {}
+[16.513351] (-) TimerEvent: {}
+[16.613978] (-) TimerEvent: {}
+[16.714652] (-) TimerEvent: {}
+[16.815054] (-) TimerEvent: {}
+[16.876771] (apriltag) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/image_u8.c.o\x1b[0m\n'}
+[16.915191] (-) TimerEvent: {}
+[17.015564] (-) TimerEvent: {}
+[17.116252] (-) TimerEvent: {}
+[17.216656] (-) TimerEvent: {}
+[17.317189] (-) TimerEvent: {}
+[17.418075] (-) TimerEvent: {}
+[17.518598] (-) TimerEvent: {}
+[17.619133] (-) TimerEvent: {}
+[17.720126] (-) TimerEvent: {}
+[17.820778] (-) TimerEvent: {}
+[17.890977] (apriltag) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/image_u8_parallel.c.o\x1b[0m\n'}
+[17.920935] (-) TimerEvent: {}
+[18.021427] (-) TimerEvent: {}
+[18.122489] (-) TimerEvent: {}
+[18.224137] (-) TimerEvent: {}
+[18.326364] (-) TimerEvent: {}
+[18.399456] (apriltag) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/image_u8x3.c.o\x1b[0m\n'}
+[18.426500] (-) TimerEvent: {}
+[18.527009] (-) TimerEvent: {}
+[18.628517] (-) TimerEvent: {}
+[18.729150] (-) TimerEvent: {}
+[18.830485] (-) TimerEvent: {}
+[18.932291] (-) TimerEvent: {}
+[19.032682] (-) TimerEvent: {}
+[19.133157] (-) TimerEvent: {}
+[19.181005] (apriltag) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/image_u8x4.c.o\x1b[0m\n'}
+[19.238476] (-) TimerEvent: {}
+[19.339907] (-) TimerEvent: {}
+[19.440507] (-) TimerEvent: {}
+[19.542974] (-) TimerEvent: {}
+[19.646001] (-) TimerEvent: {}
+[19.746598] (-) TimerEvent: {}
+[19.841849] (apriltag) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/matd.c.o\x1b[0m\n'}
+[19.847079] (-) TimerEvent: {}
+[19.948633] (-) TimerEvent: {}
+[20.052298] (-) TimerEvent: {}
+[20.157217] (-) TimerEvent: {}
+[20.259081] (-) TimerEvent: {}
+[20.360853] (-) TimerEvent: {}
+[20.461581] (-) TimerEvent: {}
+[20.562136] (-) TimerEvent: {}
+[20.662687] (-) TimerEvent: {}
+[20.763281] (-) TimerEvent: {}
+[20.864012] (-) TimerEvent: {}
+[20.964795] (-) TimerEvent: {}
+[21.065982] (-) TimerEvent: {}
+[21.166434] (-) TimerEvent: {}
+[21.267077] (-) TimerEvent: {}
+[21.368570] (-) TimerEvent: {}
+[21.470233] (-) TimerEvent: {}
+[21.571806] (-) TimerEvent: {}
+[21.672623] (-) TimerEvent: {}
+[21.773207] (-) TimerEvent: {}
+[21.875209] (-) TimerEvent: {}
+[21.975680] (-) TimerEvent: {}
+[22.076334] (-) TimerEvent: {}
+[22.164887] (apriltag) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/pam.c.o\x1b[0m\n'}
+[22.176483] (-) TimerEvent: {}
+[22.277154] (-) TimerEvent: {}
+[22.377597] (-) TimerEvent: {}
+[22.447563] (apriltag) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/pjpeg-idct.c.o\x1b[0m\n'}
+[22.477745] (-) TimerEvent: {}
+[22.578894] (-) TimerEvent: {}
+[22.679408] (-) TimerEvent: {}
+[22.779763] (-) TimerEvent: {}
+[22.880141] (-) TimerEvent: {}
+[22.981165] (-) TimerEvent: {}
+[23.081546] (-) TimerEvent: {}
+[23.181943] (-) TimerEvent: {}
+[23.282296] (-) TimerEvent: {}
+[23.382700] (-) TimerEvent: {}
+[23.483750] (-) TimerEvent: {}
+[23.585062] (-) TimerEvent: {}
+[23.686854] (-) TimerEvent: {}
+[23.787699] (-) TimerEvent: {}
+[23.891221] (-) TimerEvent: {}
+[23.907896] (apriltag) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/pjpeg.c.o\x1b[0m\n'}
+[23.991416] (-) TimerEvent: {}
+[24.091959] (-) TimerEvent: {}
+[24.193661] (-) TimerEvent: {}
+[24.294831] (-) TimerEvent: {}
+[24.396370] (-) TimerEvent: {}
+[24.496774] (-) TimerEvent: {}
+[24.597161] (-) TimerEvent: {}
+[24.697539] (-) TimerEvent: {}
+[24.797992] (-) TimerEvent: {}
+[24.898447] (-) TimerEvent: {}
+[24.999790] (-) TimerEvent: {}
+[25.103174] (-) TimerEvent: {}
+[25.203622] (-) TimerEvent: {}
+[25.305869] (-) TimerEvent: {}
+[25.407259] (-) TimerEvent: {}
+[25.507931] (-) TimerEvent: {}
+[25.610380] (-) TimerEvent: {}
+[25.710944] (-) TimerEvent: {}
+[25.811369] (-) TimerEvent: {}
+[25.911752] (-) TimerEvent: {}
+[26.012272] (-) TimerEvent: {}
+[26.112743] (-) TimerEvent: {}
+[26.128605] (apriltag) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/pnm.c.o\x1b[0m\n'}
+[26.212891] (-) TimerEvent: {}
+[26.313381] (-) TimerEvent: {}
+[26.344324] (apriltag) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/pthreads_cross.c.o\x1b[0m\n'}
+[26.413513] (-) TimerEvent: {}
+[26.502315] (apriltag) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/string_util.c.o\x1b[0m\n'}
+[26.515745] (-) TimerEvent: {}
+[26.618009] (-) TimerEvent: {}
+[26.718493] (-) TimerEvent: {}
+[26.819130] (-) TimerEvent: {}
+[26.923257] (-) TimerEvent: {}
+[27.023960] (-) TimerEvent: {}
+[27.125224] (-) TimerEvent: {}
+[27.226708] (-) TimerEvent: {}
+[27.327495] (apriltag) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/svd22.c.o\x1b[0m\n'}
+[27.327843] (-) TimerEvent: {}
+[27.428264] (-) TimerEvent: {}
+[27.496137] (apriltag) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/time_util.c.o\x1b[0m\n'}
+[27.528384] (-) TimerEvent: {}
+[27.629504] (-) TimerEvent: {}
+[27.726315] (apriltag) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/unionfind.c.o\x1b[0m\n'}
+[27.729622] (-) TimerEvent: {}
+[27.818367] (apriltag) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/workerpool.c.o\x1b[0m\n'}
+[27.829750] (-) TimerEvent: {}
+[27.930105] (-) TimerEvent: {}
+[28.030465] (-) TimerEvent: {}
+[28.115224] (apriltag) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/zarray.c.o\x1b[0m\n'}
+[28.132246] (-) TimerEvent: {}
+[28.233045] (-) TimerEvent: {}
+[28.254220] (apriltag) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/zhash.c.o\x1b[0m\n'}
+[28.333223] (-) TimerEvent: {}
+[28.435041] (-) TimerEvent: {}
+[28.538293] (-) TimerEvent: {}
+[28.639932] (-) TimerEvent: {}
+[28.740970] (-) TimerEvent: {}
+[28.784225] (apriltag) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/common/zmaxheap.c.o\x1b[0m\n'}
+[28.841277] (-) TimerEvent: {}
+[28.941702] (-) TimerEvent: {}
+[29.042176] (-) TimerEvent: {}
+[29.144341] (-) TimerEvent: {}
+[29.245772] (-) TimerEvent: {}
+[29.253726] (apriltag) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/tag16h5.c.o\x1b[0m\n'}
+[29.345933] (-) TimerEvent: {}
+[29.446474] (apriltag) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/tag25h9.c.o\x1b[0m\n'}
+[29.446888] (-) TimerEvent: {}
+[29.547278] (-) TimerEvent: {}
+[29.648928] (-) TimerEvent: {}
+[29.659886] (apriltag) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/tag36h10.c.o\x1b[0m\n'}
+[29.750069] (-) TimerEvent: {}
+[29.850725] (-) TimerEvent: {}
+[29.907946] (apriltag) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/tag36h11.c.o\x1b[0m\n'}
+[29.951130] (-) TimerEvent: {}
+[30.053488] (-) TimerEvent: {}
+[30.126257] (apriltag) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/tagCircle21h7.c.o\x1b[0m\n'}
+[30.151794] (-) TimerEvent: {}
+[30.252829] (-) TimerEvent: {}
+[30.332444] (apriltag) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/tagCircle49h12.c.o\x1b[0m\n'}
+[30.353015] (-) TimerEvent: {}
+[30.454118] (-) TimerEvent: {}
+[30.555657] (-) TimerEvent: {}
+[30.659330] (-) TimerEvent: {}
+[30.759972] (-) TimerEvent: {}
+[30.868061] (-) TimerEvent: {}
+[30.969253] (-) TimerEvent: {}
+[30.991478] (apriltag) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/tagCustom48h12.c.o\x1b[0m\n'}
+[31.069696] (-) TimerEvent: {}
+[31.170212] (-) TimerEvent: {}
+[31.270985] (-) TimerEvent: {}
+[31.372170] (-) TimerEvent: {}
+[31.462543] (apriltag) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/tagStandard41h12.c.o\x1b[0m\n'}
+[31.472317] (-) TimerEvent: {}
+[31.573566] (-) TimerEvent: {}
+[31.676980] (-) TimerEvent: {}
+[31.691713] (apriltag) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/tagStandard52h13.c.o\x1b[0m\n'}
+[31.777224] (-) TimerEvent: {}
+[31.877810] (-) TimerEvent: {}
+[31.978548] (-) TimerEvent: {}
+[32.079246] (-) TimerEvent: {}
+[32.179676] (-) TimerEvent: {}
+[32.262077] (apriltag) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding C object CMakeFiles/apriltag.dir/apriltag_pose.c.o\x1b[0m\n'}
+[32.279794] (-) TimerEvent: {}
+[32.380170] (-) TimerEvent: {}
+[32.480556] (-) TimerEvent: {}
+[32.583253] (-) TimerEvent: {}
+[32.683665] (-) TimerEvent: {}
+[32.784199] (-) TimerEvent: {}
+[32.887219] (-) TimerEvent: {}
+[32.987718] (-) TimerEvent: {}
+[33.088342] (-) TimerEvent: {}
+[33.133461] (apriltag) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library libapriltag.so\x1b[0m\n'}
+[33.189193] (-) TimerEvent: {}
+[33.289642] (-) TimerEvent: {}
+[33.373689] (apriltag) StdoutLine: {'line': b'[ 80%] Built target apriltag\n'}
+[33.390899] (-) TimerEvent: {}
+[33.444870] (apriltag) StdoutLine: {'line': b'[ 83%] \x1b[34m\x1b[1mGenerating apriltag_detect_docstring.h, apriltag_detect_docstring.cxx\x1b[0m\n'}
+[33.491232] (-) TimerEvent: {}
+[33.514079] (apriltag) StdoutLine: {'line': b'[ 85%] \x1b[34m\x1b[1mGenerating apriltag_py_type_docstring.h, apriltag_py_type_docstring.cxx\x1b[0m\n'}
+[33.591360] (-) TimerEvent: {}
+[33.647204] (apriltag) StdoutLine: {'line': b'[ 85%] Built target apriltag_py_docstrings\n'}
+[33.692161] (-) TimerEvent: {}
+[33.720270] (apriltag) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding CXX object CMakeFiles/opencv_demo.dir/example/opencv_demo.cc.o\x1b[0m\n'}
+[33.792294] (-) TimerEvent: {}
+[33.892764] (-) TimerEvent: {}
+[33.993162] (-) TimerEvent: {}
+[34.094211] (-) TimerEvent: {}
+[34.194856] (-) TimerEvent: {}
+[34.296388] (-) TimerEvent: {}
+[34.396863] (-) TimerEvent: {}
+[34.497442] (-) TimerEvent: {}
+[34.598704] (-) TimerEvent: {}
+[34.699223] (-) TimerEvent: {}
+[34.801222] (-) TimerEvent: {}
+[34.902392] (-) TimerEvent: {}
+[35.003393] (-) TimerEvent: {}
+[35.104250] (-) TimerEvent: {}
+[35.206030] (-) TimerEvent: {}
+[35.307166] (-) TimerEvent: {}
+[35.407570] (-) TimerEvent: {}
+[35.508203] (-) TimerEvent: {}
+[35.609056] (-) TimerEvent: {}
+[35.710022] (-) TimerEvent: {}
+[35.811174] (-) TimerEvent: {}
+[35.911593] (-) TimerEvent: {}
+[36.011986] (-) TimerEvent: {}
+[36.112428] (-) TimerEvent: {}
+[36.212826] (-) TimerEvent: {}
+[36.313682] (-) TimerEvent: {}
+[36.417254] (-) TimerEvent: {}
+[36.520196] (-) TimerEvent: {}
+[36.621540] (-) TimerEvent: {}
+[36.721980] (-) TimerEvent: {}
+[36.822611] (-) TimerEvent: {}
+[36.923185] (-) TimerEvent: {}
+[37.024695] (-) TimerEvent: {}
+[37.126117] (-) TimerEvent: {}
+[37.226715] (-) TimerEvent: {}
+[37.327501] (-) TimerEvent: {}
+[37.427884] (-) TimerEvent: {}
+[37.528517] (-) TimerEvent: {}
+[37.628969] (-) TimerEvent: {}
+[37.733506] (-) TimerEvent: {}
+[37.834020] (-) TimerEvent: {}
+[37.935202] (-) TimerEvent: {}
+[38.037217] (-) TimerEvent: {}
+[38.137711] (-) TimerEvent: {}
+[38.238329] (-) TimerEvent: {}
+[38.342391] (-) TimerEvent: {}
+[38.444172] (-) TimerEvent: {}
+[38.545538] (-) TimerEvent: {}
+[38.656521] (-) TimerEvent: {}
+[38.757185] (-) TimerEvent: {}
+[38.857686] (-) TimerEvent: {}
+[38.958212] (-) TimerEvent: {}
+[39.058985] (-) TimerEvent: {}
+[39.159446] (-) TimerEvent: {}
+[39.260115] (-) TimerEvent: {}
+[39.360478] (-) TimerEvent: {}
+[39.460855] (-) TimerEvent: {}
+[39.561241] (-) TimerEvent: {}
+[39.661999] (-) TimerEvent: {}
+[39.763118] (-) TimerEvent: {}
+[39.865575] (-) TimerEvent: {}
+[39.966060] (-) TimerEvent: {}
+[40.067644] (-) TimerEvent: {}
+[40.168366] (-) TimerEvent: {}
+[40.268794] (-) TimerEvent: {}
+[40.360304] (apriltag) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking CXX executable opencv_demo\x1b[0m\n'}
+[40.368964] (-) TimerEvent: {}
+[40.472428] (-) TimerEvent: {}
+[40.573232] (-) TimerEvent: {}
+[40.673656] (-) TimerEvent: {}
+[40.774159] (-) TimerEvent: {}
+[40.875403] (-) TimerEvent: {}
+[40.976057] (-) TimerEvent: {}
+[41.076970] (-) TimerEvent: {}
+[41.177615] (-) TimerEvent: {}
+[41.278187] (-) TimerEvent: {}
+[41.378611] (-) TimerEvent: {}
+[41.479559] (-) TimerEvent: {}
+[41.581030] (-) TimerEvent: {}
+[41.681833] (-) TimerEvent: {}
+[41.783211] (-) TimerEvent: {}
+[41.884380] (-) TimerEvent: {}
+[41.988475] (-) TimerEvent: {}
+[42.089013] (-) TimerEvent: {}
+[42.190384] (-) TimerEvent: {}
+[42.290870] (-) TimerEvent: {}
+[42.391360] (-) TimerEvent: {}
+[42.492181] (-) TimerEvent: {}
+[42.594853] (-) TimerEvent: {}
+[42.697173] (-) TimerEvent: {}
+[42.800731] (-) TimerEvent: {}
+[42.855243] (apriltag) StdoutLine: {'line': b'[ 90%] Built target opencv_demo\n'}
+[42.901230] (-) TimerEvent: {}
+[42.943431] (apriltag) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/apriltag.cpython-312-x86_64-linux-gnu.dir/apriltag_pywrap.c.o\x1b[0m\n'}
+[43.001426] (-) TimerEvent: {}
+[43.101977] (-) TimerEvent: {}
+[43.202454] (-) TimerEvent: {}
+[43.304058] (-) TimerEvent: {}
+[43.405409] (-) TimerEvent: {}
+[43.505848] (-) TimerEvent: {}
+[43.606325] (-) TimerEvent: {}
+[43.707469] (-) TimerEvent: {}
+[43.759602] (apriltag) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared module apriltag.cpython-312-x86_64-linux-gnu.so\x1b[0m\n'}
+[43.807945] (-) TimerEvent: {}
+[43.908357] (-) TimerEvent: {}
+[43.909400] (apriltag) StdoutLine: {'line': b'[ 95%] Built target apriltag.cpython-312-x86_64-linux-gnu\n'}
+[43.984697] (apriltag) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/apriltag_demo.dir/example/apriltag_demo.c.o\x1b[0m\n'}
+[44.008473] (-) TimerEvent: {}
+[44.108806] (-) TimerEvent: {}
+[44.209179] (-) TimerEvent: {}
+[44.309604] (-) TimerEvent: {}
+[44.382309] (apriltag) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C executable apriltag_demo\x1b[0m\n'}
+[44.410250] (-) TimerEvent: {}
+[44.510677] (-) TimerEvent: {}
+[44.542606] (apriltag) StdoutLine: {'line': b'[100%] Built target apriltag_demo\n'}
+[44.586696] (apriltag) CommandEnded: {'returncode': 0}
+[44.588492] (apriltag) JobProgress: {'identifier': 'apriltag', 'progress': 'install'}
+[44.610803] (-) TimerEvent: {}
+[44.618676] (apriltag) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/shourya_srivastava/Documents/ros2_ws/build/apriltag'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/apriltag', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1757346096', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava/Documents/ros2_ws/src/libraries', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '12002', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '2', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:gs0%~%jc{EhEk$xL5yi_t2NF{Ey3?)EdbtXy>Gs9', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/apriltag', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/0', 'PYTHONPATH': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[44.655846] (apriltag) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[44.657291] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/apriltag.h\n'}
+[44.657750] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/apriltag_math.h\n'}
+[44.658126] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/apriltag_pose.h\n'}
+[44.658442] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/debug_print.h\n'}
+[44.658800] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/doubles.h\n'}
+[44.659164] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/doubles_floats_impl.h\n'}
+[44.659458] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/floats.h\n'}
+[44.659817] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/g2d.h\n'}
+[44.660163] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/getopt.h\n'}
+[44.660487] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/homography.h\n'}
+[44.660769] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/image_types.h\n'}
+[44.661300] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/image_u8.h\n'}
+[44.661922] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/image_u8_parallel.h\n'}
+[44.662353] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/image_u8x3.h\n'}
+[44.662656] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/image_u8x4.h\n'}
+[44.663114] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/matd.h\n'}
+[44.663453] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/math_util.h\n'}
+[44.663832] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/pam.h\n'}
+[44.664239] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/pjpeg.h\n'}
+[44.664637] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/pnm.h\n'}
+[44.665029] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/postscript_utils.h\n'}
+[44.665534] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/pthreads_cross.h\n'}
+[44.666261] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/string_util.h\n'}
+[44.666658] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/svd22.h\n'}
+[44.667031] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/time_util.h\n'}
+[44.667381] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/timeprofile.h\n'}
+[44.667796] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/unionfind.h\n'}
+[44.668196] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/workerpool.h\n'}
+[44.668648] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/zarray.h\n'}
+[44.669199] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/zhash.h\n'}
+[44.669624] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/common/zmaxheap.h\n'}
+[44.670119] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/tag16h5.h\n'}
+[44.670811] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/tag25h9.h\n'}
+[44.672759] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/tag36h10.h\n'}
+[44.673069] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/tag36h11.h\n'}
+[44.674569] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/tagCircle21h7.h\n'}
+[44.674879] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/tagCircle49h12.h\n'}
+[44.675297] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/tagCustom48h12.h\n'}
+[44.675624] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/tagStandard41h12.h\n'}
+[44.675998] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/include/apriltag/tagStandard52h13.h\n'}
+[44.676370] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/libapriltag.so.3.4.5\n'}
+[44.677203] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/libapriltag.so.3\n'}
+[44.679595] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/libapriltag.so\n'}
+[44.681661] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/apriltag/cmake/apriltagTargets.cmake\n'}
+[44.682354] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/apriltag/cmake/apriltagTargets-release.cmake\n'}
+[44.685151] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/apriltag/cmake/apriltagConfig.cmake\n'}
+[44.685617] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/apriltag/cmake/apriltagConfigVersion.cmake\n'}
+[44.685909] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/pkgconfig/apriltag.pc\n'}
+[44.686313] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/python3.12/site-packages/apriltag.cpython-312-x86_64-linux-gnu.so\n'}
+[44.686773] (apriltag) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/python3.12/site-packages/apriltag.cpython-312-x86_64-linux-gnu.so" to ""\n'}
+[44.687292] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/bin/opencv_demo\n'}
+[44.687795] (apriltag) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/bin/opencv_demo" to ""\n'}
+[44.688038] (apriltag) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/apriltag/bin/apriltag_demo\n'}
+[44.691146] (apriltag) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/bin/apriltag_demo" to ""\n'}
+[44.700540] (apriltag) CommandEnded: {'returncode': 0}
+[44.710924] (-) TimerEvent: {}
+[44.811844] (-) TimerEvent: {}
+[44.817468] (apriltag) JobEnded: {'identifier': 'apriltag', 'rc': 0}
+[44.820171] (-) EventReactorShutdown: {}

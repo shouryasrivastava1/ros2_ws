@@ -1,0 +1,104 @@
+[0.000000] (-) TimerEvent: {}
+[0.000414] (-) JobUnselected: {'identifier': 'cource_msgs'}
+[0.000757] (-) JobUnselected: {'identifier': 'cource_pkg'}
+[0.001352] (-) JobUnselected: {'identifier': 'hexapod_Sim'}
+[0.001421] (-) JobUnselected: {'identifier': 'hexapod_control'}
+[0.001461] (-) JobUnselected: {'identifier': 'hexapod_kinematics'}
+[0.001501] (-) JobUnselected: {'identifier': 'hexapod_msgs'}
+[0.001579] (-) JobUnselected: {'identifier': 'robotic_arm'}
+[0.001739] (-) JobUnselected: {'identifier': 'robotic_arm_api'}
+[0.001804] (-) JobUnselected: {'identifier': 'robotic_arm_msgs'}
+[0.001850] (-) JobUnselected: {'identifier': 'simple_servo_controller'}
+[0.001893] (-) JobUnselected: {'identifier': 'simple_servo_hardware_interface'}
+[0.001926] (-) JobUnselected: {'identifier': 'test_pkg'}
+[0.001964] (test) JobQueued: {'identifier': 'test', 'dependencies': OrderedDict()}
+[0.002010] (test) JobStarted: {'identifier': 'test'}
+[0.037003] (test) JobProgress: {'identifier': 'test', 'progress': 'cmake'}
+[0.042114] (test) JobProgress: {'identifier': 'test', 'progress': 'build'}
+[0.045243] (test) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shourya_srivastava/Documents/ros2_ws/build/test', '--', '-j4', '-l4'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/test', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1751352176', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '21484', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '2', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:SXzrqQk$<f4G0tn+o~3@ZkF%V>ylbDgrqxIQw^(e', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/test', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/0', 'PYTHONPATH': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099545] (-) TimerEvent: {}
+[0.199950] (-) TimerEvent: {}
+[0.231780] (test) StdoutLine: {'line': b'[  0%] Built target meow_autogen_timestamp_deps\n'}
+[0.300068] (-) TimerEvent: {}
+[0.400421] (-) TimerEvent: {}
+[0.405226] (test) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target meow\x1b[0m\n'}
+[0.500567] (-) TimerEvent: {}
+[0.501072] (test) StdoutLine: {'line': b'[ 16%] Built target meow_autogen\n'}
+[0.600699] (-) TimerEvent: {}
+[0.701166] (-) TimerEvent: {}
+[0.717316] (test) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/meow.dir/src/mainwindow.cpp.o\x1b[0m\n'}
+[0.801307] (-) TimerEvent: {}
+[0.901628] (-) TimerEvent: {}
+[1.001980] (-) TimerEvent: {}
+[1.102373] (-) TimerEvent: {}
+[1.203072] (-) TimerEvent: {}
+[1.303670] (-) TimerEvent: {}
+[1.404129] (-) TimerEvent: {}
+[1.504717] (-) TimerEvent: {}
+[1.605957] (-) TimerEvent: {}
+[1.706650] (-) TimerEvent: {}
+[1.807292] (-) TimerEvent: {}
+[1.907773] (-) TimerEvent: {}
+[2.008387] (-) TimerEvent: {}
+[2.108702] (-) TimerEvent: {}
+[2.209064] (-) TimerEvent: {}
+[2.309583] (-) TimerEvent: {}
+[2.410401] (-) TimerEvent: {}
+[2.511182] (-) TimerEvent: {}
+[2.612103] (-) TimerEvent: {}
+[2.713188] (-) TimerEvent: {}
+[2.814942] (-) TimerEvent: {}
+[2.915650] (-) TimerEvent: {}
+[3.016045] (-) TimerEvent: {}
+[3.117154] (-) TimerEvent: {}
+[3.217827] (-) TimerEvent: {}
+[3.321807] (-) TimerEvent: {}
+[3.423807] (-) TimerEvent: {}
+[3.525735] (-) TimerEvent: {}
+[3.630653] (-) TimerEvent: {}
+[3.731225] (-) TimerEvent: {}
+[3.831619] (-) TimerEvent: {}
+[3.932196] (-) TimerEvent: {}
+[4.032771] (-) TimerEvent: {}
+[4.133892] (-) TimerEvent: {}
+[4.234302] (-) TimerEvent: {}
+[4.334733] (-) TimerEvent: {}
+[4.436853] (-) TimerEvent: {}
+[4.537603] (-) TimerEvent: {}
+[4.545590] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KMainWindow::\x1b[01;32m\x1b[KMainWindow\x1b[m\x1b[K(QWidget*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.545944] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:11:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslider\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ksender\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.546180] (test) StderrLine: {'line': b'   11 |     \x1b[01;31m\x1b[Kslider\x1b[m\x1b[K = new QSlider();\n'}
+[4.546388] (test) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.546575] (test) StderrLine: {'line': b'      |     \x1b[32m\x1b[Ksender\x1b[m\x1b[K\n'}
+[4.546754] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:11:18:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected type-specifier before \xe2\x80\x98\x1b[01m\x1b[KQSlider\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.546937] (test) StderrLine: {'line': b'   11 |     slider = new \x1b[01;31m\x1b[KQSlider\x1b[m\x1b[K();\n'}
+[4.547147] (test) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[4.566185] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:15:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KSliderText\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.566884] (test) StderrLine: {'line': b'   15 |     \x1b[01;31m\x1b[KSliderText\x1b[m\x1b[K = new QLabel();\n'}
+[4.567190] (test) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.567456] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:15:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected type-specifier before \xe2\x80\x98\x1b[01m\x1b[KQLabel\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.567669] (test) StderrLine: {'line': b'   15 |     SliderText = new \x1b[01;31m\x1b[KQLabel\x1b[m\x1b[K();\n'}
+[4.567863] (test) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.570160] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:23:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KQSlider\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[4.570526] (test) StderrLine: {'line': b'   23 |    connect(slider, \x1b[01;31m\x1b[KQSlider\x1b[m\x1b[K::valueChanged, [this](int value){\n'}
+[4.570751] (test) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[4.570958] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[4.571233] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:24:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KSliderText\x1b[m\x1b[K\xe2\x80\x99 is not captured\n'}
+[4.571519] (test) StderrLine: {'line': b'   24 |     \x1b[01;31m\x1b[KSliderText\x1b[m\x1b[K->setText("Value : " + QString::number(value));\n'}
+[4.572638] (test) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.575437] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:23:48:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kthe lambda has no capture-default\n'}
+[4.577517] (test) StderrLine: {'line': b'   23 |    connect(slider, QSlider::valueChanged, [this\x1b[01;36m\x1b[K]\x1b[m\x1b[K(int value){\n'}
+[4.577838] (test) StderrLine: {'line': b'      |                                                \x1b[01;36m\x1b[K^\x1b[m\x1b[K\n'}
+[4.578385] (test) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:15:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K<typeprefixerror>SliderText\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[4.578636] (test) StderrLine: {'line': b'   15 |     \x1b[01;36m\x1b[KSliderText\x1b[m\x1b[K = new QLabel();\n'}
+[4.578835] (test) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.637770] (-) TimerEvent: {}
+[4.738233] (-) TimerEvent: {}
+[4.838623] (-) TimerEvent: {}
+[4.939131] (-) TimerEvent: {}
+[4.977911] (test) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/meow.dir/build.make:111: CMakeFiles/meow.dir/src/mainwindow.cpp.o] Error 1\n'}
+[4.978530] (test) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:140: CMakeFiles/meow.dir/all] Error 2\n'}
+[4.978979] (test) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[4.984707] (test) CommandEnded: {'returncode': 2}
+[5.016694] (test) JobEnded: {'identifier': 'test', 'rc': 2}
+[5.028565] (-) EventReactorShutdown: {}

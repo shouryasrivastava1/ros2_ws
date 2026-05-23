@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from robotic_arm_msgs/srv/EditValidatedPositions.srv
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/JointState.idl"
+
+module robotic_arm_msgs {
+  module srv {
+    struct EditValidatedPositions_Request {
+      string name;
+
+      string new_name;
+
+      uint8 edit_type;
+
+      sensor_msgs::msg::JointState state;
+    };
+    struct EditValidatedPositions_Response {
+      boolean result;
+    };
+  };
+};

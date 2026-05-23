@@ -1,0 +1,12 @@
+[0.129s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4
+[0.661s] [ 50%] Built target test1
+[0.874s] [ 75%] [32mBuilding CXX object CMakeFiles/test2.dir/src/meow.cpp.o[0m
+[13.949s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:[m[K In member function ‘[01m[Kvoid orientation_test::test::[01;32m[Kupdate[m[K()[m[K’:
+[13.950s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:46:13:[m[K [01;31m[Kerror: [m[K‘[01m[KRCLCPP_INFOO[m[K’ was not declared in this scope; did you mean ‘[01m[KRCLCPP_INFO[m[K’?
+[13.957s]    46 |             [01;31m[KRCLCPP_INFOO[m[K(this->get_logger(), "ME");
+[13.958s]       |             [01;31m[K^~~~~~~~~~~~[m[K
+[13.958s]       |             [32m[KRCLCPP_INFO[m[K
+[18.944s] gmake[2]: *** [CMakeFiles/test2.dir/build.make:76: CMakeFiles/test2.dir/src/meow.cpp.o] Error 1
+[18.946s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/test2.dir/all] Error 2
+[18.947s] gmake: *** [Makefile:146: all] Error 2
+[18.960s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4

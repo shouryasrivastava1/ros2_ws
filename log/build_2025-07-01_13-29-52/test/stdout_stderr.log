@@ -1,0 +1,13 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/meow.dir/src/TEST.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/meow.dir/src/mainwindow.cpp.o[0m
+[100%] [32m[1mLinking CXX executable meow[0m
+/usr/bin/ld: CMakeFiles/meow.dir/src/mainwindow.cpp.o: in function `MainWindow::MainWindow(QWidget*)':
+mainwindow.cpp:(.text+0x10d): undefined reference to `vtable for MainWindow'
+/usr/bin/ld: mainwindow.cpp:(.text+0x11f): undefined reference to `vtable for MainWindow'
+/usr/bin/ld: CMakeFiles/meow.dir/src/mainwindow.cpp.o: in function `MainWindow::~MainWindow()':
+mainwindow.cpp:(.text+0x2e3): undefined reference to `vtable for MainWindow'
+/usr/bin/ld: mainwindow.cpp:(.text+0x2f5): undefined reference to `vtable for MainWindow'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/meow.dir/build.make:192: meow] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/meow.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

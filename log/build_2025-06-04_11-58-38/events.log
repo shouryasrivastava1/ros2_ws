@@ -1,0 +1,276 @@
+[0.000000] (-) TimerEvent: {}
+[0.000971] (-) JobUnselected: {'identifier': 'simple_servo_controller'}
+[0.001169] (simple_servo_hardware_interface) JobQueued: {'identifier': 'simple_servo_hardware_interface', 'dependencies': OrderedDict()}
+[0.004539] (simple_servo_hardware_interface) JobStarted: {'identifier': 'simple_servo_hardware_interface'}
+[0.042149] (simple_servo_hardware_interface) JobProgress: {'identifier': 'simple_servo_hardware_interface', 'progress': 'cmake'}
+[0.042662] (simple_servo_hardware_interface) JobProgress: {'identifier': 'simple_servo_hardware_interface', 'progress': 'build'}
+[0.047673] (simple_servo_hardware_interface) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface', '--', '-j4', '-l4'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1749015030', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '19748', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/1', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '3', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:P+}aLfiVUS83B@Lt_s&n>bYrJQ%}t|b!I3DvCwZY', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/1', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.098727] (-) TimerEvent: {}
+[0.160340] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.198827] (-) TimerEvent: {}
+[0.299691] (-) TimerEvent: {}
+[0.400126] (-) TimerEvent: {}
+[0.500549] (-) TimerEvent: {}
+[0.601076] (-) TimerEvent: {}
+[0.701544] (-) TimerEvent: {}
+[0.802217] (-) TimerEvent: {}
+[0.903344] (-) TimerEvent: {}
+[0.910344] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.003404] (-) TimerEvent: {}
+[1.094067] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.103759] (-) TimerEvent: {}
+[1.148361] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.201475] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.203877] (-) TimerEvent: {}
+[1.273102] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.304014] (-) TimerEvent: {}
+[1.404505] (-) TimerEvent: {}
+[1.454922] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.461228] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.506297] (-) TimerEvent: {}
+[1.606752] (-) TimerEvent: {}
+[1.696714] (simple_servo_hardware_interface) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.706912] (-) TimerEvent: {}
+[1.807885] (-) TimerEvent: {}
+[1.908344] (-) TimerEvent: {}
+[1.917670] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 28.1.9 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)\n'}
+[2.008564] (-) TimerEvent: {}
+[2.032960] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found hardware_interface: 4.28.1 (/opt/ros/jazzy/share/hardware_interface/cmake)\n'}
+[2.108743] (-) TimerEvent: {}
+[2.209808] (-) TimerEvent: {}
+[2.310486] (-) TimerEvent: {}
+[2.410870] (-) TimerEvent: {}
+[2.511442] (-) TimerEvent: {}
+[2.587650] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[2.611552] (-) TimerEvent: {}
+[2.711901] (-) TimerEvent: {}
+[2.812288] (-) TimerEvent: {}
+[2.836860] (simple_servo_hardware_interface) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.837490] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/include>\n'}
+[2.837691] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.840263] (simple_servo_hardware_interface) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.843005] (simple_servo_hardware_interface) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.843340] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.843811] (simple_servo_hardware_interface) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.848820] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Configuring done (2.7s)\n'}
+[2.912178] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.912499] (-) TimerEvent: {}
+[2.923420] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface\n'}
+[3.012675] (-) TimerEvent: {}
+[3.097020] (simple_servo_hardware_interface) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/simple_servo_hw.dir/src/simpleServoHW.cpp.o\x1b[0m\n'}
+[3.112796] (-) TimerEvent: {}
+[3.214400] (-) TimerEvent: {}
+[3.315373] (-) TimerEvent: {}
+[3.416238] (-) TimerEvent: {}
+[3.517373] (-) TimerEvent: {}
+[3.617942] (-) TimerEvent: {}
+[3.718565] (-) TimerEvent: {}
+[3.820132] (-) TimerEvent: {}
+[3.921141] (-) TimerEvent: {}
+[4.022848] (-) TimerEvent: {}
+[4.123301] (-) TimerEvent: {}
+[4.223799] (-) TimerEvent: {}
+[4.325492] (-) TimerEvent: {}
+[4.429267] (-) TimerEvent: {}
+[4.531262] (-) TimerEvent: {}
+[4.634260] (-) TimerEvent: {}
+[4.735339] (-) TimerEvent: {}
+[4.836383] (-) TimerEvent: {}
+[4.938770] (-) TimerEvent: {}
+[5.039903] (-) TimerEvent: {}
+[5.142425] (-) TimerEvent: {}
+[5.244882] (-) TimerEvent: {}
+[5.346663] (-) TimerEvent: {}
+[5.447414] (-) TimerEvent: {}
+[5.547957] (-) TimerEvent: {}
+[5.648852] (-) TimerEvent: {}
+[5.749284] (-) TimerEvent: {}
+[5.849641] (-) TimerEvent: {}
+[5.950065] (-) TimerEvent: {}
+[6.050503] (-) TimerEvent: {}
+[6.150919] (-) TimerEvent: {}
+[6.251268] (-) TimerEvent: {}
+[6.351588] (-) TimerEvent: {}
+[6.452002] (-) TimerEvent: {}
+[6.552356] (-) TimerEvent: {}
+[6.652756] (-) TimerEvent: {}
+[6.753108] (-) TimerEvent: {}
+[6.853493] (-) TimerEvent: {}
+[6.954029] (-) TimerEvent: {}
+[7.054662] (-) TimerEvent: {}
+[7.155074] (-) TimerEvent: {}
+[7.255802] (-) TimerEvent: {}
+[7.356716] (-) TimerEvent: {}
+[7.457457] (-) TimerEvent: {}
+[7.558151] (-) TimerEvent: {}
+[7.658646] (-) TimerEvent: {}
+[7.759207] (-) TimerEvent: {}
+[7.859637] (-) TimerEvent: {}
+[7.960077] (-) TimerEvent: {}
+[8.060588] (-) TimerEvent: {}
+[8.161255] (-) TimerEvent: {}
+[8.261646] (-) TimerEvent: {}
+[8.361991] (-) TimerEvent: {}
+[8.462334] (-) TimerEvent: {}
+[8.562691] (-) TimerEvent: {}
+[8.663150] (-) TimerEvent: {}
+[8.763526] (-) TimerEvent: {}
+[8.864214] (-) TimerEvent: {}
+[8.964751] (-) TimerEvent: {}
+[9.065282] (-) TimerEvent: {}
+[9.165907] (-) TimerEvent: {}
+[9.268261] (-) TimerEvent: {}
+[9.368876] (-) TimerEvent: {}
+[9.469249] (-) TimerEvent: {}
+[9.569845] (-) TimerEvent: {}
+[9.670169] (-) TimerEvent: {}
+[9.770526] (-) TimerEvent: {}
+[9.870893] (-) TimerEvent: {}
+[9.971357] (-) TimerEvent: {}
+[10.071811] (-) TimerEvent: {}
+[10.172585] (-) TimerEvent: {}
+[10.273006] (-) TimerEvent: {}
+[10.373442] (-) TimerEvent: {}
+[10.418825] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::\x1b[01;32m\x1b[Kon_init\x1b[m\x1b[K(const hardware_interface::HardwareInfo&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.419306] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:4:103:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kinfo\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.419559] (simple_servo_hardware_interface) StderrLine: {'line': b'    4 |     hardware_interface::CallbackReturn SimpleServoHW::on_init(\x1b[01;35m\x1b[Kconst hardware_interface::HardwareInfo& info\x1b[m\x1b[K)\n'}
+[10.419768] (simple_servo_hardware_interface) StderrLine: {'line': b'      |                                                               \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[10.424567] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::\x1b[01;32m\x1b[Kon_configure\x1b[m\x1b[K(const rclcpp_lifecycle::State&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.425158] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:10:99:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kstate\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.426686] (simple_servo_hardware_interface) StderrLine: {'line': b'   10 |     hardware_interface::CallbackReturn SimpleServoHW::on_configure(\x1b[01;35m\x1b[Kconst rclcpp_lifecycle::State& state\x1b[m\x1b[K)\n'}
+[10.427656] (simple_servo_hardware_interface) StderrLine: {'line': b'      |                                                                    \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[10.427963] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::\x1b[01;32m\x1b[Kon_cleanup\x1b[m\x1b[K(const rclcpp_lifecycle::State&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.428536] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:38:97:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kprivious_state\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.428803] (simple_servo_hardware_interface) StderrLine: {'line': b'   38 |     hardware_interface::CallbackReturn SimpleServoHW::on_cleanup(\x1b[01;35m\x1b[Kconst rclcpp_lifecycle::State& privious_state\x1b[m\x1b[K)\n'}
+[10.429018] (simple_servo_hardware_interface) StderrLine: {'line': b'      |                                                                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.429247] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::\x1b[01;32m\x1b[Kon_shutdown\x1b[m\x1b[K(const rclcpp_lifecycle::State&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.429488] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:44:98:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kprevious_state\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.429703] (simple_servo_hardware_interface) StderrLine: {'line': b'   44 |     hardware_interface::CallbackReturn SimpleServoHW::on_shutdown(\x1b[01;35m\x1b[Kconst rclcpp_lifecycle::State& previous_state\x1b[m\x1b[K)\n'}
+[10.429912] (simple_servo_hardware_interface) StderrLine: {'line': b'      |                                                                   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.430127] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::\x1b[01;32m\x1b[Kon_deactivate\x1b[m\x1b[K(const rclcpp_lifecycle::State&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.430458] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:49:100:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kprevious_state\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.430728] (simple_servo_hardware_interface) StderrLine: {'line': b'   49 |     hardware_interface::CallbackReturn SimpleServoHW::on_deactivate(\x1b[01;35m\x1b[Kconst rclcpp_lifecycle::State& previous_state\x1b[m\x1b[K)\n'}
+[10.430935] (simple_servo_hardware_interface) StderrLine: {'line': b'      |                                                                     \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.431139] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::\x1b[01;32m\x1b[Kon_activate\x1b[m\x1b[K(const rclcpp_lifecycle::State&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.431378] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:54:98:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kprevious_state\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.431588] (simple_servo_hardware_interface) StderrLine: {'line': b'   54 |     hardware_interface::CallbackReturn SimpleServoHW::on_activate(\x1b[01;35m\x1b[Kconst rclcpp_lifecycle::State& previous_state\x1b[m\x1b[K)\n'}
+[10.431791] (simple_servo_hardware_interface) StderrLine: {'line': b'      |                                                                   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.432000] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::return_type simple_servo_hw::SimpleServoHW::\x1b[01;32m\x1b[Kwrite\x1b[m\x1b[K(const rclcpp::Time&, const rclcpp::Duration&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.432266] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:61:78:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Ktime\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.432659] (simple_servo_hardware_interface) StderrLine: {'line': b'   61 |     hardware_interface::return_type SimpleServoHW::write(\x1b[01;35m\x1b[Kconst rclcpp::Time& time\x1b[m\x1b[K, const rclcpp::Duration& duration)\n'}
+[10.434452] (simple_servo_hardware_interface) StderrLine: {'line': b'      |                                                          \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[10.434806] (simple_servo_hardware_interface) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:61:108:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kduration\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.435113] (simple_servo_hardware_interface) StderrLine: {'line': b'   61 |     hardware_interface::return_type SimpleServoHW::write(const rclcpp::Time& time, \x1b[01;35m\x1b[Kconst rclcpp::Duration& duration\x1b[m\x1b[K)\n'}
+[10.435750] (simple_servo_hardware_interface) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~\x1b[m\x1b[K\n'}
+[10.475403] (-) TimerEvent: {}
+[10.576307] (-) TimerEvent: {}
+[10.677089] (-) TimerEvent: {}
+[10.777770] (-) TimerEvent: {}
+[10.878131] (-) TimerEvent: {}
+[10.978516] (-) TimerEvent: {}
+[11.080797] (-) TimerEvent: {}
+[11.181172] (-) TimerEvent: {}
+[11.281534] (-) TimerEvent: {}
+[11.381863] (-) TimerEvent: {}
+[11.482347] (-) TimerEvent: {}
+[11.582941] (-) TimerEvent: {}
+[11.683412] (-) TimerEvent: {}
+[11.788848] (-) TimerEvent: {}
+[11.889252] (-) TimerEvent: {}
+[11.990109] (-) TimerEvent: {}
+[12.090846] (-) TimerEvent: {}
+[12.191149] (-) TimerEvent: {}
+[12.291511] (-) TimerEvent: {}
+[12.391975] (-) TimerEvent: {}
+[12.492459] (-) TimerEvent: {}
+[12.592792] (-) TimerEvent: {}
+[12.693152] (-) TimerEvent: {}
+[12.793656] (-) TimerEvent: {}
+[12.894201] (-) TimerEvent: {}
+[12.994812] (-) TimerEvent: {}
+[13.097037] (-) TimerEvent: {}
+[13.197456] (-) TimerEvent: {}
+[13.298904] (-) TimerEvent: {}
+[13.399500] (-) TimerEvent: {}
+[13.499858] (-) TimerEvent: {}
+[13.600213] (-) TimerEvent: {}
+[13.700583] (-) TimerEvent: {}
+[13.800952] (-) TimerEvent: {}
+[13.901775] (-) TimerEvent: {}
+[14.002134] (-) TimerEvent: {}
+[14.102575] (-) TimerEvent: {}
+[14.203393] (-) TimerEvent: {}
+[14.304342] (-) TimerEvent: {}
+[14.404893] (-) TimerEvent: {}
+[14.505630] (-) TimerEvent: {}
+[14.606279] (-) TimerEvent: {}
+[14.707029] (-) TimerEvent: {}
+[14.807407] (-) TimerEvent: {}
+[14.907915] (-) TimerEvent: {}
+[15.009101] (-) TimerEvent: {}
+[15.110129] (-) TimerEvent: {}
+[15.210545] (-) TimerEvent: {}
+[15.310900] (-) TimerEvent: {}
+[15.411272] (-) TimerEvent: {}
+[15.511626] (-) TimerEvent: {}
+[15.612083] (-) TimerEvent: {}
+[15.712407] (-) TimerEvent: {}
+[15.812714] (-) TimerEvent: {}
+[15.913095] (-) TimerEvent: {}
+[16.014320] (-) TimerEvent: {}
+[16.115306] (-) TimerEvent: {}
+[16.215944] (-) TimerEvent: {}
+[16.316688] (-) TimerEvent: {}
+[16.417912] (-) TimerEvent: {}
+[16.520679] (-) TimerEvent: {}
+[16.621173] (-) TimerEvent: {}
+[16.721557] (-) TimerEvent: {}
+[16.821922] (-) TimerEvent: {}
+[16.887969] (simple_servo_hardware_interface) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libsimple_servo_hw.so\x1b[0m\n'}
+[16.922052] (-) TimerEvent: {}
+[17.022408] (-) TimerEvent: {}
+[17.123136] (-) TimerEvent: {}
+[17.224065] (-) TimerEvent: {}
+[17.324790] (-) TimerEvent: {}
+[17.425715] (-) TimerEvent: {}
+[17.527295] (-) TimerEvent: {}
+[17.627833] (-) TimerEvent: {}
+[17.652994] (simple_servo_hardware_interface) StdoutLine: {'line': b'[100%] Built target simple_servo_hw\n'}
+[17.683763] (simple_servo_hardware_interface) CommandEnded: {'returncode': 0}
+[17.685556] (simple_servo_hardware_interface) JobProgress: {'identifier': 'simple_servo_hardware_interface', 'progress': 'install'}
+[17.710742] (simple_servo_hardware_interface) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1749015030', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '19748', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/1', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '3', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:P+}aLfiVUS83B@Lt_s&n>bYrJQ%}t|b!I3DvCwZY', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/1', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[17.729078] (-) TimerEvent: {}
+[17.736824] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.740358] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/SimpleServoHW.xml\n'}
+[17.740867] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/include/simple_servo_hardware_interface\n'}
+[17.741076] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/include/simple_servo_hardware_interface/simple_servo_hardware_interface\n'}
+[17.743548] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/include/simple_servo_hardware_interface/simple_servo_hardware_interface/simpleServoHW.hpp\n'}
+[17.743930] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/SimpleServoHW.xml\n'}
+[17.744563] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib/libsimple_servo_hw.so\n'}
+[17.750507] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib/libsimple_servo_hw.so" to ""\n'}
+[17.750835] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/environment/library_path.sh\n'}
+[17.751881] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/environment/library_path.dsv\n'}
+[17.752253] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/ament_index/resource_index/package_run_dependencies/simple_servo_hardware_interface\n'}
+[17.754466] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/ament_index/resource_index/parent_prefix_path/simple_servo_hardware_interface\n'}
+[17.755336] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/environment/ament_prefix_path.sh\n'}
+[17.756514] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/environment/ament_prefix_path.dsv\n'}
+[17.758792] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/environment/path.sh\n'}
+[17.760176] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/environment/path.dsv\n'}
+[17.761504] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/local_setup.bash\n'}
+[17.762054] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/local_setup.sh\n'}
+[17.762956] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/local_setup.zsh\n'}
+[17.766102] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/local_setup.dsv\n'}
+[17.768975] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/package.dsv\n'}
+[17.770869] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/ament_index/resource_index/packages/simple_servo_hardware_interface\n'}
+[17.771466] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/simple_servo_hardware_interface\n'}
+[17.774166] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/cmake/export_simple_servo_hwExport.cmake\n'}
+[17.776130] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/cmake/export_simple_servo_hwExport-noconfig.cmake\n'}
+[17.777294] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[17.778885] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[17.780254] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/cmake/simple_servo_hardware_interfaceConfig.cmake\n'}
+[17.782055] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/cmake/simple_servo_hardware_interfaceConfig-version.cmake\n'}
+[17.783002] (simple_servo_hardware_interface) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/package.xml\n'}
+[17.787935] (simple_servo_hardware_interface) CommandEnded: {'returncode': 0}
+[17.829274] (-) TimerEvent: {}
+[17.856524] (simple_servo_hardware_interface) JobEnded: {'identifier': 'simple_servo_hardware_interface', 'rc': 0}
+[17.858797] (-) EventReactorShutdown: {}

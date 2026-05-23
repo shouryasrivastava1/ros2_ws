@@ -1,0 +1,30 @@
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:[m[K In constructor ‘[01m[KMainWindow::[01;32m[KMainWindow[m[K(QWidget*)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:11:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kslider[m[K’ was not declared in this scope; did you mean ‘[01m[Ksender[m[K’?
+   11 |     [01;31m[Kslider[m[K = new QSlider();
+      |     [01;31m[K^~~~~~[m[K
+      |     [32m[Ksender[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:11:18:[m[K [01;31m[Kerror: [m[Kexpected type-specifier before ‘[01m[KQSlider[m[K’
+   11 |     slider = new [01;31m[KQSlider[m[K();
+      |                  [01;31m[K^~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:15:5:[m[K [01;31m[Kerror: [m[K‘[01m[KSliderText[m[K’ was not declared in this scope
+   15 |     [01;31m[KSliderText[m[K = new QLabel();
+      |     [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:15:22:[m[K [01;31m[Kerror: [m[Kexpected type-specifier before ‘[01m[KQLabel[m[K’
+   15 |     SliderText = new [01;31m[KQLabel[m[K();
+      |                      [01;31m[K^~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:23:20:[m[K [01;31m[Kerror: [m[K‘[01m[KQSlider[m[K’ has not been declared
+   23 |    connect(slider, [01;31m[KQSlider[m[K::valueChanged, [this](int value){
+      |                    [01;31m[K^~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:[m[K In lambda function:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:24:5:[m[K [01;31m[Kerror: [m[K‘[01m[KSliderText[m[K’ is not captured
+   24 |     [01;31m[KSliderText[m[K->setText("Value : " + QString::number(value));
+      |     [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:23:48:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+   23 |    connect(slider, QSlider::valueChanged, [this[01;36m[K][m[K(int value){
+      |                                                [01;36m[K^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:15:5:[m[K [01;36m[Knote: [m[K‘[01m[K<typeprefixerror>SliderText[m[K’ declared here
+   15 |     [01;36m[KSliderText[m[K = new QLabel();
+      |     [01;36m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/meow.dir/build.make:111: CMakeFiles/meow.dir/src/mainwindow.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:140: CMakeFiles/meow.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

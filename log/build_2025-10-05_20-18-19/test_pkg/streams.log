@@ -1,0 +1,61 @@
+[0.037s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg -- -j4 -l4
+[0.175s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.645s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.773s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.802s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.846s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.892s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.091s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.099s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.287s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.531s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.577s] -- Found robotic_arm_api: 0.0.0 (/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/cmake)
+[1.579s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[1.663s] -- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+[1.809s] -- Found image_transport: 5.1.6 (/opt/ros/jazzy/share/image_transport/cmake)
+[2.035s] -- Configuring done (1.9s)
+[2.152s] -- Generating done (0.1s)
+[2.182s] -- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg
+[2.316s] [ 12%] [32mBuilding CXX object CMakeFiles/mt.dir/src/multi_test.cpp.o[0m
+[2.332s] [ 25%] [32mBuilding CXX object CMakeFiles/at.dir/src/apriltagtest.cpp.o[0m
+[2.346s] [ 37%] [32mBuilding CXX object CMakeFiles/turdf.dir/src/urdf_test.cpp.o[0m
+[2.348s] [ 50%] [32mBuilding CXX object CMakeFiles/pub.dir/src/pub.cpp.o[0m
+[9.547s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:[m[K In constructor ‘[01m[Kparser::[01;32m[Kparser[m[K()[m[K’:
+[9.549s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:21:26:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ka[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[9.549s]    21 |                     auto [01;35m[Ka[m[K = robot.getRoot()->child_joints[0]->REVOLUTE;
+[9.549s]       |                          [01;35m[K^[m[K
+[12.013s] [ 62%] [32m[1mLinking CXX executable mt[0m
+[12.016s] [ 75%] [32m[1mLinking CXX executable pub[0m
+[12.210s] [ 87%] [32m[1mLinking CXX executable turdf[0m
+[12.636s] [ 87%] Built target mt
+[12.649s] [ 87%] Built target pub
+[12.666s] [ 87%] Built target turdf
+[16.690s] [100%] [32m[1mLinking CXX executable at[0m
+[19.214s] [100%] Built target at
+[19.237s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg -- -j4 -l4
+[19.260s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg
+[19.277s] -- Install configuration: ""
+[19.279s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/pub
+[19.281s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/pub" to ""
+[19.284s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/turdf
+[19.285s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/turdf" to ""
+[19.286s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/mt
+[19.288s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/mt" to ""
+[19.290s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/at
+[19.292s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/at" to ""
+[19.293s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/ament_index/resource_index/package_run_dependencies/test_pkg
+[19.293s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/ament_index/resource_index/parent_prefix_path/test_pkg
+[19.293s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/ament_prefix_path.sh
+[19.294s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/ament_prefix_path.dsv
+[19.294s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/path.sh
+[19.294s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/path.dsv
+[19.294s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.bash
+[19.295s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.sh
+[19.295s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.zsh
+[19.295s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.dsv
+[19.295s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/package.dsv
+[19.296s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/ament_index/resource_index/packages/test_pkg
+[19.296s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/cmake/test_pkgConfig.cmake
+[19.296s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/cmake/test_pkgConfig-version.cmake
+[19.296s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/package.xml
+[19.298s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg

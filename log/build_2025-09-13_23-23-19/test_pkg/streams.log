@@ -1,0 +1,37 @@
+[0.034s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg -- -j4 -l4
+[0.206s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.672s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.773s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.804s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.847s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.887s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.078s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.086s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.257s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.470s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.511s] -- Found robotic_arm_api: 0.0.0 (/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/cmake)
+[1.512s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[1.744s] -- Configuring done (1.6s)
+[1.839s] -- Generating done (0.1s)
+[1.857s] -- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg
+[1.959s] [ 12%] [32mBuilding CXX object CMakeFiles/mt.dir/src/multi_test.cpp.o[0m
+[1.990s] [ 25%] [32mBuilding CXX object CMakeFiles/turdf.dir/src/urdf_test.cpp.o[0m
+[1.992s] [ 37%] [32mBuilding CXX object CMakeFiles/at.dir/src/apriltagtest.cpp.o[0m
+[1.997s] [ 62%] Built target pub
+[3.518s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/apriltagtest.cpp:6:10:[m[K [01;31m[Kfatal error: [m[Krobotic_arm_api/RoboticArmApi.hpp: No such file or directory
+[3.518s]     6 | #include [01;31m[K"robotic_arm_api/RoboticArmApi.hpp"[m[K
+[3.518s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.519s] compilation terminated.
+[3.530s] gmake[2]: *** [CMakeFiles/at.dir/build.make:76: CMakeFiles/at.dir/src/apriltagtest.cpp.o] Error 1
+[3.531s] gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/at.dir/all] Error 2
+[3.531s] gmake[1]: *** Waiting for unfinished jobs....
+[7.061s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:[m[K In constructor ‘[01m[Kparser::[01;32m[Kparser[m[K()[m[K’:
+[7.061s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:21:26:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ka[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[7.061s]    21 |                     auto [01;35m[Ka[m[K = robot.getRoot()->child_joints[0]->REVOLUTE;
+[7.061s]       |                          [01;35m[K^[m[K
+[8.815s] [ 75%] [32m[1mLinking CXX executable mt[0m
+[8.844s] [ 87%] [32m[1mLinking CXX executable turdf[0m
+[9.502s] [ 87%] Built target mt
+[9.508s] [ 87%] Built target turdf
+[9.510s] gmake: *** [Makefile:146: all] Error 2
+[9.513s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg -- -j4 -l4

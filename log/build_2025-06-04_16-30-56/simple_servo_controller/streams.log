@@ -1,0 +1,81 @@
+[0.037s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller -- -j4 -l4
+[0.209s] [ 11%] [32mBuilding CXX object CMakeFiles/simple_servo_controller.dir/src/ServoController.cpp.o[0m
+[8.751s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::CallbackReturn simple_servo_controller::ServoController::[01;32m[Kon_configure[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[8.752s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:16:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprivous_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.752s]    16 |     controller_interface::CallbackReturn ServoController::on_configure([01;35m[Kconst rclcpp_lifecycle::State& privous_state[m[K)
+[8.753s]       |                                                                        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+[8.753s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::CallbackReturn simple_servo_controller::ServoController::[01;32m[Kon_deactivate[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[8.753s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:22:104:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.754s]    22 |     controller_interface::CallbackReturn ServoController::on_deactivate([01;35m[Kconst rclcpp_lifecycle::State& previous_state[m[K)
+[8.754s]       |                                                                         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[8.754s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::CallbackReturn simple_servo_controller::ServoController::[01;32m[Kon_activate[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[8.755s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:27:102:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprivous_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.755s]    27 |     controller_interface::CallbackReturn ServoController::on_activate([01;35m[Kconst rclcpp_lifecycle::State &privous_state[m[K)
+[8.755s]       |                                                                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+[8.755s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::return_type simple_servo_controller::ServoController::[01;32m[Kupdate[m[K(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[8.755s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:53:30:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kbool hardware_interface::LoanedCommandInterface::[01;32m[Kset_value[m[K(const T&, unsigned int) [35m[K[with T = double][m[K[m[K’, declared with attribute ‘[01m[Knodiscard[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+[8.756s]    53 |         [01;35m[Kjoint_pos_->set_value(positions[index])[m[K;
+[8.756s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~[m[K
+[8.756s] In file included from [01m[K/opt/ros/jazzy/include/controller_interface/controller_interface/controller_interface_base.hpp:27[m[K,
+[8.757s]                  from [01m[K/opt/ros/jazzy/include/controller_interface/controller_interface/controller_interface.hpp:21[m[K,
+[8.757s]                  from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/include/simple_servo_controller/ServoController.hpp:1[m[K,
+[8.757s]                  from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:1[m[K:
+[8.757s] [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/loaned_command_interface.hpp:113:22:[m[K [01;36m[Knote: [m[Kdeclared here
+[8.758s]   113 |   [[nodiscard]] bool [01;36m[Kset_value[m[K(const T & value, unsigned int max_tries = 10)
+[8.758s]       |                      [01;36m[K^~~~~~~~~[m[K
+[8.758s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:54:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdouble hardware_interface::LoanedStateInterface::[01;32m[Kget_value[m[K() const[m[K’ is deprecated: Use std::optional<T> get_optional() instead to retrieve the value. This method will be removed by the ROS 2 Kilted Kaiju release. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[8.758s]    54 |         if([01;35m[KIsDone->get_value()[m[K == 1.0)
+[8.758s]       |            [01;35m[K~~~~~~~~~~~~~~~~~^~[m[K
+[8.759s] In file included from [01m[K/opt/ros/jazzy/include/controller_interface/controller_interface/controller_interface_base.hpp:28[m[K:
+[8.760s] [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/loaned_state_interface.hpp:94:10:[m[K [01;36m[Knote: [m[Kdeclared here
+[8.760s]    94 |   double [01;36m[Kget_value[m[K() const
+[8.761s]       |          [01;36m[K^~~~~~~~~[m[K
+[8.761s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:57:22:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double, std::allocator<double> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[8.761s]    57 |             if([01;35m[Kindex >= positions.size()[m[K) index = 0;
+[8.761s]       |                [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[8.762s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:51:83:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.762s]    51 |     controller_interface::return_type ServoController::update([01;35m[Kconst rclcpp::Time& time[m[K, const rclcpp::Duration& period)
+[8.762s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[8.762s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:51:113:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kperiod[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.762s]    51 |     controller_interface::return_type ServoController::update(const rclcpp::Time& time, [01;35m[Kconst rclcpp::Duration& period[m[K)
+[8.763s]       |                                                                                         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[11.134s] [ 22%] [32m[1mLinking CXX shared library libsimple_servo_controller.so[0m
+[11.585s] [ 22%] Built target simple_servo_controller
+[11.674s] [ 55%] Built target gmock
+[11.745s] [ 77%] Built target gmock_main
+[11.849s] [ 88%] [32m[1mLinking CXX executable test_load_simple_servo_controller[0m
+[12.888s] [100%] Built target test_load_simple_servo_controller
+[12.918s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller -- -j4 -l4
+[12.941s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller
+[12.959s] -- Install configuration: ""
+[12.960s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/SimpleServoController.xml
+[12.960s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/include/simple_servo_controller
+[12.960s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/include/simple_servo_controller/simple_servo_controller
+[12.961s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/include/simple_servo_controller/simple_servo_controller/ServoController.hpp
+[12.961s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller
+[12.961s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/SimpleServoController.launch.py
+[12.961s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/SimpleServoController.xml
+[12.962s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib/libsimple_servo_controller.so
+[12.964s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib/libsimple_servo_controller.so" to ""
+[12.965s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/environment/library_path.sh
+[12.966s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/environment/library_path.dsv
+[12.966s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/ament_index/resource_index/package_run_dependencies/simple_servo_controller
+[12.967s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/ament_index/resource_index/parent_prefix_path/simple_servo_controller
+[12.967s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/environment/ament_prefix_path.sh
+[12.968s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/environment/ament_prefix_path.dsv
+[12.968s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/environment/path.sh
+[12.968s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/environment/path.dsv
+[12.968s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/local_setup.bash
+[12.971s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/local_setup.sh
+[12.971s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/local_setup.zsh
+[12.972s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/local_setup.dsv
+[12.972s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/package.dsv
+[12.972s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/ament_index/resource_index/packages/simple_servo_controller
+[12.972s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/ament_index/resource_index/controller_interface__pluginlib__plugin/simple_servo_controller
+[12.973s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/cmake/export_simple_servo_controllerExport.cmake
+[12.973s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/cmake/export_simple_servo_controllerExport-noconfig.cmake
+[12.974s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/cmake/ament_cmake_export_targets-extras.cmake
+[12.974s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/cmake/simple_servo_controllerConfig.cmake
+[12.974s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/cmake/simple_servo_controllerConfig-version.cmake
+[12.974s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/share/simple_servo_controller/package.xml
+[12.978s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller

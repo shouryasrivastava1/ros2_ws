@@ -1,0 +1,216 @@
+-- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller':
+ - /opt/ros/jazzy/bin/ament_uncrustify --xunit-file /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml
+
+Code style divergence in file 'include/simple_servo_controller/ServoController.hpp':
+
+--- include/simple_servo_controller/ServoController.hpp
++++ include/simple_servo_controller/ServoController.hpp.uncrustify
+@@ -9,8 +9,9 @@
+-namespace simple_servo_controller{
+-    class ServoController : public controller_interface::ControllerInterface
+-    {
+-        public:
+-            ServoController() {}
+-            controller_interface::CallbackReturn on_init() override;
+-            controller_interface::InterfaceConfiguration command_interface_configuration() const override;
+-            controller_interface::InterfaceConfiguration state_interface_configuration() const override;
++namespace simple_servo_controller
++{
++class ServoController : public controller_interface::ControllerInterface
++{
++public:
++  ServoController() {}
++  controller_interface::CallbackReturn on_init() override;
++  controller_interface::InterfaceConfiguration command_interface_configuration() const override;
++  controller_interface::InterfaceConfiguration state_interface_configuration() const override;
+@@ -18,4 +19,9 @@
+-            controller_interface::CallbackReturn on_configure(const rclcpp_lifecycle::State& privous_state) override;
+-            controller_interface::CallbackReturn on_activate(const rclcpp_lifecycle::State& privous_state) override;
+-            controller_interface::CallbackReturn on_deactivate(const rclcpp_lifecycle::State& privous_state) override;
+-            controller_interface::return_type update(const rclcpp::Time& time, const rclcpp::Duration& period) override;
++  controller_interface::CallbackReturn on_configure(
++    const rclcpp_lifecycle::State & privous_state) override;
++  controller_interface::CallbackReturn on_activate(
++    const rclcpp_lifecycle::State & privous_state) override;
++  controller_interface::CallbackReturn on_deactivate(
++    const rclcpp_lifecycle::State & privous_state) override;
++  controller_interface::return_type update(
++    const rclcpp::Time & time,
++    const rclcpp::Duration & period) override;
+@@ -23,9 +29,9 @@
+-        private:
+-           string jointName;
+-           hardware_interface::LoanedCommandInterface* joint_pos_{nullptr};
+-           double last_time = 0;
+-           bool dir = 0;
+-           double pos = 0.0;
+-            
+-            
+-    };
++private:
++  string jointName;
++  hardware_interface::LoanedCommandInterface * joint_pos_{nullptr};
++  double last_time = 0;
++  bool dir = 0;
++  double pos = 0.0;
++
++
++};
+
+Code style divergence in file 'src/ServoController.cpp':
+
+--- src/ServoController.cpp
++++ src/ServoController.cpp.uncrustify
+@@ -9,3 +9,4 @@
+-namespace simple_servo_controller{
+-    controller_interface::CallbackReturn ServoController::on_init()
+-    {
++namespace simple_servo_controller
++{
++controller_interface::CallbackReturn ServoController::on_init()
++{
+@@ -13,7 +14,58 @@
+-        jointName = auto_declare<std::string>("joints", "servoJoint");
+-       return controller_interface::CallbackReturn::SUCCESS;
+-    }
+-    controller_interface::CallbackReturn ServoController::on_configure(const rclcpp_lifecycle::State& privous_state)
+-    {
+-    
+-        return controller_interface::CallbackReturn::SUCCESS;
++  jointName = auto_declare<std::string>("joints", "servoJoint");
++  return controller_interface::CallbackReturn::SUCCESS;
++}
++controller_interface::CallbackReturn ServoController::on_configure(
++  const rclcpp_lifecycle::State & privous_state)
++{
++
++  return controller_interface::CallbackReturn::SUCCESS;
++}
++
++controller_interface::CallbackReturn ServoController::on_deactivate(
++  const rclcpp_lifecycle::State & previous_state)
++{
++  return controller_interface::CallbackReturn::SUCCESS;
++}
++
++controller_interface::CallbackReturn ServoController::on_activate(
++  const rclcpp_lifecycle::State & privous_state)
++{
++  joint_pos_ = &command_interfaces_[0];
++  return controller_interface::CallbackReturn::SUCCESS;
++}
++controller_interface::InterfaceConfiguration ServoController::command_interface_configuration()
++const
++{
++  controller_interface::InterfaceConfiguration conf;
++  conf.type = controller_interface::interface_configuration_type::INDIVIDUAL;
++  conf.names.reserve(1);
++  conf.names.push_back(jointName + "/position");
++  return conf;
++}
++controller_interface::InterfaceConfiguration ServoController::state_interface_configuration() const
++{
++  return {};
++}
++
++
++controller_interface::return_type ServoController::update(
++  const rclcpp::Time & time,
++  const rclcpp::Duration & period)
++{
++  double current_time = time.seconds();
++  double delta_time = current_time - last_time;
++
++  if(delta_time > 0.02) {
++            // Set joint position
++    joint_pos_->set_value(pos);
++
++            // Update position
++    pos += 0.0175 * (dir ? 1 : -1);
++
++            // Boundary checks (EXCLUSIVE)
++    if(pos > 3.13) {              // Slightly below π to avoid overshoot
++      dir = false;                // Switch to decreasing
++      pos = 3.13;                 // Clamp position
++    } else if(pos < 0.01) {       // Slightly above 0
++      dir = true;                 // Switch to increasing
++      pos = 0.01;                 // Clamp position
+@@ -22,52 +74,5 @@
+-    controller_interface::CallbackReturn ServoController::on_deactivate(const rclcpp_lifecycle::State& previous_state)
+-    {
+-        return controller_interface::CallbackReturn::SUCCESS;
+-    }
+-
+-    controller_interface::CallbackReturn ServoController::on_activate(const rclcpp_lifecycle::State &privous_state)
+-    {
+-        joint_pos_ = &command_interfaces_[0];
+-        return controller_interface::CallbackReturn::SUCCESS;
+-    }
+-    controller_interface::InterfaceConfiguration ServoController::command_interface_configuration() const
+-    {
+-        controller_interface::InterfaceConfiguration conf;
+-        conf.type = controller_interface::interface_configuration_type::INDIVIDUAL;
+-        conf.names.reserve(1);
+-        conf.names.push_back(jointName + "/position");
+-        return conf;
+-    }
+-    controller_interface::InterfaceConfiguration ServoController::state_interface_configuration() const
+-    {
+-        return {};
+-    }
+-
+-
+-    controller_interface::return_type ServoController::update(const rclcpp::Time& time, const rclcpp::Duration& period) 
+-    {
+-        double current_time = time.seconds();
+-        double delta_time = current_time - last_time;
+-
+-        if(delta_time > 0.02) {
+-            // Set joint position
+-            joint_pos_->set_value(pos);
+-            
+-            // Update position
+-            pos += 0.0175 * (dir ? 1 : -1);
+-            
+-            // Boundary checks (EXCLUSIVE)
+-            if(pos > 3.13) {      // Slightly below π to avoid overshoot
+-                dir = false;      // Switch to decreasing
+-                pos = 3.13;       // Clamp position
+-            }
+-            else if(pos < 0.01) { // Slightly above 0
+-                dir = true;       // Switch to increasing
+-                pos = 0.01;       // Clamp position
+-            }
+-            
+-            RCLCPP_INFO(get_node()->get_logger(), "Current angle: %.2f", pos);
+-            last_time = current_time;
+-        }
+-        return controller_interface::return_type::OK;
+-    }
+-    
++    RCLCPP_INFO(get_node()->get_logger(), "Current angle: %.2f", pos);
++    last_time = current_time;
++  }
++  return controller_interface::return_type::OK;
++}
+@@ -77 +82,2 @@
+-PLUGINLIB_EXPORT_CLASS(simple_servo_controller::ServoController, controller_interface::ControllerInterface);
++PLUGINLIB_EXPORT_CLASS(simple_servo_controller::ServoController,
++  controller_interface::ControllerInterface);
+
+Code style divergence in file 'test/test_load_SimpleServoController.cpp':
+
+--- test/test_load_SimpleServoController.cpp
++++ test/test_load_SimpleServoController.cpp.uncrustify
+@@ -34 +34 @@
+- 
++
+@@ -41 +41 @@
+-}
++}
+
+3 files with code style divergence
+
+
+-- run_test.py: return code 1
+-- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml'

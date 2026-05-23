@@ -1,0 +1,10 @@
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_control/src/HexaControl.cpp:[m[K In constructor ‘[01m[KHexaControl::ControlClass::[01;32m[KControlClass[m[K()[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_control/src/HexaControl.cpp:648:17:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static member function ‘[01m[Kvoid HexaControl::ControlClass::[01;32m[Kupdate[m[K()[m[K’
+  648 |     thread meow([01;31m[Kupdate[m[K);
+      |                 [01;31m[K^~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_control/src/HexaControl.cpp:69:6:[m[K [01;36m[Knote: [m[Kdeclared here
+   69 | void [01;36m[KControlClass[m[K::update()
+      |      [01;36m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/test_node.dir/build.make:90: CMakeFiles/test_node.dir/src/HexaControl.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/test_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

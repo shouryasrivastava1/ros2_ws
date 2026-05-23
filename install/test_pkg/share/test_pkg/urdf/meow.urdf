@@ -1,0 +1,37 @@
+<robot name="my_robot">
+
+  <link name="base_link">
+    </link>
+
+  <link name="shoulder_link">
+    </link>
+  <link name="wrist_1">
+    </link>
+  <link name="wrist2">
+    </link>
+
+  <joint name="base_to_sholder" type="revolute">
+    <parent link="base_link"/>
+    <child link="shoulder_link"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-3.14159" upper="3.14159" velocity="50.0" effort="1000.0"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <joint name="sholder_to_wrist" type="revolute">
+    <!-- <parent link="base_link"/> -->
+    <parent link="shoulder_link"/>
+    <child link="wrist_1"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-3.14159" upper="3.14159" velocity="50.0" effort="1000.0"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  <joint name="wrist1to2" type="revolute">
+    <parent link="wrist_1"/>
+    <child link="wrist2"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-3.14159" upper="3.14159" velocity="50.0" effort="1000.0"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+  
+
+</robot>

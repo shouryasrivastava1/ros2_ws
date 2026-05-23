@@ -1,0 +1,39 @@
+[0.057s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller -- -j4 -l4
+[1.322s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.698s] -- Found controller_interface: 4.28.1 (/opt/ros/jazzy/share/controller_interface/cmake)
+[3.645s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.715s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.908s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.124s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.370s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[6.742s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[6.919s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[7.986s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[8.437s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[8.571s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[8.634s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[8.680s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[12.459s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[12.515s] -- Found ament_cmake_gmock: 2.5.4 (/opt/ros/jazzy/share/ament_cmake_gmock/cmake)
+[12.591s] -- Found controller_manager: 4.28.1 (/opt/ros/jazzy/share/controller_manager/cmake)
+[14.036s] -- Found ros2_control_test_assets: 4.28.1 (/opt/ros/jazzy/share/ros2_control_test_assets/cmake)
+[14.081s] -- Found gmock sources under '/opt/ros/jazzy/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[14.157s] -- Found ament_cmake_gtest: 2.5.4 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[14.233s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[16.559s] [31mCMake Error at CMakeLists.txt:62 (install):
+[16.559s]   install TARGETS given target "launch/" which does not exist.
+[16.560s] 
+[16.560s] [0m
+[16.765s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[16.766s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/include>
+[16.766s] -- Configured cppcheck exclude dirs and/or files: 
+[16.788s] -- Added test 'flake8' to check Python code syntax and style conventions
+[16.788s] -- Configured 'flake8' exclude dirs and/or files: 
+[16.811s] -- Added test 'lint_cmake' to check CMake code style
+[16.825s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[16.866s] -- Added test 'uncrustify' to check C / C++ code style
+[16.867s] -- Configured uncrustify additional arguments: 
+[16.868s] -- Added test 'xmllint' to check XML markup files
+[17.054s] -- Configuring incomplete, errors occurred!
+[17.162s] gmake: *** [Makefile:364: cmake_check_build_system] Error 1
+[17.168s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller -- -j4 -l4

@@ -1,0 +1,33 @@
+[0.023s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface -DCMAKE_INSTALL_PREFIX=/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface
+[0.050s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.521s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.582s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.601s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.628s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.657s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.814s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.817s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.967s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.110s] -- Found rclcpp_lifecycle: 28.1.9 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[1.175s] -- Found hardware_interface: 4.28.1 (/opt/ros/jazzy/share/hardware_interface/cmake)
+[1.627s] [31mCMake Error at CMakeLists.txt:29 (target_link_libraries):
+[1.627s]   The plain signature for target_link_libraries has already been used with
+[1.627s]   the target "simple_servo_hw".  All uses of target_link_libraries with a
+[1.627s]   target must be either all-keyword or all-plain.
+[1.628s] 
+[1.628s]   The uses of the plain signature are here:
+[1.628s] 
+[1.628s]    * /opt/ros/jazzy/share/ament_cmake_target_dependencies/cmake/ament_target_dependencies.cmake:146 (target_link_libraries)
+[1.628s] 
+[1.629s] 
+[1.629s] [0m
+[1.629s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.837s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.838s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/include>
+[1.838s] -- Configured cppcheck exclude dirs and/or files: 
+[1.840s] -- Added test 'lint_cmake' to check CMake code style
+[1.842s] -- Added test 'uncrustify' to check C / C++ code style
+[1.843s] -- Configured uncrustify additional arguments: 
+[1.844s] -- Added test 'xmllint' to check XML markup files
+[1.847s] -- Configuring incomplete, errors occurred!
+[1.866s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface -DCMAKE_INSTALL_PREFIX=/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface

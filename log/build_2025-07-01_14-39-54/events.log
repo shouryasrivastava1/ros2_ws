@@ -1,0 +1,349 @@
+[0.000000] (-) TimerEvent: {}
+[0.002954] (-) JobUnselected: {'identifier': 'cource_msgs'}
+[0.003095] (-) JobUnselected: {'identifier': 'cource_pkg'}
+[0.003155] (-) JobUnselected: {'identifier': 'hexapod_Sim'}
+[0.003204] (-) JobUnselected: {'identifier': 'hexapod_control'}
+[0.003270] (-) JobUnselected: {'identifier': 'hexapod_kinematics'}
+[0.003324] (-) JobUnselected: {'identifier': 'hexapod_msgs'}
+[0.003371] (-) JobUnselected: {'identifier': 'robotic_arm'}
+[0.003413] (-) JobUnselected: {'identifier': 'robotic_arm_api'}
+[0.003452] (-) JobUnselected: {'identifier': 'robotic_arm_msgs'}
+[0.003494] (-) JobUnselected: {'identifier': 'simple_servo_controller'}
+[0.003542] (-) JobUnselected: {'identifier': 'simple_servo_hardware_interface'}
+[0.003589] (-) JobUnselected: {'identifier': 'test_pkg'}
+[0.003643] (test) JobQueued: {'identifier': 'test', 'dependencies': OrderedDict()}
+[0.003706] (test) JobStarted: {'identifier': 'test'}
+[0.046836] (test) JobProgress: {'identifier': 'test', 'progress': 'cmake'}
+[0.053902] (test) JobProgress: {'identifier': 'test', 'progress': 'build'}
+[0.054013] (test) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shourya_srivastava/Documents/ros2_ws/build/test', '--', '-j4', '-l4'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/test', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1751352176', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '21484', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '2', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:SXzrqQk$<f4G0tn+o~3@ZkF%V>ylbDgrqxIQw^(e', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/test', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/0', 'PYTHONPATH': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.102954] (-) TimerEvent: {}
+[0.204002] (-) TimerEvent: {}
+[0.305036] (-) TimerEvent: {}
+[0.408955] (-) TimerEvent: {}
+[0.419340] (test) StdoutLine: {'line': b'[  0%] Built target meow_autogen_timestamp_deps\n'}
+[0.511069] (-) TimerEvent: {}
+[0.615010] (-) TimerEvent: {}
+[0.715662] (-) TimerEvent: {}
+[0.816354] (-) TimerEvent: {}
+[0.918100] (-) TimerEvent: {}
+[1.018754] (-) TimerEvent: {}
+[1.112514] (test) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mAutomatic MOC and UIC for target meow\x1b[0m\n'}
+[1.118882] (-) TimerEvent: {}
+[1.220099] (-) TimerEvent: {}
+[1.320533] (-) TimerEvent: {}
+[1.322717] (test) StdoutLine: {'line': b'[ 16%] Built target meow_autogen\n'}
+[1.421948] (-) TimerEvent: {}
+[1.528141] (-) TimerEvent: {}
+[1.631927] (-) TimerEvent: {}
+[1.734976] (-) TimerEvent: {}
+[1.839616] (-) TimerEvent: {}
+[1.945787] (-) TimerEvent: {}
+[1.946260] (test) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/meow.dir/src/mainwindow.cpp.o\x1b[0m\n'}
+[2.046123] (-) TimerEvent: {}
+[2.148945] (-) TimerEvent: {}
+[2.250579] (-) TimerEvent: {}
+[2.354016] (-) TimerEvent: {}
+[2.455105] (-) TimerEvent: {}
+[2.560534] (-) TimerEvent: {}
+[2.662543] (-) TimerEvent: {}
+[2.765431] (-) TimerEvent: {}
+[2.867375] (-) TimerEvent: {}
+[2.969152] (-) TimerEvent: {}
+[3.073184] (-) TimerEvent: {}
+[3.176589] (-) TimerEvent: {}
+[3.277066] (-) TimerEvent: {}
+[3.378672] (-) TimerEvent: {}
+[3.480554] (-) TimerEvent: {}
+[3.583268] (-) TimerEvent: {}
+[3.684540] (-) TimerEvent: {}
+[3.787652] (-) TimerEvent: {}
+[3.892207] (-) TimerEvent: {}
+[3.993165] (-) TimerEvent: {}
+[4.096416] (-) TimerEvent: {}
+[4.197818] (-) TimerEvent: {}
+[4.302355] (-) TimerEvent: {}
+[4.406257] (-) TimerEvent: {}
+[4.508216] (-) TimerEvent: {}
+[4.614981] (-) TimerEvent: {}
+[4.715755] (-) TimerEvent: {}
+[4.821904] (-) TimerEvent: {}
+[4.923900] (-) TimerEvent: {}
+[5.027984] (-) TimerEvent: {}
+[5.128994] (-) TimerEvent: {}
+[5.235450] (-) TimerEvent: {}
+[5.338224] (-) TimerEvent: {}
+[5.440681] (-) TimerEvent: {}
+[5.546555] (-) TimerEvent: {}
+[5.653063] (-) TimerEvent: {}
+[5.756122] (-) TimerEvent: {}
+[5.859034] (-) TimerEvent: {}
+[5.962084] (-) TimerEvent: {}
+[6.062771] (-) TimerEvent: {}
+[6.164582] (-) TimerEvent: {}
+[6.266016] (-) TimerEvent: {}
+[6.370010] (-) TimerEvent: {}
+[6.470757] (-) TimerEvent: {}
+[6.572310] (-) TimerEvent: {}
+[6.673590] (-) TimerEvent: {}
+[6.775154] (-) TimerEvent: {}
+[6.875836] (-) TimerEvent: {}
+[6.978452] (-) TimerEvent: {}
+[7.082244] (-) TimerEvent: {}
+[7.185075] (-) TimerEvent: {}
+[7.286994] (-) TimerEvent: {}
+[7.388602] (-) TimerEvent: {}
+[7.492083] (-) TimerEvent: {}
+[7.592982] (-) TimerEvent: {}
+[7.694761] (-) TimerEvent: {}
+[7.797123] (-) TimerEvent: {}
+[7.897522] (-) TimerEvent: {}
+[7.998778] (-) TimerEvent: {}
+[8.101975] (-) TimerEvent: {}
+[8.202469] (-) TimerEvent: {}
+[8.304813] (-) TimerEvent: {}
+[8.405801] (-) TimerEvent: {}
+[8.508532] (-) TimerEvent: {}
+[8.612190] (-) TimerEvent: {}
+[8.712670] (-) TimerEvent: {}
+[8.815150] (-) TimerEvent: {}
+[8.918786] (-) TimerEvent: {}
+[9.026943] (-) TimerEvent: {}
+[9.129452] (-) TimerEvent: {}
+[9.230759] (-) TimerEvent: {}
+[9.333964] (-) TimerEvent: {}
+[9.434632] (-) TimerEvent: {}
+[9.535103] (-) TimerEvent: {}
+[9.638020] (-) TimerEvent: {}
+[9.740600] (-) TimerEvent: {}
+[9.842237] (-) TimerEvent: {}
+[9.942758] (-) TimerEvent: {}
+[10.043752] (-) TimerEvent: {}
+[10.145501] (-) TimerEvent: {}
+[10.247305] (-) TimerEvent: {}
+[10.350340] (-) TimerEvent: {}
+[10.452991] (-) TimerEvent: {}
+[10.553669] (-) TimerEvent: {}
+[10.655278] (-) TimerEvent: {}
+[10.758287] (-) TimerEvent: {}
+[10.859424] (-) TimerEvent: {}
+[10.961017] (-) TimerEvent: {}
+[11.061492] (-) TimerEvent: {}
+[11.162162] (-) TimerEvent: {}
+[11.264360] (-) TimerEvent: {}
+[11.366008] (-) TimerEvent: {}
+[11.466492] (-) TimerEvent: {}
+[11.567704] (-) TimerEvent: {}
+[11.669758] (-) TimerEvent: {}
+[11.771553] (-) TimerEvent: {}
+[11.872786] (-) TimerEvent: {}
+[11.973377] (-) TimerEvent: {}
+[12.074431] (-) TimerEvent: {}
+[12.177944] (-) TimerEvent: {}
+[12.278463] (-) TimerEvent: {}
+[12.380636] (-) TimerEvent: {}
+[12.482341] (-) TimerEvent: {}
+[12.587327] (-) TimerEvent: {}
+[12.692128] (-) TimerEvent: {}
+[12.795631] (-) TimerEvent: {}
+[12.897030] (-) TimerEvent: {}
+[12.997582] (-) TimerEvent: {}
+[13.098142] (-) TimerEvent: {}
+[13.199228] (-) TimerEvent: {}
+[13.301133] (-) TimerEvent: {}
+[13.405200] (-) TimerEvent: {}
+[13.506997] (-) TimerEvent: {}
+[13.608235] (-) TimerEvent: {}
+[13.709239] (-) TimerEvent: {}
+[13.809760] (-) TimerEvent: {}
+[13.910555] (-) TimerEvent: {}
+[14.012146] (-) TimerEvent: {}
+[14.113009] (-) TimerEvent: {}
+[14.213506] (-) TimerEvent: {}
+[14.314486] (-) TimerEvent: {}
+[14.415122] (-) TimerEvent: {}
+[14.516259] (-) TimerEvent: {}
+[14.619343] (-) TimerEvent: {}
+[14.720250] (-) TimerEvent: {}
+[14.821644] (-) TimerEvent: {}
+[14.922564] (-) TimerEvent: {}
+[15.023262] (-) TimerEvent: {}
+[15.127640] (-) TimerEvent: {}
+[15.228175] (-) TimerEvent: {}
+[15.333518] (-) TimerEvent: {}
+[15.435472] (-) TimerEvent: {}
+[15.538387] (-) TimerEvent: {}
+[15.643042] (-) TimerEvent: {}
+[15.744402] (-) TimerEvent: {}
+[15.845663] (-) TimerEvent: {}
+[15.946135] (-) TimerEvent: {}
+[16.046797] (-) TimerEvent: {}
+[16.147805] (-) TimerEvent: {}
+[16.252940] (-) TimerEvent: {}
+[16.353428] (-) TimerEvent: {}
+[16.453953] (-) TimerEvent: {}
+[16.559752] (-) TimerEvent: {}
+[16.660306] (-) TimerEvent: {}
+[16.761194] (-) TimerEvent: {}
+[16.861658] (-) TimerEvent: {}
+[16.962064] (-) TimerEvent: {}
+[17.062760] (-) TimerEvent: {}
+[17.163514] (-) TimerEvent: {}
+[17.264613] (-) TimerEvent: {}
+[17.365053] (-) TimerEvent: {}
+[17.465826] (-) TimerEvent: {}
+[17.566275] (-) TimerEvent: {}
+[17.666943] (-) TimerEvent: {}
+[17.767397] (-) TimerEvent: {}
+[17.867992] (-) TimerEvent: {}
+[17.968685] (-) TimerEvent: {}
+[18.069583] (-) TimerEvent: {}
+[18.170486] (-) TimerEvent: {}
+[18.271039] (-) TimerEvent: {}
+[18.371765] (-) TimerEvent: {}
+[18.472179] (-) TimerEvent: {}
+[18.572651] (-) TimerEvent: {}
+[18.673301] (-) TimerEvent: {}
+[18.773869] (-) TimerEvent: {}
+[18.874324] (-) TimerEvent: {}
+[18.976320] (-) TimerEvent: {}
+[19.076980] (-) TimerEvent: {}
+[19.177575] (-) TimerEvent: {}
+[19.278012] (-) TimerEvent: {}
+[19.378492] (-) TimerEvent: {}
+[19.478935] (-) TimerEvent: {}
+[19.579402] (-) TimerEvent: {}
+[19.679887] (-) TimerEvent: {}
+[19.780418] (-) TimerEvent: {}
+[19.881026] (-) TimerEvent: {}
+[19.981643] (-) TimerEvent: {}
+[20.082294] (-) TimerEvent: {}
+[20.183042] (-) TimerEvent: {}
+[20.283562] (-) TimerEvent: {}
+[20.384143] (-) TimerEvent: {}
+[20.484688] (-) TimerEvent: {}
+[20.586979] (-) TimerEvent: {}
+[20.687433] (-) TimerEvent: {}
+[20.788066] (-) TimerEvent: {}
+[20.888922] (-) TimerEvent: {}
+[20.989835] (-) TimerEvent: {}
+[21.090569] (-) TimerEvent: {}
+[21.191195] (-) TimerEvent: {}
+[21.291595] (-) TimerEvent: {}
+[21.392361] (-) TimerEvent: {}
+[21.493402] (-) TimerEvent: {}
+[21.593840] (-) TimerEvent: {}
+[21.694252] (-) TimerEvent: {}
+[21.794692] (-) TimerEvent: {}
+[21.895175] (-) TimerEvent: {}
+[21.995580] (-) TimerEvent: {}
+[22.096035] (-) TimerEvent: {}
+[22.196427] (-) TimerEvent: {}
+[22.296843] (-) TimerEvent: {}
+[22.397267] (-) TimerEvent: {}
+[22.497661] (-) TimerEvent: {}
+[22.598402] (-) TimerEvent: {}
+[22.699645] (-) TimerEvent: {}
+[22.800460] (-) TimerEvent: {}
+[22.901191] (-) TimerEvent: {}
+[23.001736] (-) TimerEvent: {}
+[23.102199] (-) TimerEvent: {}
+[23.202901] (-) TimerEvent: {}
+[23.303305] (-) TimerEvent: {}
+[23.403712] (-) TimerEvent: {}
+[23.504194] (-) TimerEvent: {}
+[23.604661] (-) TimerEvent: {}
+[23.705387] (-) TimerEvent: {}
+[23.806156] (-) TimerEvent: {}
+[23.906725] (-) TimerEvent: {}
+[24.007334] (-) TimerEvent: {}
+[24.107738] (-) TimerEvent: {}
+[24.208232] (-) TimerEvent: {}
+[24.308718] (-) TimerEvent: {}
+[24.409324] (-) TimerEvent: {}
+[24.509839] (-) TimerEvent: {}
+[24.610232] (-) TimerEvent: {}
+[24.710616] (-) TimerEvent: {}
+[24.811072] (-) TimerEvent: {}
+[24.911789] (-) TimerEvent: {}
+[25.012311] (-) TimerEvent: {}
+[25.112744] (-) TimerEvent: {}
+[25.213285] (-) TimerEvent: {}
+[25.313839] (-) TimerEvent: {}
+[25.414366] (-) TimerEvent: {}
+[25.514750] (-) TimerEvent: {}
+[25.615595] (-) TimerEvent: {}
+[25.716251] (-) TimerEvent: {}
+[25.817063] (-) TimerEvent: {}
+[25.917802] (-) TimerEvent: {}
+[26.019069] (-) TimerEvent: {}
+[26.120192] (-) TimerEvent: {}
+[26.220897] (-) TimerEvent: {}
+[26.321704] (-) TimerEvent: {}
+[26.423148] (-) TimerEvent: {}
+[26.523559] (-) TimerEvent: {}
+[26.623955] (-) TimerEvent: {}
+[26.724320] (-) TimerEvent: {}
+[26.825069] (-) TimerEvent: {}
+[26.926084] (-) TimerEvent: {}
+[27.026490] (-) TimerEvent: {}
+[27.126917] (-) TimerEvent: {}
+[27.227318] (-) TimerEvent: {}
+[27.327736] (-) TimerEvent: {}
+[27.428111] (-) TimerEvent: {}
+[27.528475] (-) TimerEvent: {}
+[27.628949] (-) TimerEvent: {}
+[27.729934] (-) TimerEvent: {}
+[27.738325] (test) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX executable meow\x1b[0m\n'}
+[27.830109] (-) TimerEvent: {}
+[27.930617] (-) TimerEvent: {}
+[28.031488] (-) TimerEvent: {}
+[28.133819] (-) TimerEvent: {}
+[28.235694] (-) TimerEvent: {}
+[28.336338] (-) TimerEvent: {}
+[28.436970] (-) TimerEvent: {}
+[28.538780] (-) TimerEvent: {}
+[28.640949] (-) TimerEvent: {}
+[28.741424] (-) TimerEvent: {}
+[28.843726] (-) TimerEvent: {}
+[28.944394] (-) TimerEvent: {}
+[29.045373] (-) TimerEvent: {}
+[29.149345] (-) TimerEvent: {}
+[29.253455] (-) TimerEvent: {}
+[29.357005] (-) TimerEvent: {}
+[29.457986] (-) TimerEvent: {}
+[29.560045] (-) TimerEvent: {}
+[29.665007] (-) TimerEvent: {}
+[29.772229] (-) TimerEvent: {}
+[29.872753] (-) TimerEvent: {}
+[29.973389] (-) TimerEvent: {}
+[30.073846] (-) TimerEvent: {}
+[30.174259] (-) TimerEvent: {}
+[30.228069] (test) StdoutLine: {'line': b'[100%] Built target meow\n'}
+[30.270280] (test) CommandEnded: {'returncode': 0}
+[30.271603] (test) JobProgress: {'identifier': 'test', 'progress': 'install'}
+[30.274397] (-) TimerEvent: {}
+[30.305514] (test) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/shourya_srivastava/Documents/ros2_ws/build/test'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/test', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1751352176', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '21484', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '2', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:SXzrqQk$<f4G0tn+o~3@ZkF%V>ylbDgrqxIQw^(e', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/jazzy/share', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/test', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/0', 'PYTHONPATH': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[30.333818] (test) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[30.334990] (test) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test/lib/test/meow\n'}
+[30.342248] (test) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/test/lib/test/meow" to ""\n'}
+[30.343109] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/lib/test\n'}
+[30.343692] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/lib/test/style.css\n'}
+[30.344262] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/ament_index/resource_index/package_run_dependencies/test\n'}
+[30.344696] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/ament_index/resource_index/parent_prefix_path/test\n'}
+[30.345431] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/environment/ament_prefix_path.sh\n'}
+[30.346936] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/environment/ament_prefix_path.dsv\n'}
+[30.347406] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/environment/path.sh\n'}
+[30.347759] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/environment/path.dsv\n'}
+[30.348126] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/local_setup.bash\n'}
+[30.348587] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/local_setup.sh\n'}
+[30.349553] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/local_setup.zsh\n'}
+[30.350444] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/local_setup.dsv\n'}
+[30.353635] (test) StdoutLine: {'line': b'-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/package.dsv\n'}
+[30.356090] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/ament_index/resource_index/packages/test\n'}
+[30.356736] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/cmake/testConfig.cmake\n'}
+[30.357706] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/cmake/testConfig-version.cmake\n'}
+[30.358362] (test) StdoutLine: {'line': b'-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test/share/test/package.xml\n'}
+[30.361112] (test) CommandEnded: {'returncode': 0}
+[30.374609] (-) TimerEvent: {}
+[30.418884] (test) JobEnded: {'identifier': 'test', 'rc': 0}
+[30.421532] (-) EventReactorShutdown: {}

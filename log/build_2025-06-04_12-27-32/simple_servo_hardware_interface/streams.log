@@ -1,0 +1,148 @@
+[0.027s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface -- -j4 -l4
+[0.193s] [ 50%] [32mBuilding CXX object CMakeFiles/simple_servo_hw.dir/src/simpleServoHW.cpp.o[0m
+[6.073s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’:
+[6.074s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:4:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kinfo[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.074s]     4 |     hardware_interface::CallbackReturn SimpleServoHW::on_init([01;35m[Kconst hardware_interface::HardwareInfo& info[m[K)
+[6.074s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[6.076s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K At global scope:
+[6.076s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:8:9:[m[K [01;31m[Kerror: [m[K‘[01m[KJointName[m[K’ does not name a type
+[6.077s]     8 |         [01;31m[KJointName[m[K = info_.joints[0].name;
+[6.077s]       |         [01;31m[K^~~~~~~~~[m[K
+[6.079s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:9:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcout[m[K’ does not name a type
+[6.079s]     9 |         [01;31m[Kcout[m[K << JointName << " Meow meow \n";
+[6.079s]       |         [01;31m[K^~~~[m[K
+[6.081s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:10:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpos[m[K’ does not name a type
+[6.081s]    10 |         [01;31m[Kpos[m[K = 0.0;
+[6.082s]       |         [01;31m[K^~~[m[K
+[6.082s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:11:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kreturn[m[K’
+[6.082s]    11 |         [01;31m[Kreturn[m[K hardware_interface::CallbackReturn::SUCCESS;
+[6.082s]       |         [01;31m[K^~~~~~[m[K
+[6.082s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:14:40:[m[K [01;31m[Kerror: [m[K‘[01m[KSimpleServoHW[m[K’ has not been declared
+[6.082s]    14 |     hardware_interface::CallbackReturn [01;31m[KSimpleServoHW[m[K::on_configure(const rclcpp_lifecycle::State& state)
+[6.083s]       |                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[6.088s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In function ‘[01m[Khardware_interface::CallbackReturn[01;32m[K on_configure[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[6.088s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:17:13:[m[K [01;31m[Kerror: [m[K‘[01m[KSerial[m[K’ was not declared in this scope
+[6.088s]    17 |             [01;31m[KSerial[m[K.Open("/dev/ttyACM0");
+[6.089s]       |             [01;31m[K^~~~~~[m[K
+[6.089s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:31:20:[m[K [01;31m[Kerror: [m[K‘[01m[KCallbackReturn[m[K’ has not been declared
+[6.089s]    31 |             return [01;31m[KCallbackReturn[m[K::ERROR;
+[6.090s]       |                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[6.090s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:36:20:[m[K [01;31m[Kerror: [m[K‘[01m[KCallbackReturn[m[K’ has not been declared
+[6.090s]    36 |             return [01;31m[KCallbackReturn[m[K::ERROR;
+[6.090s]       |                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[6.091s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:38:16:[m[K [01;31m[Kerror: [m[K‘[01m[KCallbackReturn[m[K’ has not been declared
+[6.091s]    38 |         return [01;31m[KCallbackReturn[m[K::SUCCESS;
+[6.091s]       |                [01;31m[K^~~~~~~~~~~~~~[m[K
+[6.091s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:14:99:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstate[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.091s]    14 |     hardware_interface::CallbackReturn SimpleServoHW::on_configure([01;35m[Kconst rclcpp_lifecycle::State& state[m[K)
+[6.092s]       |                                                                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[6.092s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K At global scope:
+[6.092s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:40:40:[m[K [01;31m[Kerror: [m[K‘[01m[KSimpleServoHW[m[K’ has not been declared
+[6.092s]    40 |     hardware_interface::CallbackReturn [01;31m[KSimpleServoHW[m[K::on_cleanup(const rclcpp_lifecycle::State& privious_state)
+[6.092s]       |                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[6.097s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In function ‘[01m[Khardware_interface::CallbackReturn[01;32m[K on_cleanup[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[6.097s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:42:9:[m[K [01;31m[Kerror: [m[K‘[01m[KSerial[m[K’ was not declared in this scope
+[6.097s]    42 |         [01;31m[KSerial[m[K.Close();
+[6.097s]       |         [01;31m[K^~~~~~[m[K
+[6.099s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:40:97:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprivious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.099s]    40 |     hardware_interface::CallbackReturn SimpleServoHW::on_cleanup([01;35m[Kconst rclcpp_lifecycle::State& privious_state[m[K)
+[6.099s]       |                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[6.099s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K At global scope:
+[6.100s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:46:40:[m[K [01;31m[Kerror: [m[K‘[01m[KSimpleServoHW[m[K’ has not been declared
+[6.100s]    46 |     hardware_interface::CallbackReturn [01;31m[KSimpleServoHW[m[K::on_shutdown(const rclcpp_lifecycle::State& previous_state)
+[6.100s]       |                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[6.100s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In function ‘[01m[Khardware_interface::CallbackReturn[01;32m[K on_shutdown[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[6.100s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:48:16:[m[K [01;31m[Kerror: [m[K‘[01m[KCallbackReturn[m[K’ has not been declared
+[6.101s]    48 |         return [01;31m[KCallbackReturn[m[K::SUCCESS;
+[6.101s]       |                [01;31m[K^~~~~~~~~~~~~~[m[K
+[6.101s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:46:98:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.101s]    46 |     hardware_interface::CallbackReturn SimpleServoHW::on_shutdown([01;35m[Kconst rclcpp_lifecycle::State& previous_state[m[K)
+[6.101s]       |                                                                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[6.102s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K At global scope:
+[6.102s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:51:40:[m[K [01;31m[Kerror: [m[K‘[01m[KSimpleServoHW[m[K’ has not been declared
+[6.102s]    51 |     hardware_interface::CallbackReturn [01;31m[KSimpleServoHW[m[K::on_deactivate(const rclcpp_lifecycle::State& previous_state)
+[6.102s]       |                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[6.102s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In function ‘[01m[Khardware_interface::CallbackReturn[01;32m[K on_deactivate[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[6.102s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:53:16:[m[K [01;31m[Kerror: [m[K‘[01m[KCallbackReturn[m[K’ has not been declared
+[6.103s]    53 |         return [01;31m[KCallbackReturn[m[K::SUCCESS;
+[6.103s]       |                [01;31m[K^~~~~~~~~~~~~~[m[K
+[6.103s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:51:100:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.103s]    51 |     hardware_interface::CallbackReturn SimpleServoHW::on_deactivate([01;35m[Kconst rclcpp_lifecycle::State& previous_state[m[K)
+[6.103s]       |                                                                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[6.104s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K At global scope:
+[6.104s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:56:40:[m[K [01;31m[Kerror: [m[K‘[01m[KSimpleServoHW[m[K’ has not been declared
+[6.104s]    56 |     hardware_interface::CallbackReturn [01;31m[KSimpleServoHW[m[K::on_activate(const rclcpp_lifecycle::State& previous_state)
+[6.104s]       |                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[6.104s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In function ‘[01m[Khardware_interface::CallbackReturn[01;32m[K on_activate[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[6.105s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:58:16:[m[K [01;31m[Kerror: [m[K‘[01m[KCallbackReturn[m[K’ has not been declared
+[6.105s]    58 |         return [01;31m[KCallbackReturn[m[K::SUCCESS;
+[6.105s]       |                [01;31m[K^~~~~~~~~~~~~~[m[K
+[6.105s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:56:98:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.105s]    56 |     hardware_interface::CallbackReturn SimpleServoHW::on_activate([01;35m[Kconst rclcpp_lifecycle::State& previous_state[m[K)
+[6.106s]       |                                                                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[6.106s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K At global scope:
+[6.106s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:63:37:[m[K [01;31m[Kerror: [m[K‘[01m[KSimpleServoHW[m[K’ has not been declared
+[6.106s]    63 |     hardware_interface::return_type [01;31m[KSimpleServoHW[m[K::write(const rclcpp::Time& time, const rclcpp::Duration& duration)
+[6.106s]       |                                     [01;31m[K^~~~~~~~~~~~~[m[K
+[6.106s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In function ‘[01m[Khardware_interface::return_type[01;32m[K write[m[K(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[6.107s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:65:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kpos[m[K’ was not declared in this scope; did you mean ‘[01m[Kpow[m[K’?
+[6.107s]    65 |         auto packet = make_packet([01;31m[Kpos[m[K);
+[6.107s]       |                                   [01;31m[K^~~[m[K
+[6.107s]       |                                   [32m[Kpow[m[K
+[6.112s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:65:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kmake_packet[m[K’ was not declared in this scope
+[6.112s]    65 |         auto packet = [01;31m[Kmake_packet[m[K(pos);
+[6.112s]       |                       [01;31m[K^~~~~~~~~~~[m[K
+[6.119s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:66:9:[m[K [01;31m[Kerror: [m[K‘[01m[KSerial[m[K’ was not declared in this scope
+[6.119s]    66 |         [01;31m[KSerial[m[K.Write(packet);
+[6.119s]       |         [01;31m[K^~~~~~[m[K
+[6.120s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:63:78:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.120s]    63 |     hardware_interface::return_type SimpleServoHW::write([01;35m[Kconst rclcpp::Time& time[m[K, const rclcpp::Duration& duration)
+[6.120s]       |                                                          [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[6.120s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:63:108:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kduration[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.121s]    63 |     hardware_interface::return_type SimpleServoHW::write(const rclcpp::Time& time, [01;35m[Kconst rclcpp::Duration& duration[m[K)
+[6.121s]       |                                                                                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[6.121s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K At global scope:
+[6.121s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:71:21:[m[K [01;31m[Kerror: [m[K‘[01m[KSimpleServoHW[m[K’ has not been declared
+[6.121s]    71 |     vector<uint8_t> [01;31m[KSimpleServoHW[m[K::make_packet(const uint16_t pos)
+[6.122s]       |                     [01;31m[K^~~~~~~~~~~~~[m[K
+[6.122s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:80:50:[m[K [01;31m[Kerror: [m[K‘[01m[KSimpleServoHW[m[K’ has not been declared
+[6.122s]    80 |     vector<hardware_interface::CommandInterface> [01;31m[KSimpleServoHW[m[K::export_command_interfaces()
+[6.122s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.129s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In function ‘[01m[Kstd::vector<hardware_interface::CommandInterface>[01;32m[K export_command_interfaces[m[K()[m[K’:
+[6.129s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:84:13:[m[K [01;31m[Kerror: [m[K‘[01m[KJointName[m[K’ was not declared in this scope
+[6.129s]    84 |             [01;31m[KJointName[m[K, hardware_interface::HW_IF_POSITION, &pos
+[6.129s]       |             [01;31m[K^~~~~~~~~[m[K
+[6.137s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:84:61:[m[K [01;31m[Kerror: [m[K‘[01m[Kpos[m[K’ was not declared in this scope; did you mean ‘[01m[Kpow[m[K’?
+[6.138s]    84 |             JointName, hardware_interface::HW_IF_POSITION, &[01;31m[Kpos[m[K
+[6.138s]       |                                                             [01;31m[K^~~[m[K
+[6.139s]       |                                                             [32m[Kpow[m[K
+[6.139s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K At global scope:
+[6.140s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:88:48:[m[K [01;31m[Kerror: [m[K‘[01m[KSimpleServoHW[m[K’ has not been declared
+[6.140s]    88 |     vector<hardware_interface::StateInterface> [01;31m[KSimpleServoHW[m[K::export_state_interfaces()
+[6.140s]       |                                                [01;31m[K^~~~~~~~~~~~~[m[K
+[6.147s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In function ‘[01m[Kstd::vector<hardware_interface::StateInterface>[01;32m[K export_state_interfaces[m[K()[m[K’:
+[6.147s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:92:13:[m[K [01;31m[Kerror: [m[K‘[01m[KJointName[m[K’ was not declared in this scope
+[6.147s]    92 |             [01;31m[KJointName[m[K, hardware_interface::HW_IF_VELOCITY, &vel
+[6.147s]       |             [01;31m[K^~~~~~~~~[m[K
+[6.158s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:92:61:[m[K [01;31m[Kerror: [m[K‘[01m[Kvel[m[K’ was not declared in this scope
+[6.159s]    92 |             JointName, hardware_interface::HW_IF_VELOCITY, &[01;31m[Kvel[m[K
+[6.159s]       |                                                             [01;31m[K^~~[m[K
+[6.159s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K At global scope:
+[6.160s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:97:37:[m[K [01;31m[Kerror: [m[K‘[01m[KSimpleServoHW[m[K’ has not been declared
+[6.160s]    97 |     hardware_interface::return_type [01;31m[KSimpleServoHW[m[K::read(const rclcpp::Time& time, const rclcpp::Duration& period)
+[6.160s]       |                                     [01;31m[K^~~~~~~~~~~~~[m[K
+[6.160s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In function ‘[01m[Khardware_interface::return_type[01;32m[K read[m[K(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[6.161s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:97:77:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.161s]    97 |     hardware_interface::return_type SimpleServoHW::read([01;35m[Kconst rclcpp::Time& time[m[K, const rclcpp::Duration& period)
+[6.161s]       |                                                         [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[6.161s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:97:107:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kperiod[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.161s]    97 |     hardware_interface::return_type SimpleServoHW::read(const rclcpp::Time& time, [01;35m[Kconst rclcpp::Duration& period[m[K)
+[6.162s]       |                                                                                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[6.162s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K At global scope:
+[6.162s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:101:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+[6.162s]   101 | [01;31m[K}[m[K
+[6.162s]       | [01;31m[K^[m[K
+[8.013s] gmake[2]: *** [CMakeFiles/simple_servo_hw.dir/build.make:76: CMakeFiles/simple_servo_hw.dir/src/simpleServoHW.cpp.o] Error 1
+[8.013s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/simple_servo_hw.dir/all] Error 2
+[8.013s] gmake: *** [Makefile:146: all] Error 2
+[8.018s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface -- -j4 -l4

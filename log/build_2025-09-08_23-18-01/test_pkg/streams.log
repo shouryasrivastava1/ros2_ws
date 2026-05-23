@@ -1,0 +1,16 @@
+[0.028s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg -- -j4 -l4
+[0.150s] [ 16%] [32mBuilding CXX object CMakeFiles/at.dir/src/apriltagtest.cpp.o[0m
+[0.159s] [ 50%] Built target turdf
+[0.160s] [ 83%] Built target pub
+[0.296s] In file included from [01m[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/list_parameters.hpp:7[m[K,
+[0.297s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:21[m[K,
+[0.297s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[0.297s]                  from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/apriltagtest.cpp:1[m[K:
+[0.297s] [01m[K/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__struct.hpp:267:10:[m[K [01;31m[Kfatal error: [m[Kservice_msgs/msg/detail/service_event_info__struct.hpp: No such file or directory
+[0.298s]   267 | #include [01;31m[K"service_msgs/msg/detail/service_event_info__struct.hpp"[m[K
+[0.298s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.298s] compilation terminated.
+[0.299s] gmake[2]: *** [CMakeFiles/at.dir/build.make:76: CMakeFiles/at.dir/src/apriltagtest.cpp.o] Error 1
+[0.300s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/at.dir/all] Error 2
+[0.300s] gmake: *** [Makefile:146: all] Error 2
+[0.304s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg -- -j4 -l4

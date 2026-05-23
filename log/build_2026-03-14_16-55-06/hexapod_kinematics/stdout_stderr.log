@@ -1,0 +1,145 @@
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found hexapod_msgs: 0.0.0 (/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/share/hexapod_msgs/cmake)
+-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Configuring done (2.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/hexapod_kinematics
+[ 50%] [32mBuilding CXX object CMakeFiles/HexaKinematicsSolver.dir/src/HexaKinematics.cpp.o[0m
+In file included from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:1[m[K:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:48:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KPerformKinematics[m[K(geometry_msgs::msg::Point, int)[m[K’ cannot be overloaded with ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KPerformKinematics[m[K(geometry_msgs::msg::Point, int)[m[K’
+   48 |             void [01;31m[KPerformKinematics[m[K(geometry_msgs::msg::Point loc, int update = 1);
+      |                  [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:40:18:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KPerformKinematics[m[K(geometry_msgs::msg::Point, int)[m[K’
+   40 |             void [01;36m[KPerformKinematics[m[K(geometry_msgs::msg::Point loc, int update = 1);
+      |                  [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:49:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KPopulate[m[K()[m[K’ cannot be overloaded with ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KPopulate[m[K()[m[K’
+   49 |             void [01;31m[KPopulate[m[K();
+      |                  [01;31m[K^~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:41:18:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KPopulate[m[K()[m[K’
+   41 |             void [01;36m[KPopulate[m[K();
+      |                  [01;36m[K^~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:51:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kdouble HexaKinematics::Kinematics::[01;32m[KgetAngle[m[K(int, int)[m[K’ cannot be overloaded with ‘[01m[Kdouble HexaKinematics::Kinematics::[01;32m[KgetAngle[m[K(int, int)[m[K’
+   51 |             double [01;31m[KgetAngle[m[K(int component, int type);
+      |                    [01;31m[K^~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:43:20:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kdouble HexaKinematics::Kinematics::[01;32m[KgetAngle[m[K(int, int)[m[K’
+   43 |             double [01;36m[KgetAngle[m[K(int component, int type);
+      |                    [01;36m[K^~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:52:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KMoveTo[m[K(int, int, int, double)[m[K’ cannot be overloaded with ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KMoveTo[m[K(int, int, int, double)[m[K’
+   52 |             void [01;31m[KMoveTo[m[K(int type, int distance, int radius = 0, double t = 0.0);
+      |                  [01;31m[K^~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:44:18:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kvoid HexaKinematics::Kinematics::[01;32m[KMoveTo[m[K(int, int, int, double)[m[K’
+   44 |             void [01;36m[KMoveTo[m[K(int type, int distance, int radius = 0, double t = 0.0);
+      |                  [01;36m[K^~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:72:32:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble HexaKinematics::Kinematics::TIBIA_LEN[m[K’
+   72 |             double TIBIA_LEN = [01;31m[K109[m[K;
+      |                                [01;31m[K^~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:60:20:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kdouble HexaKinematics::Kinematics::TIBIA_LEN[m[K’
+   60 |             double [01;36m[KTIBIA_LEN[m[K = 102;
+      |                    [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:74:35:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble HexaKinematics::Kinematics::TIBIA_OFFSET[m[K’
+   74 |             double TIBIA_OFFSET = [01;31m[K2.5[m[K;
+      |                                   [01;31m[K^~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:65:20:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kdouble HexaKinematics::Kinematics::TIBIA_OFFSET[m[K’
+   65 |             double [01;36m[KTIBIA_OFFSET[m[K = 0.76;
+      |                    [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:75:41:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble HexaKinematics::Kinematics::TIBIA_SERVO_OFFSET[m[K’
+   75 |             double TIBIA_SERVO_OFFSET = [01;31m[K180.0[m[K;
+      |                                         [01;31m[K^~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:66:18:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kint& HexaKinematics::Kinematics::TIBIA_SERVO_OFFSET[m[K’
+   66 |             int& [01;36m[KTIBIA_SERVO_OFFSET[m[K;
+      |                  [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:76:41:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble HexaKinematics::Kinematics::FEMUR_SERVO_OFFSET[m[K’
+   76 |             double FEMUR_SERVO_OFFSET = [01;31m[K90.0[m[K;
+      |                                         [01;31m[K^~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:67:18:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kint& HexaKinematics::Kinematics::FEMUR_SERVO_OFFSET[m[K’
+   67 |             int& [01;36m[KFEMUR_SERVO_OFFSET[m[K;
+      |                  [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:77:40:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble HexaKinematics::Kinematics::COXA_SERVO_OFFSET[m[K’
+   77 |             double COXA_SERVO_OFFSET = [01;31m[K90.0[m[K;
+      |                                        [01;31m[K^~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:68:18:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kint& HexaKinematics::Kinematics::COXA_SERVO_OFFSET[m[K’
+   68 |             int& [01;36m[KCOXA_SERVO_OFFSET[m[K;
+      |                  [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:87:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs::msg::Point HexaKinematics::Kinematics::[01;32m[Klerp[m[K(geometry_msgs::msg::Point, geometry_msgs::msg::Point, double, int)[m[K’ cannot be overloaded with ‘[01m[Kgeometry_msgs::msg::Point HexaKinematics::Kinematics::[01;32m[Klerp[m[K(geometry_msgs::msg::Point, geometry_msgs::msg::Point, double, int)[m[K’
+   87 |             geometry_msgs::msg::Point [01;31m[Klerp[m[K(geometry_msgs::msg::Point start, geometry_msgs::msg::Point end, double t, int type = 0);
+      |                                       [01;31m[K^~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:45:39:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kgeometry_msgs::msg::Point HexaKinematics::Kinematics::[01;32m[Klerp[m[K(geometry_msgs::msg::Point, geometry_msgs::msg::Point, double, int)[m[K’
+   45 |             geometry_msgs::msg::Point [01;36m[Klerp[m[K(geometry_msgs::msg::Point start, geometry_msgs::msg::Point end, double t, int type = 0);
+      |                                       [01;36m[K^~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:3:1:[m[K [01;31m[Kerror: [m[Kversion control conflict marker in file
+    3 | [01;31m[K<<<<<<<[m[K HEAD
+      | [01;31m[K^~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:7:1:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ does not name a type
+    7 | [01;31m[KKinematics[m[K::Kinematics(int &leg_id, LegInfo &state, int &coxa_offset, int &femur_offset, int &tibia_offset) : LegState(&state),
+      | [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:16:6:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ has not been declared
+   16 | void [01;31m[KKinematics[m[K::PerformKinematics(geometry_msgs::msg::Point loc, int update)
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K PerformKinematics[m[K(geometry_msgs::msg::Point, int)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:20:1:[m[K [01;31m[Kerror: [m[Kversion control conflict marker in file
+   20 | [01;31m[K=======[m[K
+      | [01;31m[K^~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:23:1:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ has not been declared
+   23 | [01;31m[KKinematics[m[K::Kinematics(int leg_id, LegInfo &state, double coxa_offset) : LegState(&state)
+      | [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:23:24:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kint[m[K’
+   23 | Kinematics::Kinematics([01;31m[Kint[m[K leg_id, LegInfo &state, double coxa_offset) : LegState(&state)
+      |                        [01;31m[K^~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:23:44:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K&[m[K’ token
+   23 | Kinematics::Kinematics(int leg_id, LegInfo [01;31m[K&[m[Kstate, double coxa_offset) : LegState(&state)
+      |                                            [01;31m[K^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:23:45:[m[K [01;31m[Kerror: [m[K‘[01m[Kstate[m[K’ was not declared in this scope; did you mean ‘[01m[Kstatic[m[K’?
+   23 | Kinematics::Kinematics(int leg_id, LegInfo &[01;31m[Kstate[m[K, double coxa_offset) : LegState(&state)
+      |                                             [01;31m[K^~~~~[m[K
+      |                                             [32m[Kstatic[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:23:52:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+   23 | Kinematics::Kinematics(int leg_id, LegInfo &state, [01;31m[Kdouble[m[K coxa_offset) : LegState(&state)
+      |                                                    [01;31m[K^~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:32:6:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ has not been declared
+   32 | void [01;31m[KKinematics[m[K::PerformKinematics(geometry_msgs::msg::Point loc, int update)
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:32:35:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+   32 | void Kinematics::PerformKinematics[01;31m[K([m[Kgeometry_msgs::msg::Point loc, int update)
+      |                                   [01;31m[K^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:103:6:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ has not been declared
+  103 | void [01;31m[KKinematics[m[K::Populate()
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:103:26:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  103 | void Kinematics::Populate[01;31m[K([m[K)
+      |                          [01;31m[K^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:111:8:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ has not been declared
+  111 | double [01;31m[KKinematics[m[K::degrees2radians(double deg)
+      |        [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:111:35:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  111 | double Kinematics::degrees2radians[01;31m[K([m[Kdouble deg)
+      |                                   [01;31m[K^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:116:8:[m[K [01;31m[Kerror: [m[K‘[01m[KKinematics[m[K’ has not been declared
+  116 | double [01;31m[KKinematics[m[K::radians2degrees(double rad)
+      |        [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:116:35:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  116 | double Kinematics::radians2degrees[01;31m[K([m[Kdouble rad)
+      |                                   [01;31m[K^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:121:1:[m[K [01;31m[Kerror: [m[Kversion control conflict marker in file
+  121 | [01;31m[K<<<<<<<[m[K HEAD
+      | [01;31m[K^~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:267:1:[m[K [01;31m[Kerror: [m[Kversion control conflict marker in file
+  267 | [01;31m[K>>>>>>>[m[K de7ddd2011fb932425e2595071b84277d54eebc9
+      | [01;31m[K^~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:267:49:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+  267 | >>>>>>> de7ddd2011fb932425e2595071b84277d54eebc9
+      |                                                 [01;31m[K^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:17:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   17 | [01;36m[K{[m[K
+      | [01;36m[K^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:16:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kloc[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   16 | void Kinematics::PerformKinematics([01;35m[Kgeometry_msgs::msg::Point loc[m[K, int update)
+      |                                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:16:71:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kupdate[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   16 | void Kinematics::PerformKinematics(geometry_msgs::msg::Point loc, [01;35m[Kint update[m[K)
+      |                                                                   [01;35m[K~~~~^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/HexaKinematicsSolver.dir/build.make:76: CMakeFiles/HexaKinematicsSolver.dir/src/HexaKinematics.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/HexaKinematicsSolver.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

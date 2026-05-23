@@ -1,0 +1,33 @@
+[0.074s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4
+[0.281s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.643s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.942s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.017s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.132s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.251s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.484s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.920s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.939s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.430s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.922s] -- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[4.255s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[4.989s] [31mCMake Error at CMakeLists.txt:16 (find_package):
+[4.989s]   By not providing "Findserial.cmake" in CMAKE_MODULE_PATH this project has
+[4.991s]   asked CMake to find a package configuration file provided by "serial", but
+[4.995s]   CMake did not find one.
+[4.996s] 
+[4.996s]   Could not find a package configuration file provided by "serial" with any
+[4.996s]   of the following names:
+[5.001s] 
+[5.002s]     serialConfig.cmake
+[5.003s]     serial-config.cmake
+[5.003s] 
+[5.009s]   Add the installation prefix of "serial" to CMAKE_PREFIX_PATH or set
+[5.010s]   "serial_DIR" to a directory containing one of the above files.  If "serial"
+[5.010s]   provides a separate development package or SDK, be sure it has been
+[5.011s]   installed.
+[5.011s] 
+[5.011s] [0m
+[5.012s] -- Configuring incomplete, errors occurred!
+[5.033s] gmake: *** [Makefile:267: cmake_check_build_system] Error 1
+[5.043s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4

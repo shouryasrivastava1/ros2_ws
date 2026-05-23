@@ -1,0 +1,37 @@
+[0.084s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4
+[0.273s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.433s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.590s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.642s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.714s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.806s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.962s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.265s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.273s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.634s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.016s] -- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[3.238s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[3.665s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.245s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.247s] -- Configured cppcheck include dirs: /home/shourya_srivastava/Documents/ros2_ws/src/visual_test/include
+[4.248s] -- Configured cppcheck exclude dirs and/or files: 
+[4.250s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.250s] -- Configured 'flake8' exclude dirs and/or files: 
+[4.257s] -- Added test 'lint_cmake' to check CMake code style
+[4.260s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.269s] -- Added test 'uncrustify' to check C / C++ code style
+[4.270s] -- Configured uncrustify additional arguments: 
+[4.273s] -- Added test 'xmllint' to check XML markup files
+[4.283s] -- Configuring done (4.0s)
+[4.458s] -- Generating done (0.1s)
+[4.510s] -- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/visual_test
+[4.812s] [ 50%] Built target test1
+[4.945s] [ 75%] [32mBuilding CXX object CMakeFiles/test2.dir/src/meow.cpp.o[0m
+[22.557s] [100%] [32m[1mLinking CXX executable test2[0m
+[24.014s] /usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+[24.015s] (.text+0x1b): undefined reference to `main'
+[24.035s] collect2: error: ld returned 1 exit status
+[24.040s] gmake[2]: *** [CMakeFiles/test2.dir/build.make:193: test2] Error 1
+[24.042s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/test2.dir/all] Error 2
+[24.046s] gmake: *** [Makefile:146: all] Error 2
+[24.052s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4

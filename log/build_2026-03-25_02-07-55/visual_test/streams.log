@@ -1,0 +1,48 @@
+[0.066s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4
+[0.453s] [ 50%] Built target test1
+[0.627s] [ 75%] [32mBuilding CXX object CMakeFiles/test2.dir/src/meow.cpp.o[0m
+[18.685s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:[m[K In member function ‘[01m[Kvoid orientation_test::test::[01;32m[Kupdate[m[K()[m[K’:
+[18.685s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:56:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdata[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[18.686s]    56 |             data[0] = [01;35m[Kdata[0][m[K + ((M_PI/180.0)*((int16_t(incoming[0] << 8) | incoming[1]) / 131.0) * last);
+[18.686s]       |                       [01;35m[K~~~~~~^[m[K
+[18.687s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:51:21:[m[K [01;36m[Knote: [m[K‘[01m[Kdata[m[K’ declared here
+[18.687s]    51 |             int16_t [01;36m[Kdata[m[K[3];
+[18.688s]       |                     [01;36m[K^~~~[m[K
+[18.690s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:57:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdata[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[18.690s]    57 |             data[1] = [01;35m[Kdata[1][m[K + ((M_PI/180.0)*((int16_t(incoming[2] << 8) | incoming[3]) / 131.0) * last);
+[18.692s]       |                       [01;35m[K~~~~~~^[m[K
+[18.693s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:51:21:[m[K [01;36m[Knote: [m[K‘[01m[Kdata[m[K’ declared here
+[18.694s]    51 |             int16_t [01;36m[Kdata[m[K[3];
+[18.694s]       |                     [01;36m[K^~~~[m[K
+[18.699s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:58:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdata[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[18.700s]    58 |             data[2] = [01;35m[Kdata[2][m[K + ((M_PI/180.0)*((int16_t(incoming[4] << 8) | incoming[5]) / 131.0) * last);
+[18.700s]       |                       [01;35m[K~~~~~~^[m[K
+[18.700s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:51:21:[m[K [01;36m[Knote: [m[K‘[01m[Kdata[m[K’ declared here
+[18.701s]    51 |             int16_t [01;36m[Kdata[m[K[3];
+[18.701s]       |                     [01;36m[K^~~~[m[K
+[24.620s] [100%] [32m[1mLinking CXX executable test2[0m
+[25.794s] [100%] Built target test2
+[25.910s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/visual_test -- -j4 -l4
+[26.151s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/visual_test
+[26.326s] -- Install configuration: ""
+[26.332s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/lib/visual_test/test1
+[26.350s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/lib/visual_test/test2
+[26.374s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/visual_test/lib/visual_test/test2" to ""
+[26.374s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/launch
+[26.374s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/launch/display.launch.py
+[26.375s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/ament_index/resource_index/package_run_dependencies/visual_test
+[26.384s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/ament_index/resource_index/parent_prefix_path/visual_test
+[26.390s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/ament_prefix_path.sh
+[26.393s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/ament_prefix_path.dsv
+[26.413s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/path.sh
+[26.413s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/path.dsv
+[26.414s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.bash
+[26.414s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.sh
+[26.414s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.zsh
+[26.414s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.dsv
+[26.415s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/package.dsv
+[26.439s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/ament_index/resource_index/packages/visual_test
+[26.440s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/cmake/visual_testConfig.cmake
+[26.440s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/cmake/visual_testConfig-version.cmake
+[26.440s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/package.xml
+[26.441s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/visual_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/visual_test

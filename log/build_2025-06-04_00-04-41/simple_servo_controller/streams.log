@@ -1,0 +1,72 @@
+[0.034s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller -- -j4 -l4
+[0.279s] [ 11%] [32mBuilding CXX object CMakeFiles/simple_servo_controller.dir/src/ServoController.cpp.o[0m
+[9.178s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::CallbackReturn simple_servo_controller::ServoController::[01;32m[Kon_configure[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[9.179s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:16:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprivous_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.179s]    16 | ntroller_interface::CallbackReturn ServoController::on_configure([01;35m[Kconst rclcpp_lifecycle::State& privous_state[m[K)
+[9.179s]       |                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+[9.179s] 
+[9.180s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::CallbackReturn simple_servo_controller::ServoController::[01;32m[Kon_deactivate[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[9.180s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:22:104:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.180s]    22 | troller_interface::CallbackReturn ServoController::on_deactivate([01;35m[Kconst rclcpp_lifecycle::State& previous_state[m[K)
+[9.181s]       |                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[9.181s] 
+[9.181s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::CallbackReturn simple_servo_controller::ServoController::[01;32m[Kon_activate[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[9.184s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:29:9:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[Kstd::reference_wrapper<hardware_interface::LoanedCommandInterface> simple_servo_controller::ServoController::[01;32m[Kjoint_pos_[m[K()[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[9.184s]    29 |         [01;31m[Kjoint_pos_[m[K = command_interfaces_[0];
+[9.184s]       |         [01;31m[K^~~~~~~~~~[m[K
+[9.185s]       |                   [32m[K()[m[K
+[9.187s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:27:102:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprivous_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.187s]    27 | ontroller_interface::CallbackReturn ServoController::on_activate([01;35m[Kconst rclcpp_lifecycle::State &privous_state[m[K)
+[9.189s]       |                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+[9.190s] 
+[9.190s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::return_type simple_servo_controller::ServoController::[01;32m[Kupdate[m[K(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[9.190s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:51:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[Kstd::reference_wrapper<hardware_interface::LoanedCommandInterface> simple_servo_controller::ServoController::[01;32m[Kjoint_pos_[m[K()[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[9.191s]    51 |             [01;31m[Kjoint_pos_[m[K.get().set_value(i);
+[9.191s]       |             [01;31m[K^~~~~~~~~~[m[K
+[9.191s]       |                       [32m[K()[m[K
+[9.192s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[9.193s]                  from [01m[K/opt/ros/jazzy/include/realtime_tools/realtime_tools/async_function_handler.hpp:33[m[K,
+[9.193s]                  from [01m[K/opt/ros/jazzy/include/controller_interface/controller_interface/controller_interface_base.hpp:23[m[K,
+[9.194s]                  from [01m[K/opt/ros/jazzy/include/controller_interface/controller_interface/controller_interface.hpp:21[m[K,
+[9.195s]                  from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/include/simple_servo_controller/ServoController.hpp:1[m[K,
+[9.195s]                  from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:1[m[K:
+[9.196s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:53:51:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%i[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[9.196s]    53 |             RCLCPP_INFO(get_node()->get_logger(), [01;35m[K"Current angle: %i"[m[K, [32m[Ki[m[K);
+[9.197s]       |                                                   [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K  [32m[K~[m[K
+[9.197s]       |                                                                        [32m[K|[m[K
+[9.197s]       |                                                                        [32m[Kdouble[m[K
+[9.197s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:53:68:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[9.197s]    53 |             RCLCPP_INFO(get_node()->get_logger(), "Current angle: [01;36m[K%i[m[K", i);
+[9.198s]       |                                                                   [01;36m[K~^[m[K
+[9.198s]       |                                                                    [01;36m[K|[m[K
+[9.198s]       |                                                                    [01;36m[Kint[m[K
+[9.198s]       |                                                                   [32m[K%f[m[K
+[9.198s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:58:13:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[Kstd::reference_wrapper<hardware_interface::LoanedCommandInterface> simple_servo_controller::ServoController::[01;32m[Kjoint_pos_[m[K()[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[9.199s]    58 |             [01;31m[Kjoint_pos_[m[K.get().set_value(i);
+[9.199s]       |             [01;31m[K^~~~~~~~~~[m[K
+[9.199s]       |                       [32m[K()[m[K
+[9.200s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:60:51:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%i[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[9.200s]    60 |             RCLCPP_INFO(get_node()->get_logger(), [01;35m[K"Current angle: %i"[m[K, [32m[Ki[m[K);
+[9.201s]       |                                                   [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K  [32m[K~[m[K
+[9.202s]       |                                                                        [32m[K|[m[K
+[9.202s]       |                                                                        [32m[Kdouble[m[K
+[9.202s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:60:68:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[9.203s]    60 |             RCLCPP_INFO(get_node()->get_logger(), "Current angle: [01;36m[K%i[m[K", i);
+[9.205s]       |                                                                   [01;36m[K~^[m[K
+[9.207s]       |                                                                    [01;36m[K|[m[K
+[9.207s]       |                                                                    [01;36m[Kint[m[K
+[9.209s]       |                                                                   [32m[K%f[m[K
+[9.210s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:62:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+[9.211s]    62 |     [01;35m[K}[m[K
+[9.211s]       |     [01;35m[K^[m[K
+[9.211s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:46:83:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.211s]    46 |     controller_interface::return_type ServoController::update([01;35m[Kconst rclcpp::Time& time[m[K, const rclcpp::Duration& period)
+[9.211s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[9.212s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/src/ServoController.cpp:46:113:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kperiod[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.212s]    46 | er_interface::return_type ServoController::update(const rclcpp::Time& time, [01;35m[Kconst rclcpp::Duration& period[m[K)
+[9.212s]       |                                                                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[9.212s] 
+[11.714s] gmake[2]: *** [CMakeFiles/simple_servo_controller.dir/build.make:76: CMakeFiles/simple_servo_controller.dir/src/ServoController.cpp.o] Error 1
+[11.715s] gmake[1]: *** [CMakeFiles/Makefile2:176: CMakeFiles/simple_servo_controller.dir/all] Error 2
+[11.717s] gmake: *** [Makefile:146: all] Error 2
+[11.722s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller -- -j4 -l4

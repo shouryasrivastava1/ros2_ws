@@ -1,0 +1,23 @@
+[0.063s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test -- -j4 -l4
+[0.211s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.069s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.200s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.237s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.283s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.348s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.675s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.683s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.970s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.315s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[3.176s] -- Configuring done (3.0s)
+[3.245s] -- Generating done (0.0s)
+[3.255s] -- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/test
+[3.432s] [ 33%] [32mBuilding CXX object CMakeFiles/meow.dir/src/TEST.cpp.o[0m
+[3.460s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/TEST.cpp:1:10:[m[K [01;31m[Kfatal error: [m[Ktest/mainwindow.hpp: No such file or directory
+[3.460s]     1 | #include [01;31m[K"test/mainwindow.hpp"[m[K
+[3.462s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[3.464s] compilation terminated.
+[3.464s] gmake[2]: *** [CMakeFiles/meow.dir/build.make:76: CMakeFiles/meow.dir/src/TEST.cpp.o] Error 1
+[3.468s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/meow.dir/all] Error 2
+[3.470s] gmake: *** [Makefile:146: all] Error 2
+[3.477s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/test' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test -- -j4 -l4

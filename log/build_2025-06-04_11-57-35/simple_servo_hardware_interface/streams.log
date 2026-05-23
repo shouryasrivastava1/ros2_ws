@@ -1,0 +1,78 @@
+[0.026s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface -DCMAKE_INSTALL_PREFIX=/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface
+[0.075s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.714s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.801s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.821s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.847s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.876s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.023s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.026s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.192s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.480s] -- Found rclcpp_lifecycle: 28.1.9 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[1.564s] -- Found hardware_interface: 4.28.1 (/opt/ros/jazzy/share/hardware_interface/cmake)
+[2.041s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.244s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.245s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/include>
+[2.245s] -- Configured cppcheck exclude dirs and/or files: 
+[2.247s] -- Added test 'lint_cmake' to check CMake code style
+[2.249s] -- Added test 'uncrustify' to check C / C++ code style
+[2.250s] -- Configured uncrustify additional arguments: 
+[2.250s] -- Added test 'xmllint' to check XML markup files
+[2.256s] -- Configuring done (2.2s)
+[2.395s] -- Generating done (0.1s)
+[2.410s] -- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface
+[2.428s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface -DCMAKE_INSTALL_PREFIX=/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface
+[2.431s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface -- -j4 -l4
+[2.545s] [ 50%] [32mBuilding CXX object CMakeFiles/simple_servo_hw.dir/src/simpleServoHW.cpp.o[0m
+[8.027s] In file included from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:1[m[K:
+[8.028s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/include/simple_servo_hardware_interface/simpleServoHW.hpp:17:61:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[8.028s]    17 |                 RCLCPP_SHARED_PTR_DEFINITIONS(SimpleServoHW)[01;35m[K;[m[K
+[8.028s]       |                                                             [01;35m[K^[m[K
+[8.029s]       |                                                             [31m[K-[m[K
+[8.084s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’:
+[8.085s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:4:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kinfo[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.085s]     4 |     hardware_interface::CallbackReturn SimpleServoHW::on_init([01;35m[Kconst hardware_interface::HardwareInfo& info[m[K)
+[8.085s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[8.091s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::[01;32m[Kon_configure[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[8.091s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:10:99:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstate[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.092s]    10 |     hardware_interface::CallbackReturn SimpleServoHW::on_configure([01;35m[Kconst rclcpp_lifecycle::State& state[m[K)
+[8.092s]       |                                                                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[8.092s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::[01;32m[Kon_cleanup[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[8.092s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:38:97:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprivious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.092s]    38 |     hardware_interface::CallbackReturn SimpleServoHW::on_cleanup([01;35m[Kconst rclcpp_lifecycle::State& privious_state[m[K)
+[8.093s]       |                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[8.093s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::[01;32m[Kon_shutdown[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[8.093s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:44:98:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.093s]    44 |     hardware_interface::CallbackReturn SimpleServoHW::on_shutdown([01;35m[Kconst rclcpp_lifecycle::State& previous_state[m[K)
+[8.096s]       |                                                                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[8.096s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::[01;32m[Kon_deactivate[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[8.096s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:49:100:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.097s]    49 |     hardware_interface::CallbackReturn SimpleServoHW::on_deactivate([01;35m[Kconst rclcpp_lifecycle::State& previous_state[m[K)
+[8.097s]       |                                                                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[8.098s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn simple_servo_hw::SimpleServoHW::[01;32m[Kon_activate[m[K(const rclcpp_lifecycle::State&)[m[K’:
+[8.098s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:54:98:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.098s]    54 |     hardware_interface::CallbackReturn SimpleServoHW::on_activate([01;35m[Kconst rclcpp_lifecycle::State& previous_state[m[K)
+[8.098s]       |                                                                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[8.098s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type simple_servo_hw::SimpleServoHW::[01;32m[Kwrite[m[K(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[8.099s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:61:78:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktime[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.099s]    61 |     hardware_interface::return_type SimpleServoHW::write([01;35m[Kconst rclcpp::Time& time[m[K, const rclcpp::Duration& duration)
+[8.099s]       |                                                          [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[8.100s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/src/simpleServoHW.cpp:61:108:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kduration[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[8.100s]    61 |     hardware_interface::return_type SimpleServoHW::write(const rclcpp::Time& time, [01;35m[Kconst rclcpp::Duration& duration[m[K)
+[8.100s]       |                                                                                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[13.366s] [100%] [32m[1mLinking CXX shared library libsimple_servo_hw.so[0m
+[14.486s] [100%] Built target simple_servo_hw
+[14.511s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface -- -j4 -l4
+[14.532s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface
+[14.549s] -- Install configuration: ""
+[14.549s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/share/simple_servo_hardware_interface/SimpleServoHW.xml
+[14.550s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/include/simple_servo_hardware_interface
+[14.550s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/include/simple_servo_hardware_interface/simple_servo_hardware_interface
+[14.550s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/include/simple_servo_hardware_interface/simple_servo_hardware_interface/simpleServoHW.hpp
+[14.550s] [31mCMake Error at cmake_install.cmake:50 (file):
+[14.550s]   file INSTALL cannot find
+[14.550s]   "/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_hardware_interface/launch":
+[14.551s]   No such file or directory.
+[14.551s] 
+[14.551s] [0m
+[14.554s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_hardware_interface

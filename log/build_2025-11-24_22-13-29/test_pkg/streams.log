@@ -1,0 +1,86 @@
+[0.048s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg -- -j4 -l4
+[0.428s] [ 12%] [32mBuilding CXX object CMakeFiles/at.dir/src/apriltagtest.cpp.o[0m
+[20.678s] [ 25%] [32m[1mLinking CXX executable at[0m
+[23.317s] [ 25%] Built target at
+[23.417s] [ 37%] [32mBuilding CXX object CMakeFiles/mt.dir/src/multi_test.cpp.o[0m
+[33.067s] [ 50%] [32m[1mLinking CXX executable mt[0m
+[33.527s] [ 50%] Built target mt
+[33.632s] [ 62%] [32mBuilding CXX object CMakeFiles/turdf.dir/src/urdf_test.cpp.o[0m
+[40.598s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[40.598s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[40.599s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[40.599s]                  from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:1[m[K:
+[40.599s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:[m[K In member function ‘[01m[Kvoid parser::[01;32m[Kcallback[m[K(std_msgs::msg::String_<std::allocator<void> >::SharedPtr)[m[K’:
+[40.600s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:29:49:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 5 has type ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[40.600s]    29 |                 RCLCPP_INFO(this->get_logger(), [01;35m[K"Joint Name: %s"[m[K, joint->name);
+[40.600s]       |                                                 [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[40.601s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:29:63:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[40.601s]    29 |                 RCLCPP_INFO(this->get_logger(), "Joint Name: [01;36m[K%s[m[K", joint->name);
+[40.602s]       |                                                              [01;36m[K~^[m[K
+[40.602s]       |                                                               [01;36m[K|[m[K
+[40.603s]       |                                                               [01;36m[Kchar*[m[K
+[40.603s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:30:49:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 5 has type ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[40.604s]    30 |                 RCLCPP_INFO(this->get_logger(), [01;35m[K"Joint type: %s"[m[K, [32m[Kjoint->type[m[K);
+[40.604s]       |                                                 [01;35m[K^~~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~[m[K
+[40.605s]       |                                                                          [32m[K|[m[K
+[40.605s]       |                                                                          [32m[Kint[m[K
+[40.605s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:30:63:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[40.606s]    30 |                 RCLCPP_INFO(this->get_logger(), "Joint type: [01;36m[K%s[m[K", joint->type);
+[40.606s]       |                                                              [01;36m[K~^[m[K
+[40.606s]       |                                                               [01;36m[K|[m[K
+[40.606s]       |                                                               [01;36m[Kchar*[m[K
+[40.607s]       |                                                              [32m[K%d[m[K
+[40.607s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:31:49:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[40.607s]    31 |                 RCLCPP_INFO(this->get_logger(), [01;35m[K"Joint min: %s"[m[K, [32m[Kjoint->limits->lower[m[K);
+[40.608s]       |                                                 [01;35m[K^~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~[m[K
+[40.608s]       |                                                                                 [32m[K|[m[K
+[40.608s]       |                                                                                 [32m[Kdouble[m[K
+[40.609s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:31:62:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[40.610s]    31 |                 RCLCPP_INFO(this->get_logger(), "Joint min: [01;36m[K%s[m[K", joint->limits->lower);
+[40.610s]       |                                                             [01;36m[K~^[m[K
+[40.610s]       |                                                              [01;36m[K|[m[K
+[40.610s]       |                                                              [01;36m[Kchar*[m[K
+[40.611s]       |                                                             [32m[K%f[m[K
+[40.611s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:32:49:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[40.611s]    32 |                 RCLCPP_INFO(this->get_logger(), [01;35m[K"Joint max: %s"[m[K, [32m[Kjoint->limits->upper[m[K);
+[40.611s]       |                                                 [01;35m[K^~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~[m[K
+[40.611s]       |                                                                                 [32m[K|[m[K
+[40.612s]       |                                                                                 [32m[Kdouble[m[K
+[40.612s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test_pkg/src/urdf_test.cpp:32:62:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[40.612s]    32 |                 RCLCPP_INFO(this->get_logger(), "Joint max: [01;36m[K%s[m[K", joint->limits->upper);
+[40.612s]       |                                                             [01;36m[K~^[m[K
+[40.613s]       |                                                              [01;36m[K|[m[K
+[40.613s]       |                                                              [01;36m[Kchar*[m[K
+[40.613s]       |                                                             [32m[K%f[m[K
+[57.510s] [ 75%] [32m[1mLinking CXX executable turdf[0m
+[58.538s] [ 75%] Built target turdf
+[58.630s] [ 87%] [32mBuilding CXX object CMakeFiles/pub.dir/src/pub.cpp.o[0m
+[72.356s] [100%] [32m[1mLinking CXX executable pub[0m
+[72.962s] [100%] Built target pub
+[73.014s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg -- -j4 -l4
+[73.086s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg
+[73.155s] -- Install configuration: ""
+[73.171s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/pub
+[73.175s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/pub" to ""
+[73.184s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/turdf
+[73.215s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/turdf" to ""
+[73.224s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/mt
+[73.234s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/mt" to ""
+[73.241s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/at
+[73.267s] -- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/lib/test_pkg/at" to ""
+[73.267s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/ament_index/resource_index/package_run_dependencies/test_pkg
+[73.274s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/ament_index/resource_index/parent_prefix_path/test_pkg
+[73.278s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/ament_prefix_path.sh
+[73.283s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/ament_prefix_path.dsv
+[73.285s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/path.sh
+[73.286s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/environment/path.dsv
+[73.286s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.bash
+[73.286s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.sh
+[73.290s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.zsh
+[73.290s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/local_setup.dsv
+[73.290s] -- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/package.dsv
+[73.290s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/ament_index/resource_index/packages/test_pkg
+[73.291s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/cmake/test_pkgConfig.cmake
+[73.291s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/cmake/test_pkgConfig-version.cmake
+[73.291s] -- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/test_pkg/share/test_pkg/package.xml
+[73.296s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/test_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/shourya_srivastava/Documents/ros2_ws/build/test_pkg

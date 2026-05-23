@@ -1,0 +1,9 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/test_node.dir/src/HexaControl.cpp.o[0m
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_control/src/HexaControl.cpp:[m[K In member function ‘[01m[Kvoid HexaControl::ControlClass::[01;32m[Ksub_callback[m[K(sensor_msgs::msg::Joy_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_control/src/HexaControl.cpp:27:71:[m[K [01;31m[Kerror: [m[K‘[01m[KClibrating[m[K’ was not declared in this scope; did you mean ‘[01m[KCalibrating[m[K’?
+   27 |         else if(joy->axes[AXES_LX] == 0 && (State != Idle && State != [01;31m[KClibrating[m[K)) State = Idle;
+      |                                                                       [01;31m[K^~~~~~~~~~[m[K
+      |                                                                       [32m[KCalibrating[m[K
+gmake[2]: *** [CMakeFiles/test_node.dir/build.make:90: CMakeFiles/test_node.dir/src/HexaControl.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/test_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

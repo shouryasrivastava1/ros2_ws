@@ -1,0 +1,239 @@
+[0.000000] (-) TimerEvent: {}
+[0.000785] (-) JobUnselected: {'identifier': 'hexapod_Sim'}
+[0.001008] (-) JobUnselected: {'identifier': 'hexapod_control'}
+[0.001112] (-) JobUnselected: {'identifier': 'hexapod_msgs'}
+[0.001179] (hexapod_kinematics) JobQueued: {'identifier': 'hexapod_kinematics', 'dependencies': OrderedDict({'hexapod_msgs': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs'})}
+[0.001267] (hexapod_kinematics) JobStarted: {'identifier': 'hexapod_kinematics'}
+[0.094013] (-) TimerEvent: {}
+[0.097834] (hexapod_kinematics) JobProgress: {'identifier': 'hexapod_kinematics', 'progress': 'cmake'}
+[0.102548] (hexapod_kinematics) JobProgress: {'identifier': 'hexapod_kinematics', 'progress': 'build'}
+[0.109702] (hexapod_kinematics) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shourya_srivastava/Documents/ros2_ws/build/hexapod_kinematics', '--', '-j4', '-l4'], 'cwd': '/home/shourya_srivastava/Documents/ros2_ws/build/hexapod_kinematics', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/shourya_srivastava/Documents/ros2_ws/build/plugin_test', 'QT_SCALE_FACTOR': '1', 'USER': 'shourya_srivastava', 'HYPRLAND_CMD': 'Hyprland', 'HYPRLAND_INSTANCE_SIGNATURE': 'fe7b748eb668136dd0558b7c8279bfcd7ab4d759_1773483583', 'XDG_SEAT': 'seat0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_launch_vendor/share/gz:/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface/lib:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller/lib:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/lib:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics/lib:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib:/opt/ros/jazzy/opt/gz_launch_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shourya_srivastava', 'MOZ_ENABLE_WAYLAND': '1', 'TERMINFO': '/usr/lib/kitty/terminfo', 'OLDPWD': '/home/shourya_srivastava/Documents/ros2_ws/src', 'LESS': '-R', 'DESKTOP_SESSION': 'hyprland', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'ZSH': '/home/shourya_srivastava/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'HexapodDomain': '1', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'KITTY_PID': '8515', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'QT_WAYLAND_DISABLE_WINDOWDECORATION': '1', 'COLORTERM': 'truecolor', 'QT_QPA_PLATFORMTHEME': 'qt6ct', 'WAYLAND_DISPLAY': 'wayland-1', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install', 'LOGNAME': 'shourya_srivastava', 'QT_AUTO_SCREEN_SCALE_FACTOR': '1', '_P9K_SSH_TTY': '/dev/pts/2', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/x86_64-linux-gnu/pkgconfig:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/pkgconfig', 'USERNAME': 'shourya_srivastava', 'XDG_SESSION_ID': '2', 'CLUTTER_BACKEND': 'wayland', 'TERM': 'xterm-kitty', 'KITTY_PUBLIC_KEY': '1:>6q=%?j@RED!F0QL-hYa)I6!Uu}Z8n1#sh@U|U2z', 'PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/nvim-linux-x86_64/bin:/home/shourya_srivastava/.spicetify:/home/shourya_srivastava/.local/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland,x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'XDG_SESSION_DESKTOP': 'Hyprland', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gnupg/S.gpg-agent.ssh', 'AMENT_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/visual_test:/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'GDMSESSION': 'hyprland', 'QT_ACCESSIBILITY': '1', '_JAVA_AWT_WM_NONREPARENTING': '1', 'KITTY_WINDOW_ID': '1', 'P9K_SSH': '0', 'XDG_VTNR': '2', 'ELECTRON_OZONE_PLATFORM_HINT': 'auto', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ws': '/home/shourya_srivastava/Documents/ros2_ws', 'PWD': '/home/shourya_srivastava/Documents/ros2_ws/build/hexapod_kinematics', 'LC_ALL': 'en_US.UTF-8', 'QT_QPA_PLATFORM': 'xcb', 'XDG_DATA_DIRS': '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_BACKEND': 'wayland', '_P9K_TTY': '/dev/pts/2', 'PYTHONPATH': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/lib/python3.12/site-packages:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/lib/python3.12/site-packages:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/visual_test:/home/shourya_srivastava/Documents/ros2_ws/install/test_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/test:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_hardware_interface:/home/shourya_srivastava/Documents/ros2_ws/install/simple_servo_controller:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm:/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_control:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_kinematics:/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_Sim:/home/shourya_srivastava/Documents/ros2_ws/install/demo_control:/home/shourya_srivastava/Documents/ros2_ws/install/cource_pkg:/home/shourya_srivastava/Documents/ros2_ws/install/apriltag:/opt/ros/jazzy/opt/gz_launch_vendor:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.196777] (-) TimerEvent: {}
+[0.293151] (hexapod_kinematics) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.297117] (-) TimerEvent: {}
+[0.399377] (-) TimerEvent: {}
+[0.500699] (-) TimerEvent: {}
+[0.601248] (-) TimerEvent: {}
+[0.702997] (-) TimerEvent: {}
+[0.803681] (-) TimerEvent: {}
+[0.904480] (-) TimerEvent: {}
+[1.005804] (-) TimerEvent: {}
+[1.106276] (-) TimerEvent: {}
+[1.206845] (-) TimerEvent: {}
+[1.308480] (-) TimerEvent: {}
+[1.409551] (-) TimerEvent: {}
+[1.510083] (-) TimerEvent: {}
+[1.527440] (hexapod_kinematics) StdoutLine: {'line': b'-- Found hexapod_msgs: 0.0.0 (/home/shourya_srivastava/Documents/ros2_ws/install/hexapod_msgs/share/hexapod_msgs/cmake)\n'}
+[1.610701] (-) TimerEvent: {}
+[1.690776] (hexapod_kinematics) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.713022] (-) TimerEvent: {}
+[1.744485] (hexapod_kinematics) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.810926] (hexapod_kinematics) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.813334] (-) TimerEvent: {}
+[1.892564] (hexapod_kinematics) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.913520] (-) TimerEvent: {}
+[2.015699] (-) TimerEvent: {}
+[2.116209] (-) TimerEvent: {}
+[2.217196] (-) TimerEvent: {}
+[2.317668] (-) TimerEvent: {}
+[2.418353] (-) TimerEvent: {}
+[2.520727] (-) TimerEvent: {}
+[2.623935] (-) TimerEvent: {}
+[2.725452] (-) TimerEvent: {}
+[2.826841] (-) TimerEvent: {}
+[2.930911] (-) TimerEvent: {}
+[3.012717] (hexapod_kinematics) StdoutLine: {'line': b'-- Configuring done (2.8s)\n'}
+[3.031032] (-) TimerEvent: {}
+[3.099124] (hexapod_kinematics) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[3.117421] (hexapod_kinematics) StdoutLine: {'line': b'-- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/hexapod_kinematics\n'}
+[3.131167] (-) TimerEvent: {}
+[3.232931] (-) TimerEvent: {}
+[3.329708] (hexapod_kinematics) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/HexaKinematicsSolver.dir/src/HexaKinematics.cpp.o\x1b[0m\n'}
+[3.333081] (-) TimerEvent: {}
+[3.433710] (-) TimerEvent: {}
+[3.534811] (-) TimerEvent: {}
+[3.637390] (-) TimerEvent: {}
+[3.739045] (-) TimerEvent: {}
+[3.842679] (-) TimerEvent: {}
+[3.944104] (-) TimerEvent: {}
+[4.046710] (-) TimerEvent: {}
+[4.147261] (-) TimerEvent: {}
+[4.248056] (-) TimerEvent: {}
+[4.350444] (-) TimerEvent: {}
+[4.451853] (-) TimerEvent: {}
+[4.559860] (-) TimerEvent: {}
+[4.661703] (-) TimerEvent: {}
+[4.763603] (-) TimerEvent: {}
+[4.867716] (-) TimerEvent: {}
+[4.968256] (-) TimerEvent: {}
+[5.069150] (-) TimerEvent: {}
+[5.173204] (-) TimerEvent: {}
+[5.275896] (-) TimerEvent: {}
+[5.376754] (-) TimerEvent: {}
+[5.477509] (-) TimerEvent: {}
+[5.583865] (-) TimerEvent: {}
+[5.689000] (-) TimerEvent: {}
+[5.792700] (-) TimerEvent: {}
+[5.898708] (-) TimerEvent: {}
+[5.999734] (-) TimerEvent: {}
+[6.100743] (-) TimerEvent: {}
+[6.202929] (-) TimerEvent: {}
+[6.303507] (-) TimerEvent: {}
+[6.407725] (-) TimerEvent: {}
+[6.508367] (-) TimerEvent: {}
+[6.609175] (-) TimerEvent: {}
+[6.710835] (-) TimerEvent: {}
+[6.811709] (-) TimerEvent: {}
+[6.912916] (-) TimerEvent: {}
+[7.015702] (-) TimerEvent: {}
+[7.119696] (-) TimerEvent: {}
+[7.220143] (-) TimerEvent: {}
+[7.324750] (-) TimerEvent: {}
+[7.426574] (-) TimerEvent: {}
+[7.531504] (-) TimerEvent: {}
+[7.632162] (-) TimerEvent: {}
+[7.735010] (-) TimerEvent: {}
+[7.747373] (hexapod_kinematics) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:1\x1b[m\x1b[K:\n'}
+[7.748102] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:48:18:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid HexaKinematics::Kinematics::\x1b[01;32m\x1b[KPerformKinematics\x1b[m\x1b[K(geometry_msgs::msg::Point, int)\x1b[m\x1b[K\xe2\x80\x99 cannot be overloaded with \xe2\x80\x98\x1b[01m\x1b[Kvoid HexaKinematics::Kinematics::\x1b[01;32m\x1b[KPerformKinematics\x1b[m\x1b[K(geometry_msgs::msg::Point, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.749256] (hexapod_kinematics) StderrLine: {'line': b'   48 |             void \x1b[01;31m\x1b[KPerformKinematics\x1b[m\x1b[K(geometry_msgs::msg::Point loc, int update = 1);\n'}
+[7.751379] (hexapod_kinematics) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.751835] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:40:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kvoid HexaKinematics::Kinematics::\x1b[01;32m\x1b[KPerformKinematics\x1b[m\x1b[K(geometry_msgs::msg::Point, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.752208] (hexapod_kinematics) StderrLine: {'line': b'   40 |             void \x1b[01;36m\x1b[KPerformKinematics\x1b[m\x1b[K(geometry_msgs::msg::Point loc, int update = 1);\n'}
+[7.753082] (hexapod_kinematics) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.760104] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:49:18:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid HexaKinematics::Kinematics::\x1b[01;32m\x1b[KPopulate\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99 cannot be overloaded with \xe2\x80\x98\x1b[01m\x1b[Kvoid HexaKinematics::Kinematics::\x1b[01;32m\x1b[KPopulate\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.761341] (hexapod_kinematics) StderrLine: {'line': b'   49 |             void \x1b[01;31m\x1b[KPopulate\x1b[m\x1b[K();\n'}
+[7.773284] (hexapod_kinematics) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[7.775963] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:41:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kvoid HexaKinematics::Kinematics::\x1b[01;32m\x1b[KPopulate\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.778287] (hexapod_kinematics) StderrLine: {'line': b'   41 |             void \x1b[01;36m\x1b[KPopulate\x1b[m\x1b[K();\n'}
+[7.779669] (hexapod_kinematics) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[7.783023] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:51:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdouble HexaKinematics::Kinematics::\x1b[01;32m\x1b[KgetAngle\x1b[m\x1b[K(int, int)\x1b[m\x1b[K\xe2\x80\x99 cannot be overloaded with \xe2\x80\x98\x1b[01m\x1b[Kdouble HexaKinematics::Kinematics::\x1b[01;32m\x1b[KgetAngle\x1b[m\x1b[K(int, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.783355] (hexapod_kinematics) StderrLine: {'line': b'   51 |             double \x1b[01;31m\x1b[KgetAngle\x1b[m\x1b[K(int component, int type);\n'}
+[7.783716] (hexapod_kinematics) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[7.793436] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:43:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kdouble HexaKinematics::Kinematics::\x1b[01;32m\x1b[KgetAngle\x1b[m\x1b[K(int, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.795891] (hexapod_kinematics) StderrLine: {'line': b'   43 |             double \x1b[01;36m\x1b[KgetAngle\x1b[m\x1b[K(int component, int type);\n'}
+[7.796350] (hexapod_kinematics) StderrLine: {'line': b'      |                    \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[7.800293] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:52:18:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvoid HexaKinematics::Kinematics::\x1b[01;32m\x1b[KMoveTo\x1b[m\x1b[K(int, int, int, double)\x1b[m\x1b[K\xe2\x80\x99 cannot be overloaded with \xe2\x80\x98\x1b[01m\x1b[Kvoid HexaKinematics::Kinematics::\x1b[01;32m\x1b[KMoveTo\x1b[m\x1b[K(int, int, int, double)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.800762] (hexapod_kinematics) StderrLine: {'line': b'   52 |             void \x1b[01;31m\x1b[KMoveTo\x1b[m\x1b[K(int type, int distance, int radius = 0, double t = 0.0);\n'}
+[7.801105] (hexapod_kinematics) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[7.801456] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:44:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kvoid HexaKinematics::Kinematics::\x1b[01;32m\x1b[KMoveTo\x1b[m\x1b[K(int, int, int, double)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.801893] (hexapod_kinematics) StderrLine: {'line': b'   44 |             void \x1b[01;36m\x1b[KMoveTo\x1b[m\x1b[K(int type, int distance, int radius = 0, double t = 0.0);\n'}
+[7.805122] (hexapod_kinematics) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[7.806499] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:72:32:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kdouble HexaKinematics::Kinematics::TIBIA_LEN\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.807047] (hexapod_kinematics) StderrLine: {'line': b'   72 |             double TIBIA_LEN = \x1b[01;31m\x1b[K109\x1b[m\x1b[K;\n'}
+[7.807363] (hexapod_kinematics) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[7.807770] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:60:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kdouble HexaKinematics::Kinematics::TIBIA_LEN\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.808205] (hexapod_kinematics) StderrLine: {'line': b'   60 |             double \x1b[01;36m\x1b[KTIBIA_LEN\x1b[m\x1b[K = 102;\n'}
+[7.808557] (hexapod_kinematics) StderrLine: {'line': b'      |                    \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[7.812450] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:74:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kdouble HexaKinematics::Kinematics::TIBIA_OFFSET\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.813254] (hexapod_kinematics) StderrLine: {'line': b'   74 |             double TIBIA_OFFSET = \x1b[01;31m\x1b[K2.5\x1b[m\x1b[K;\n'}
+[7.813920] (hexapod_kinematics) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[7.814917] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:65:20:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kdouble HexaKinematics::Kinematics::TIBIA_OFFSET\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.815294] (hexapod_kinematics) StderrLine: {'line': b'   65 |             double \x1b[01;36m\x1b[KTIBIA_OFFSET\x1b[m\x1b[K = 0.76;\n'}
+[7.815577] (hexapod_kinematics) StderrLine: {'line': b'      |                    \x1b[01;36m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.815939] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:75:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kdouble HexaKinematics::Kinematics::TIBIA_SERVO_OFFSET\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.816280] (hexapod_kinematics) StderrLine: {'line': b'   75 |             double TIBIA_SERVO_OFFSET = \x1b[01;31m\x1b[K180.0\x1b[m\x1b[K;\n'}
+[7.816762] (hexapod_kinematics) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[7.817509] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:66:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kint& HexaKinematics::Kinematics::TIBIA_SERVO_OFFSET\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.819308] (hexapod_kinematics) StderrLine: {'line': b'   66 |             int& \x1b[01;36m\x1b[KTIBIA_SERVO_OFFSET\x1b[m\x1b[K;\n'}
+[7.819962] (hexapod_kinematics) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.820891] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:76:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kdouble HexaKinematics::Kinematics::FEMUR_SERVO_OFFSET\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.821811] (hexapod_kinematics) StderrLine: {'line': b'   76 |             double FEMUR_SERVO_OFFSET = \x1b[01;31m\x1b[K90.0\x1b[m\x1b[K;\n'}
+[7.822193] (hexapod_kinematics) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[7.822475] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:67:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kint& HexaKinematics::Kinematics::FEMUR_SERVO_OFFSET\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.822807] (hexapod_kinematics) StderrLine: {'line': b'   67 |             int& \x1b[01;36m\x1b[KFEMUR_SERVO_OFFSET\x1b[m\x1b[K;\n'}
+[7.823104] (hexapod_kinematics) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.823414] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:77:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kdouble HexaKinematics::Kinematics::COXA_SERVO_OFFSET\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.823828] (hexapod_kinematics) StderrLine: {'line': b'   77 |             double COXA_SERVO_OFFSET = \x1b[01;31m\x1b[K90.0\x1b[m\x1b[K;\n'}
+[7.824949] (hexapod_kinematics) StderrLine: {'line': b'      |                                        \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[7.825328] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:68:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kint& HexaKinematics::Kinematics::COXA_SERVO_OFFSET\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.827862] (hexapod_kinematics) StderrLine: {'line': b'   68 |             int& \x1b[01;36m\x1b[KCOXA_SERVO_OFFSET\x1b[m\x1b[K;\n'}
+[7.828322] (hexapod_kinematics) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.828689] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:87:39:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kgeometry_msgs::msg::Point HexaKinematics::Kinematics::\x1b[01;32m\x1b[Klerp\x1b[m\x1b[K(geometry_msgs::msg::Point, geometry_msgs::msg::Point, double, int)\x1b[m\x1b[K\xe2\x80\x99 cannot be overloaded with \xe2\x80\x98\x1b[01m\x1b[Kgeometry_msgs::msg::Point HexaKinematics::Kinematics::\x1b[01;32m\x1b[Klerp\x1b[m\x1b[K(geometry_msgs::msg::Point, geometry_msgs::msg::Point, double, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.829080] (hexapod_kinematics) StderrLine: {'line': b'   87 |             geometry_msgs::msg::Point \x1b[01;31m\x1b[Klerp\x1b[m\x1b[K(geometry_msgs::msg::Point start, geometry_msgs::msg::Point end, double t, int type = 0);\n'}
+[7.829386] (hexapod_kinematics) StderrLine: {'line': b'      |                                       \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[7.835145] (-) TimerEvent: {}
+[7.836741] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/include/hexapod_kinematics/HexaKinematics.hpp:45:39:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kprevious declaration \xe2\x80\x98\x1b[01m\x1b[Kgeometry_msgs::msg::Point HexaKinematics::Kinematics::\x1b[01;32m\x1b[Klerp\x1b[m\x1b[K(geometry_msgs::msg::Point, geometry_msgs::msg::Point, double, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.838824] (hexapod_kinematics) StderrLine: {'line': b'   45 |             geometry_msgs::msg::Point \x1b[01;36m\x1b[Klerp\x1b[m\x1b[K(geometry_msgs::msg::Point start, geometry_msgs::msg::Point end, double t, int type = 0);\n'}
+[7.841858] (hexapod_kinematics) StderrLine: {'line': b'      |                                       \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[7.844211] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:3:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kversion control conflict marker in file\n'}
+[7.844761] (hexapod_kinematics) StderrLine: {'line': b'    3 | \x1b[01;31m\x1b[K<<<<<<<\x1b[m\x1b[K HEAD\n'}
+[7.845111] (hexapod_kinematics) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[7.845420] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:7:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[7.846563] (hexapod_kinematics) StderrLine: {'line': b'    7 | \x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::Kinematics(int &leg_id, LegInfo &state, int &coxa_offset, int &femur_offset, int &tibia_offset) : LegState(&state),\n'}
+[7.847433] (hexapod_kinematics) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.847983] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:16:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[7.848912] (hexapod_kinematics) StderrLine: {'line': b'   16 | void \x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::PerformKinematics(geometry_msgs::msg::Point loc, int update)\n'}
+[7.849766] (hexapod_kinematics) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.850278] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid\x1b[01;32m\x1b[K PerformKinematics\x1b[m\x1b[K(geometry_msgs::msg::Point, int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.850637] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:20:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kversion control conflict marker in file\n'}
+[7.851070] (hexapod_kinematics) StderrLine: {'line': b'   20 | \x1b[01;31m\x1b[K=======\x1b[m\x1b[K\n'}
+[7.851487] (hexapod_kinematics) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[7.851878] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:23:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[7.852936] (hexapod_kinematics) StderrLine: {'line': b'   23 | \x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::Kinematics(int leg_id, LegInfo &state, double coxa_offset) : LegState(&state)\n'}
+[7.853482] (hexapod_kinematics) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.854441] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:23:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.855347] (hexapod_kinematics) StderrLine: {'line': b'   23 | Kinematics::Kinematics(\x1b[01;31m\x1b[Kint\x1b[m\x1b[K leg_id, LegInfo &state, double coxa_offset) : LegState(&state)\n'}
+[7.855831] (hexapod_kinematics) StderrLine: {'line': b'      |                        \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[7.856188] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:23:44:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K&\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[7.856547] (hexapod_kinematics) StderrLine: {'line': b'   23 | Kinematics::Kinematics(int leg_id, LegInfo \x1b[01;31m\x1b[K&\x1b[m\x1b[Kstate, double coxa_offset) : LegState(&state)\n'}
+[7.856931] (hexapod_kinematics) StderrLine: {'line': b'      |                                            \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[7.857235] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:23:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstate\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kstatic\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[7.857548] (hexapod_kinematics) StderrLine: {'line': b'   23 | Kinematics::Kinematics(int leg_id, LegInfo &\x1b[01;31m\x1b[Kstate\x1b[m\x1b[K, double coxa_offset) : LegState(&state)\n'}
+[7.857874] (hexapod_kinematics) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[7.858165] (hexapod_kinematics) StderrLine: {'line': b'      |                                             \x1b[32m\x1b[Kstatic\x1b[m\x1b[K\n'}
+[7.858453] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:23:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[Kdouble\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.858853] (hexapod_kinematics) StderrLine: {'line': b'   23 | Kinematics::Kinematics(int leg_id, LegInfo &state, \x1b[01;31m\x1b[Kdouble\x1b[m\x1b[K coxa_offset) : LegState(&state)\n'}
+[7.859373] (hexapod_kinematics) StderrLine: {'line': b'      |                                                    \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[7.860000] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:32:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[7.860677] (hexapod_kinematics) StderrLine: {'line': b'   32 | void \x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::PerformKinematics(geometry_msgs::msg::Point loc, int update)\n'}
+[7.861262] (hexapod_kinematics) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.862346] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:32:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kqualified-id in declaration before \xe2\x80\x98\x1b[01m\x1b[K(\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[7.863062] (hexapod_kinematics) StderrLine: {'line': b'   32 | void Kinematics::PerformKinematics\x1b[01;31m\x1b[K(\x1b[m\x1b[Kgeometry_msgs::msg::Point loc, int update)\n'}
+[7.863398] (hexapod_kinematics) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[7.863708] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:103:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[7.864669] (hexapod_kinematics) StderrLine: {'line': b'  103 | void \x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::Populate()\n'}
+[7.865419] (hexapod_kinematics) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.866369] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:103:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kqualified-id in declaration before \xe2\x80\x98\x1b[01m\x1b[K(\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[7.867484] (hexapod_kinematics) StderrLine: {'line': b'  103 | void Kinematics::Populate\x1b[01;31m\x1b[K(\x1b[m\x1b[K)\n'}
+[7.868744] (hexapod_kinematics) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[7.869068] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:111:8:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[7.871299] (hexapod_kinematics) StderrLine: {'line': b'  111 | double \x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::degrees2radians(double deg)\n'}
+[7.872118] (hexapod_kinematics) StderrLine: {'line': b'      |        \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.873101] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:111:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kqualified-id in declaration before \xe2\x80\x98\x1b[01m\x1b[K(\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[7.873510] (hexapod_kinematics) StderrLine: {'line': b'  111 | double Kinematics::degrees2radians\x1b[01;31m\x1b[K(\x1b[m\x1b[Kdouble deg)\n'}
+[7.873967] (hexapod_kinematics) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[7.874310] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:116:8:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKinematics\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[7.874658] (hexapod_kinematics) StderrLine: {'line': b'  116 | double \x1b[01;31m\x1b[KKinematics\x1b[m\x1b[K::radians2degrees(double rad)\n'}
+[7.875023] (hexapod_kinematics) StderrLine: {'line': b'      |        \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.875347] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:116:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kqualified-id in declaration before \xe2\x80\x98\x1b[01m\x1b[K(\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[7.875729] (hexapod_kinematics) StderrLine: {'line': b'  116 | double Kinematics::radians2degrees\x1b[01;31m\x1b[K(\x1b[m\x1b[Kdouble rad)\n'}
+[7.876074] (hexapod_kinematics) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[7.876385] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:121:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kversion control conflict marker in file\n'}
+[7.876698] (hexapod_kinematics) StderrLine: {'line': b'  121 | \x1b[01;31m\x1b[K<<<<<<<\x1b[m\x1b[K HEAD\n'}
+[7.877001] (hexapod_kinematics) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[7.877301] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:267:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kversion control conflict marker in file\n'}
+[7.877777] (hexapod_kinematics) StderrLine: {'line': b'  267 | \x1b[01;31m\x1b[K>>>>>>>\x1b[m\x1b[K de7ddd2011fb932425e2595071b84277d54eebc9\n'}
+[7.880065] (hexapod_kinematics) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[7.880417] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:267:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 at end of input\n'}
+[7.880778] (hexapod_kinematics) StderrLine: {'line': b'  267 | >>>>>>> de7ddd2011fb932425e2595071b84277d54eebc9\n'}
+[7.881069] (hexapod_kinematics) StderrLine: {'line': b'      |                                                 \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[7.881367] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:17:1:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kto match this \xe2\x80\x98\x1b[01m\x1b[K{\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.881832] (hexapod_kinematics) StderrLine: {'line': b'   17 | \x1b[01;36m\x1b[K{\x1b[m\x1b[K\n'}
+[7.882138] (hexapod_kinematics) StderrLine: {'line': b'      | \x1b[01;36m\x1b[K^\x1b[m\x1b[K\n'}
+[7.882404] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:16:62:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kloc\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.882719] (hexapod_kinematics) StderrLine: {'line': b'   16 | void Kinematics::PerformKinematics(\x1b[01;35m\x1b[Kgeometry_msgs::msg::Point loc\x1b[m\x1b[K, int update)\n'}
+[7.883021] (hexapod_kinematics) StderrLine: {'line': b'      |                                    \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[7.883328] (hexapod_kinematics) StderrLine: {'line': b'\x1b[01m\x1b[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_hexapod/hexapod_kinematics/src/HexaKinematics.cpp:16:71:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kupdate\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.883696] (hexapod_kinematics) StderrLine: {'line': b'   16 | void Kinematics::PerformKinematics(geometry_msgs::msg::Point loc, \x1b[01;35m\x1b[Kint update\x1b[m\x1b[K)\n'}
+[7.884043] (hexapod_kinematics) StderrLine: {'line': b'      |                                                                   \x1b[01;35m\x1b[K~~~~^~~~~~\x1b[m\x1b[K\n'}
+[7.935331] (-) TimerEvent: {}
+[8.039436] (-) TimerEvent: {}
+[8.140070] (-) TimerEvent: {}
+[8.240979] (-) TimerEvent: {}
+[8.289805] (hexapod_kinematics) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/HexaKinematicsSolver.dir/build.make:76: CMakeFiles/HexaKinematicsSolver.dir/src/HexaKinematics.cpp.o] Error 1\n'}
+[8.293312] (hexapod_kinematics) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/HexaKinematicsSolver.dir/all] Error 2\n'}
+[8.294027] (hexapod_kinematics) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[8.308403] (hexapod_kinematics) CommandEnded: {'returncode': 2}
+[8.347720] (-) TimerEvent: {}
+[8.400757] (hexapod_kinematics) JobEnded: {'identifier': 'hexapod_kinematics', 'rc': 2}
+[8.413080] (-) EventReactorShutdown: {}

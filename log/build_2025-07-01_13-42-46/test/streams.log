@@ -1,0 +1,13 @@
+[0.040s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test -- -j4 -l4
+[0.314s] [  0%] Built target meow_autogen_timestamp_deps
+[0.540s] [ 16%] [34m[1mAutomatic MOC and UIC for target meow[0m
+[0.788s] [ 16%] Built target meow_autogen
+[1.262s] [ 33%] [32mBuilding CXX object CMakeFiles/meow.dir/src/mainwindow.cpp.o[0m
+[6.294s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:[m[K In constructor ‘[01m[KMainWindow::[01;32m[KMainWindow[m[K(QWidget*)[m[K’:
+[6.294s] [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:23:29:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static member function ‘[01m[Kvoid QAbstractSlider::[01;32m[KvalueChanged[m[K(int)[m[K’
+[6.294s]    23 |    connect(slider, QSlider::[01;31m[KvalueChanged[m[K, this,  [this](int value){
+[6.294s]       |                             [01;31m[K^~~~~~~~~~~~[m[K
+[6.665s] gmake[2]: *** [CMakeFiles/meow.dir/build.make:111: CMakeFiles/meow.dir/src/mainwindow.cpp.o] Error 1
+[6.667s] gmake[1]: *** [CMakeFiles/Makefile2:140: CMakeFiles/meow.dir/all] Error 2
+[6.667s] gmake: *** [Makefile:146: all] Error 2
+[6.671s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/test' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/shourya_srivastava/Documents/ros2_ws/build/test -- -j4 -l4

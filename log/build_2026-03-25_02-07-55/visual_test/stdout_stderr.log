@@ -1,0 +1,44 @@
+[ 50%] Built target test1
+[ 75%] [32mBuilding CXX object CMakeFiles/test2.dir/src/meow.cpp.o[0m
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:[m[K In member function ‘[01m[Kvoid orientation_test::test::[01;32m[Kupdate[m[K()[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:56:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdata[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+   56 |             data[0] = [01;35m[Kdata[0][m[K + ((M_PI/180.0)*((int16_t(incoming[0] << 8) | incoming[1]) / 131.0) * last);
+      |                       [01;35m[K~~~~~~^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:51:21:[m[K [01;36m[Knote: [m[K‘[01m[Kdata[m[K’ declared here
+   51 |             int16_t [01;36m[Kdata[m[K[3];
+      |                     [01;36m[K^~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:57:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdata[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+   57 |             data[1] = [01;35m[Kdata[1][m[K + ((M_PI/180.0)*((int16_t(incoming[2] << 8) | incoming[3]) / 131.0) * last);
+      |                       [01;35m[K~~~~~~^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:51:21:[m[K [01;36m[Knote: [m[K‘[01m[Kdata[m[K’ declared here
+   51 |             int16_t [01;36m[Kdata[m[K[3];
+      |                     [01;36m[K^~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:58:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kdata[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+   58 |             data[2] = [01;35m[Kdata[2][m[K + ((M_PI/180.0)*((int16_t(incoming[4] << 8) | incoming[5]) / 131.0) * last);
+      |                       [01;35m[K~~~~~~^[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/visual_test/src/meow.cpp:51:21:[m[K [01;36m[Knote: [m[K‘[01m[Kdata[m[K’ declared here
+   51 |             int16_t [01;36m[Kdata[m[K[3];
+      |                     [01;36m[K^~~~[m[K
+[100%] [32m[1mLinking CXX executable test2[0m
+[100%] Built target test2
+-- Install configuration: ""
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/lib/visual_test/test1
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/lib/visual_test/test2
+-- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/visual_test/lib/visual_test/test2" to ""
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/launch
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/launch/display.launch.py
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/ament_index/resource_index/package_run_dependencies/visual_test
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/ament_index/resource_index/parent_prefix_path/visual_test
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/ament_prefix_path.sh
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/path.sh
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/environment/path.dsv
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.bash
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.sh
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.zsh
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/local_setup.dsv
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/package.dsv
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/ament_index/resource_index/packages/visual_test
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/cmake/visual_testConfig.cmake
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/cmake/visual_testConfig-version.cmake
+-- Up-to-date: /home/shourya_srivastava/Documents/ros2_ws/install/visual_test/share/visual_test/package.xml

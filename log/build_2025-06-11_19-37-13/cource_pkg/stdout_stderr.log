@@ -1,0 +1,25 @@
+[ 20%] Built target PublisherTest
+[ 40%] Built target ClientTest
+[ 50%] [32mBuilding CXX object CMakeFiles/graph.dir/src/meow.cpp.o[0m
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_school_cource/cource_pkg/src/meow.cpp:[m[K In constructor ‘[01m[Kname::meow::[01;32m[Kmeow[m[K()[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_school_cource/cource_pkg/src/meow.cpp:12:49:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kname::meow::create_wall_timer(std::chrono::milliseconds)[m[K’
+   12 |                 timer_ = [01;31m[Kthis->create_wall_timer([m[K
+      |                          [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   13 | [01;31m[K                    std::chrono::milliseconds(10))[m[K,
+      |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+                 from [01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_school_cource/cource_pkg/src/meow.cpp:1[m[K:
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:241:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class DurationRepT, class DurationT, class CallbackT> typename rclcpp::WallTimer<CallbackT>::SharedPtr rclcpp::Node::[01;32m[Kcreate_wall_timer[m[K(std::chrono::duration<_Rep1, _Period1>, CallbackT, rclcpp::CallbackGroup::SharedPtr, bool)[m[K’
+  241 |   [01;36m[Kcreate_wall_timer[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:241:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/ros2_school_cource/cource_pkg/src/meow.cpp:12:49:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+   12 |                 timer_ = [01;36m[Kthis->create_wall_timer([m[K
+      |                          [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+   13 | [01;36m[K                    std::chrono::milliseconds(10))[m[K,
+      |                     [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/graph.dir/build.make:76: CMakeFiles/graph.dir/src/meow.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:249: CMakeFiles/graph.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

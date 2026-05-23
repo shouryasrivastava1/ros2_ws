@@ -1,0 +1,67 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found rclcpp_action: 28.1.9 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found robotic_arm_msgs: 0.0.0 (/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_msgs/share/robotic_arm_msgs/cmake)
+-- Configuring done (2.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/shourya_srivastava/Documents/ros2_ws/build/robotic_arm_api
+[ 20%] [32mBuilding CXX object CMakeFiles/test_node.dir/src/Test.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/test_node.dir/src/MoveToNamedPosition.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/test_node.dir/src/Services.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/test_node.dir/src/MoveToPosition.cpp.o[0m
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/robotic_arm_ros2/robotic_arm_api/src/MoveToPosition.cpp:[m[K In member function ‘[01m[Kvoid Robotic_arm::RoboticArm::[01;32m[KmoveToPosition[m[K(sensor_msgs::msg::JointState)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/robotic_arm_ros2/robotic_arm_api/src/MoveToPosition.cpp:8:37:[m[K [01;35m[Kwarning: [m[Kcomparison of unsigned expression in ‘[01m[K< 0[m[K’ is always false [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wtype-limits-Wtype-limits]8;;[m[K]
+    8 |         if([01;35m[Kposition.position.size() < 0[m[K || position.position.size() > 4)
+      |            [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/robotic_arm_ros2/robotic_arm_api/src/MoveToPosition.cpp:[m[K In member function ‘[01m[Kvoid Robotic_arm::RoboticArm::[01;32m[KMoveToPosition_feedback_callback[m[K(rclcpp_action::ClientGoalHandle<robotic_arm_msgs::action::MoveToPosition>::SharedPtr, std::shared_ptr<const robotic_arm_msgs::action::MoveToPosition_Feedback_<std::allocator<void> > >)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/robotic_arm_ros2/robotic_arm_api/src/MoveToPosition.cpp:53:89:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfeedback[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   53 |         [01;35m[Kconst std::shared_ptr<const robotic_arm_msgs::action::MoveToPosition::Feedback> feedback[m[K)
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/robotic_arm_ros2/robotic_arm_api/src/MoveToNamedPosition.cpp:[m[K In member function ‘[01m[Kvoid Robotic_arm::RoboticArm::[01;32m[KMoveToNamedPosition_feedback_callback[m[K(rclcpp_action::ClientGoalHandle<robotic_arm_msgs::action::MoveToNamedPosition>::SharedPtr, std::shared_ptr<const robotic_arm_msgs::action::MoveToNamedPosition_Feedback_<std::allocator<void> > >)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/robotic_arm_ros2/robotic_arm_api/src/MoveToNamedPosition.cpp:45:94:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfeedback[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   45 |         [01;35m[Kconst std::shared_ptr<const robotic_arm_msgs::action::MoveToNamedPosition::Feedback> feedback[m[K)
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[100%] [32m[1mLinking CXX executable test_node[0m
+[100%] Built target test_node
+-- Install configuration: ""
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/lib/robotic_arm_api/test_node
+-- Set non-toolchain portion of runtime path of "/home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/lib/robotic_arm_api/test_node" to ""
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/ament_index/resource_index/package_run_dependencies/robotic_arm_api
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/ament_index/resource_index/parent_prefix_path/robotic_arm_api
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/environment/ament_prefix_path.sh
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/environment/ament_prefix_path.dsv
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/environment/path.sh
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/environment/path.dsv
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/local_setup.bash
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/local_setup.sh
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/local_setup.zsh
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/local_setup.dsv
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/package.dsv
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/ament_index/resource_index/packages/robotic_arm_api
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/cmake/robotic_arm_apiConfig.cmake
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/cmake/robotic_arm_apiConfig-version.cmake
+-- Installing: /home/shourya_srivastava/Documents/ros2_ws/install/robotic_arm_api/share/robotic_arm_api/package.xml

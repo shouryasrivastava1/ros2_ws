@@ -1,0 +1,11 @@
+[  0%] Built target meow_autogen_timestamp_deps
+[ 16%] Built target meow_autogen
+[ 33%] [32mBuilding CXX object CMakeFiles/meow.dir/src/TEST.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/meow.dir/src/mainwindow.cpp.o[0m
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:[m[K In constructor ‘[01m[KMainWindow::[01;32m[KMainWindow[m[K(QWidget*)[m[K’:
+[01m[K/home/shourya_srivastava/Documents/ros2_ws/src/test/src/mainwindow.cpp:23:29:[m[K [01;31m[Kerror: [m[Kinvalid use of non-static member function ‘[01m[Kvoid QAbstractSlider::[01;32m[KvalueChanged[m[K(int)[m[K’
+   23 |    connect(slider, QSlider::[01;31m[KvalueChanged[m[K, [this](int value){
+      |                             [01;31m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/meow.dir/build.make:111: CMakeFiles/meow.dir/src/mainwindow.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:140: CMakeFiles/meow.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

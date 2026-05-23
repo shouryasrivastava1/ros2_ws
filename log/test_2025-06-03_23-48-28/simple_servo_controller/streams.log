@@ -1,0 +1,327 @@
+[0.419s] Invoking command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller': /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.484s] UpdateCTestConfiguration  from :/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/CTestConfiguration.ini
+[0.486s] Parse Config file:/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/CTestConfiguration.ini
+[0.486s]    Site: shourya-srivastava-Ubuntu
+[0.487s]    Build name: (empty)
+[0.487s]  Add coverage exclude regular expressions.
+[0.488s] Create new tag: 20250603-1818 - Experimental
+[0.488s] UpdateCTestConfiguration  from :/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/CTestConfiguration.ini
+[0.488s] Parse Config file:/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/CTestConfiguration.ini
+[0.491s] Test project /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller
+[0.492s] Constructing a list of tests
+[0.492s] Done constructing a list of tests
+[0.495s] Updating test list for fixtures
+[0.495s] Added 0 tests to meet fixture requirements
+[0.496s] Checking test dependency graph...
+[0.497s] Checking test dependency graph end
+[0.497s] test 1
+[0.498s]     Start 1: test_load_simple_servo_controller
+[0.498s] 
+[0.498s] 1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_cmake_gmock/test_load_simple_servo_controller.txt" "--command" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_load_simple_servo_controller" "--gtest_output=xml:/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml"
+[0.498s] 1: Working Directory: /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller
+[0.498s] 1: Test timeout computed to be: 60
+[0.806s] 1: -- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller':
+[0.807s] 1:  - /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_load_simple_servo_controller --gtest_output=xml:/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml
+[0.915s] 1: Running main() from gmock_main.cc
+[0.918s] 1: [==========] Running 1 test from 1 test suite.
+[0.919s] 1: [----------] Global test environment set-up.
+[0.920s] 1: [----------] 1 test from TestLoadSimpleServoController
+[0.920s] 1: [ RUN      ] TestLoadSimpleServoController.load_controller
+[1.094s] 1: [INFO] [1748974710.209711880] [test_controller_manager]: Using Steady (Monotonic) clock for triggering controller manager cycles.
+[1.100s] 1: [INFO] [1748974710.219986549] [test_controller_manager]: Loading hardware 'TestActuatorHardware' 
+[1.102s] 1: [ERROR] [1748974710.220144478] [test_controller_manager]: Caught exception of type : N9pluginlib20LibraryLoadExceptionE while loading hardware: According to the loaded plugin descriptions the class test_actuator with base class type hardware_interface::ActuatorInterface does not exist. Declared types are 
+[1.113s] 1: [INFO] [1748974710.234566146] [test_controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[1.119s] 1: [INFO] [1748974710.241007715] [test_controller_manager]: Loading controller 'test_simple_servo_controller'
+[1.122s] 1: [ERROR] [1748974710.241281947] [test_controller_manager]: Loader for controller 'test_simple_servo_controller' (type 'SimpleServoController/ServoController') not found.
+[1.122s] 1: [INFO] [1748974710.241436108] [test_controller_manager]: Available classes:
+[1.125s] 1: [INFO] [1748974710.241529925] [test_controller_manager]:   effort_controllers/GripperActionController
+[1.125s] 1: [INFO] [1748974710.241664723] [test_controller_manager]:   effort_controllers/JointGroupEffortController
+[1.130s] 1: [INFO] [1748974710.241727120] [test_controller_manager]:   forward_command_controller/ForwardCommandController
+[1.130s] 1: [INFO] [1748974710.241778705] [test_controller_manager]:   forward_command_controller/MultiInterfaceForwardCommandController
+[1.130s] 1: [INFO] [1748974710.241835337] [test_controller_manager]:   gpio_controllers/GpioCommandController
+[1.131s] 1: [INFO] [1748974710.241890582] [test_controller_manager]:   gps_sensor_broadcaster/GPSSensorBroadcaster
+[1.131s] 1: [INFO] [1748974710.241949286] [test_controller_manager]:   imu_sensor_broadcaster/IMUSensorBroadcaster
+[1.131s] 1: [INFO] [1748974710.242029648] [test_controller_manager]:   joint_state_broadcaster/JointStateBroadcaster
+[1.132s] 1: [INFO] [1748974710.242088333] [test_controller_manager]:   joint_trajectory_controller/JointTrajectoryController
+[1.132s] 1: [INFO] [1748974710.242155507] [test_controller_manager]:   parallel_gripper_action_controller/GripperActionController
+[1.133s] 1: [INFO] [1748974710.242173523] [test_controller_manager]:   pose_broadcaster/PoseBroadcaster
+[1.133s] 1: [INFO] [1748974710.242185465] [test_controller_manager]:   position_controllers/GripperActionController
+[1.134s] 1: [INFO] [1748974710.242197373] [test_controller_manager]:   position_controllers/JointGroupPositionController
+[1.134s] 1: [INFO] [1748974710.242208914] [test_controller_manager]:   range_sensor_broadcaster/RangeSensorBroadcaster
+[1.135s] 1: [INFO] [1748974710.242221316] [test_controller_manager]:   simple_servo_controller/ServoController
+[1.135s] 1: [INFO] [1748974710.242233092] [test_controller_manager]:   tricycle_controller/TricycleController
+[1.135s] 1: [INFO] [1748974710.242244691] [test_controller_manager]:   velocity_controllers/JointGroupVelocityController
+[1.135s] 1: [INFO] [1748974710.242265642] [test_controller_manager]:   ackermann_steering_controller/AckermannSteeringController
+[1.136s] 1: [INFO] [1748974710.242277864] [test_controller_manager]:   admittance_controller/AdmittanceController
+[1.136s] 1: [INFO] [1748974710.242289444] [test_controller_manager]:   bicycle_steering_controller/BicycleSteeringController
+[1.136s] 1: [INFO] [1748974710.242301134] [test_controller_manager]:   diff_drive_controller/DiffDriveController
+[1.137s] 1: [INFO] [1748974710.242329484] [test_controller_manager]:   force_torque_sensor_broadcaster/ForceTorqueSensorBroadcaster
+[1.137s] 1: [INFO] [1748974710.242342143] [test_controller_manager]:   mecanum_drive_controller/MecanumDriveController
+[1.137s] 1: [INFO] [1748974710.242353939] [test_controller_manager]:   pid_controller/PidController
+[1.137s] 1: [INFO] [1748974710.242366602] [test_controller_manager]:   tricycle_steering_controller/TricycleSteeringController
+[1.138s] 1: /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/test/test_load_SimpleServoController.cpp:35: Failure
+[1.138s] 1: Expected: (cm.load_controller( "test_simple_servo_controller", "SimpleServoController/ServoController")) != (nullptr), actual: (nullptr) vs (nullptr)
+[1.138s] 1: 
+[1.139s] 1: [INFO] [1748974710.243610163] [test_controller_manager.pal_statistics]: Async messages lost 0
+[1.139s] 1: [INFO] [1748974710.243681487] [test_controller_manager.pal_statistics]: publish_async_failures_ 0
+[1.173s] 1: [  FAILED  ] TestLoadSimpleServoController.load_controller (257 ms)
+[1.176s] 1: [----------] 1 test from TestLoadSimpleServoController (257 ms total)
+[1.177s] 1: 
+[1.177s] 1: [----------] Global test environment tear-down
+[1.177s] 1: [==========] 1 test from 1 test suite ran. (257 ms total)
+[1.177s] 1: [  PASSED  ] 0 tests.
+[1.177s] 1: [  FAILED  ] 1 test, listed below:
+[1.187s] 1: [  FAILED  ] TestLoadSimpleServoController.load_controller
+[1.187s] 1: 
+[1.187s] 1:  1 FAILED TEST
+[1.298s] 1: -- run_test.py: return code 1
+[1.298s] 1: -- run_test.py: inject classname prefix into gtest result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml'
+[1.298s] 1: -- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/test_load_simple_servo_controller.gtest.xml'
+[1.353s] 1/5 Test #1: test_load_simple_servo_controller ...***Failed    0.86 sec
+[1.355s] test 2
+[1.355s]     Start 2: cppcheck
+[1.357s] 
+[1.357s] 2: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/cppcheck.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/jazzy/bin/ament_cppcheck" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/cppcheck.xunit.xml" "--include_dirs" "/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/include"
+[1.357s] 2: Working Directory: /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller
+[1.358s] 2: Test timeout computed to be: 300
+[1.617s] 2: -- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller':
+[1.623s] 2:  - /opt/ros/jazzy/bin/ament_cppcheck --xunit-file /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/cppcheck.xunit.xml --include_dirs /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller/include
+[2.513s] 2: cppcheck 2.13.0 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+[2.609s] 2: -- run_test.py: return code 0
+[2.615s] 2: -- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/cppcheck.xunit.xml'
+[2.667s] 2/5 Test #2: cppcheck ............................   Passed    1.31 sec
+[2.668s] test 3
+[2.668s]     Start 3: lint_cmake
+[2.669s] 
+[2.669s] 3: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/lint_cmake.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/jazzy/bin/ament_lint_cmake" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/lint_cmake.xunit.xml"
+[2.670s] 3: Working Directory: /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller
+[2.670s] 3: Test timeout computed to be: 60
+[3.031s] 3: -- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller':
+[3.031s] 3:  - /opt/ros/jazzy/bin/ament_lint_cmake --xunit-file /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/lint_cmake.xunit.xml
+[3.500s] 3: 
+[3.509s] 3: No problems found
+[3.581s] 3: -- run_test.py: return code 0
+[3.581s] 3: -- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/lint_cmake.xunit.xml'
+[3.630s] 3/5 Test #3: lint_cmake ..........................   Passed    0.96 sec
+[3.630s] test 4
+[3.631s]     Start 4: uncrustify
+[3.631s] 
+[3.631s] 4: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/jazzy/bin/ament_uncrustify" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml"
+[3.638s] 4: Working Directory: /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller
+[3.639s] 4: Test timeout computed to be: 60
+[3.936s] 4: -- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller':
+[3.941s] 4:  - /opt/ros/jazzy/bin/ament_uncrustify --xunit-file /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml
+[4.582s] 4: Code style divergence in file 'include/simple_servo_controller/ServoController.hpp':
+[4.588s] 4: 
+[4.590s] 4: --- include/simple_servo_controller/ServoController.hpp
+[4.590s] 4: +++ include/simple_servo_controller/ServoController.hpp.uncrustify
+[4.591s] 4: @@ -9,8 +9,10 @@
+[4.591s] 4: -namespace simple_servo_controller{
+[4.591s] 4: -    class ServoController : public controller_interface::ControllerInterface
+[4.604s] 4: -    {
+[4.604s] 4: -        public:
+[4.605s] 4: -            ServoController() : controller_interface::ControllerInterface() {}
+[4.605s] 4: -            controller_interface::CallbackReturn on_init() override;
+[4.605s] 4: -            controller_interface::InterfaceConfiguration command_interface_configuration() const override;
+[4.605s] 4: -            controller_interface::InterfaceConfiguration state_interface_configuration() const override;
+[4.611s] 4: +namespace simple_servo_controller
+[4.614s] 4: +{
+[4.615s] 4: +class ServoController : public controller_interface::ControllerInterface
+[4.623s] 4: +{
+[4.627s] 4: +public:
+[4.627s] 4: +  ServoController()
+[4.627s] 4: +  : controller_interface::ControllerInterface() {}
+[4.636s] 4: +  controller_interface::CallbackReturn on_init() override;
+[4.638s] 4: +  controller_interface::InterfaceConfiguration command_interface_configuration() const override;
+[4.638s] 4: +  controller_interface::InterfaceConfiguration state_interface_configuration() const override;
+[4.638s] 4: @@ -18,4 +20,9 @@
+[4.639s] 4: -            controller_interface::CallbackReturn on_configure(const rclcpp_lifecycle::State& privous_state) override;
+[4.639s] 4: -            controller_interface::CallbackReturn on_activate(const rclcpp_lifecycle::State& privous_state) override;
+[4.641s] 4: -            controller_interface::CallbackReturn on_deactivate(const rclcpp_lifecycle::State& privous_state) override;
+[4.642s] 4: -            controller_interface::return_type update(const rclcpp::Time& time, const rclcpp::Duration& period) override;
+[4.642s] 4: +  controller_interface::CallbackReturn on_configure(
+[4.643s] 4: +    const rclcpp_lifecycle::State & privous_state) override;
+[4.643s] 4: +  controller_interface::CallbackReturn on_activate(
+[4.644s] 4: +    const rclcpp_lifecycle::State & privous_state) override;
+[4.644s] 4: +  controller_interface::CallbackReturn on_deactivate(
+[4.644s] 4: +    const rclcpp_lifecycle::State & privous_state) override;
+[4.645s] 4: +  controller_interface::return_type update(
+[4.645s] 4: +    const rclcpp::Time & time,
+[4.647s] 4: +    const rclcpp::Duration & period) override;
+[4.648s] 4: @@ -23,6 +30,6 @@
+[4.648s] 4: -        private:
+[4.648s] 4: -           string jointName;
+[4.648s] 4: -           std::reference_wrapper<hardware_interface::LoanedCommandInterface> joint_pos_();
+[4.648s] 4: -            
+[4.649s] 4: -            
+[4.651s] 4: -    };
+[4.651s] 4: +private:
+[4.653s] 4: +  string jointName;
+[4.655s] 4: +  std::reference_wrapper<hardware_interface::LoanedCommandInterface> joint_pos_();
+[4.655s] 4: +
+[4.657s] 4: +
+[4.658s] 4: +};
+[4.658s] 4: 
+[4.659s] 4: Code style divergence in file 'src/ServoController.cpp':
+[4.659s] 4: 
+[4.659s] 4: --- src/ServoController.cpp
+[4.662s] 4: +++ src/ServoController.cpp.uncrustify
+[4.663s] 4: @@ -9,4 +9,5 @@
+[4.663s] 4: -namespace simple_servo_controller{
+[4.663s] 4: -    controller_interface::CallbackReturn ServoController::on_init()
+[4.663s] 4: -    {
+[4.663s] 4: -        controller_interface::ControllerInterface::on_init();
+[4.663s] 4: +namespace simple_servo_controller
+[4.664s] 4: +{
+[4.664s] 4: +controller_interface::CallbackReturn ServoController::on_init()
+[4.671s] 4: +{
+[4.674s] 4: +  controller_interface::ControllerInterface::on_init();
+[4.675s] 4: @@ -14,2 +15,2 @@
+[4.677s] 4: -        jointName = auto_declare<std::string>("joints", "servoJoint");
+[4.683s] 4: -       return controller_interface::CallbackReturn::SUCCESS;
+[4.683s] 4: +  jointName = auto_declare<std::string>("joints", "servoJoint");
+[4.683s] 4: +  return controller_interface::CallbackReturn::SUCCESS;
+[4.684s] 4: @@ -17,4 +18,5 @@
+[4.684s] 4: -    controller_interface::CallbackReturn ServoController::on_configure(const rclcpp_lifecycle::State& privous_state)
+[4.684s] 4: -    {
+[4.684s] 4: -        return controller_interface::CallbackReturn::SUCCESS;
+[4.684s] 4: -    }
+[4.685s] 4: +controller_interface::CallbackReturn ServoController::on_configure(
+[4.685s] 4: +  const rclcpp_lifecycle::State & privous_state)
+[4.685s] 4: +{
+[4.685s] 4: +  return controller_interface::CallbackReturn::SUCCESS;
+[4.685s] 4: +}
+[4.685s] 4: @@ -22,4 +24,5 @@
+[4.692s] 4: -    controller_interface::CallbackReturn ServoController::on_deactivate(const rclcpp_lifecycle::State& previous_state)
+[4.693s] 4: -    {
+[4.695s] 4: -        return controller_interface::CallbackReturn::SUCCESS;
+[4.695s] 4: -    }
+[4.695s] 4: +controller_interface::CallbackReturn ServoController::on_deactivate(
+[4.696s] 4: +  const rclcpp_lifecycle::State & previous_state)
+[4.696s] 4: +{
+[4.696s] 4: +  return controller_interface::CallbackReturn::SUCCESS;
+[4.696s] 4: +}
+[4.701s] 4: @@ -27,16 +30,18 @@
+[4.701s] 4: -    controller_interface::CallbackReturn ServoController::on_activate(const rclcpp_lifecycle::State &privous_state)
+[4.701s] 4: -    {
+[4.702s] 4: -        return controller_interface::CallbackReturn::SUCCESS;
+[4.702s] 4: -    }
+[4.702s] 4: -    controller_interface::InterfaceConfiguration ServoController::command_interface_configuration() const
+[4.702s] 4: -    {
+[4.702s] 4: -        controller_interface::InterfaceConfiguration conf;
+[4.704s] 4: -        conf.type = controller_interface::interface_configuration_type::INDIVIDUAL;
+[4.704s] 4: -        conf.names.reserve(1);
+[4.704s] 4: -        conf.names.push_back(jointName + "/position");
+[4.705s] 4: -        return conf;
+[4.705s] 4: -    }
+[4.705s] 4: -    controller_interface::InterfaceConfiguration ServoController::state_interface_configuration() const
+[4.705s] 4: -    {
+[4.705s] 4: -        return {};
+[4.706s] 4: -    }
+[4.709s] 4: +controller_interface::CallbackReturn ServoController::on_activate(
+[4.709s] 4: +  const rclcpp_lifecycle::State & privous_state)
+[4.712s] 4: +{
+[4.712s] 4: +  return controller_interface::CallbackReturn::SUCCESS;
+[4.712s] 4: +}
+[4.714s] 4: +controller_interface::InterfaceConfiguration ServoController::command_interface_configuration()
+[4.714s] 4: +const
+[4.716s] 4: +{
+[4.717s] 4: +  controller_interface::InterfaceConfiguration conf;
+[4.717s] 4: +  conf.type = controller_interface::interface_configuration_type::INDIVIDUAL;
+[4.717s] 4: +  conf.names.reserve(1);
+[4.720s] 4: +  conf.names.push_back(jointName + "/position");
+[4.720s] 4: +  return conf;
+[4.723s] 4: +}
+[4.723s] 4: +controller_interface::InterfaceConfiguration ServoController::state_interface_configuration() const
+[4.723s] 4: +{
+[4.724s] 4: +  return {};
+[4.724s] 4: +}
+[4.724s] 4: @@ -45,4 +50,5 @@
+[4.725s] 4: -    controller_interface::return_type ServoController::update(const rclcpp::Time& time, const rclcpp::Duration& period) 
+[4.725s] 4: -    {
+[4.725s] 4: -        for(double i = 0; i < 180; i++)
+[4.726s] 4: -        {
+[4.726s] 4: +controller_interface::return_type ServoController::update(
+[4.726s] 4: +  const rclcpp::Time & time,
+[4.726s] 4: +  const rclcpp::Duration & period)
+[4.726s] 4: +{
+[4.726s] 4: +  for(double i = 0; i < 180; i++) {
+[4.727s] 4: @@ -50,6 +56,5 @@
+[4.727s] 4: -            joint_pos_().get().set_value(i);
+[4.727s] 4: -            rclcpp::sleep_for(chrono::microseconds(200));
+[4.727s] 4: -            RCLCPP_INFO(get_node()->get_logger(), "Current angle: %i", i);
+[4.734s] 4: -        }   
+[4.734s] 4: -        for(double i = 180; i > 0; i--)
+[4.734s] 4: -        {
+[4.735s] 4: +    joint_pos_().get().set_value(i);
+[4.735s] 4: +    rclcpp::sleep_for(chrono::microseconds(200));
+[4.736s] 4: +    RCLCPP_INFO(get_node()->get_logger(), "Current angle: %i", i);
+[4.736s] 4: +  }
+[4.736s] 4: +  for(double i = 180; i > 0; i--) {
+[4.736s] 4: @@ -57,5 +62,5 @@
+[4.736s] 4: -            joint_pos_().get().set_value(i);
+[4.739s] 4: -            rclcpp::sleep_for(chrono::microseconds(200));
+[4.739s] 4: -            RCLCPP_INFO(get_node()->get_logger(), "Current angle: %i", i);
+[4.739s] 4: -        }   
+[4.739s] 4: -    }
+[4.740s] 4: +    joint_pos_().get().set_value(i);
+[4.740s] 4: +    rclcpp::sleep_for(chrono::microseconds(200));
+[4.740s] 4: +    RCLCPP_INFO(get_node()->get_logger(), "Current angle: %i", i);
+[4.740s] 4: +  }
+[4.745s] 4: +}
+[4.745s] 4: @@ -64 +69,2 @@
+[4.746s] 4: -PLUGINLIB_EXPORT_CLASS(simple_servo_controller::ServoController, controller_interface::ControllerInterface);
+[4.746s] 4: +PLUGINLIB_EXPORT_CLASS(simple_servo_controller::ServoController,
+[4.749s] 4: +  controller_interface::ControllerInterface);
+[4.749s] 4: 
+[4.752s] 4: Code style divergence in file 'test/test_load_SimpleServoController.cpp':
+[4.752s] 4: 
+[4.753s] 4: --- test/test_load_SimpleServoController.cpp
+[4.755s] 4: +++ test/test_load_SimpleServoController.cpp.uncrustify
+[4.755s] 4: @@ -34 +34 @@
+[4.756s] 4: - 
+[4.756s] 4: +
+[4.756s] 4: @@ -41 +41 @@
+[4.757s] 4: -}
+[4.761s] 4: +}
+[4.761s] 4: 
+[4.761s] 4: 3 files with code style divergence
+[4.762s] 4: -- run_test.py: return code 1
+[4.762s] 4: -- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/uncrustify.xunit.xml'
+[4.762s] 4/5 Test #4: uncrustify ..........................***Failed    1.06 sec
+[4.762s] test 5
+[4.762s]     Start 5: xmllint
+[4.766s] 
+[4.768s] 5: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/xmllint.xunit.xml" "--package-name" "simple_servo_controller" "--output-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/ament_xmllint/xmllint.txt" "--command" "/opt/ros/jazzy/bin/ament_xmllint" "--xunit-file" "/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/xmllint.xunit.xml"
+[4.768s] 5: Working Directory: /home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller
+[4.768s] 5: Test timeout computed to be: 60
+[4.997s] 5: -- run_test.py: invoking following command in '/home/shourya_srivastava/Documents/ros2_ws/src/ros2_control_learn/simple_servo_controller':
+[4.997s] 5:  - /opt/ros/jazzy/bin/ament_xmllint --xunit-file /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/xmllint.xunit.xml
+[6.350s] 5: File 'SimpleServoController.xml' is valid
+[6.350s] 5: 
+[6.351s] 5: File 'package.xml' is valid
+[6.352s] 5: 
+[6.352s] 5: No problems found
+[6.416s] 5: -- run_test.py: return code 0
+[6.417s] 5: -- run_test.py: verify result file '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/test_results/simple_servo_controller/xmllint.xunit.xml'
+[6.461s] 5/5 Test #5: xmllint .............................   Passed    1.77 sec
+[6.462s] 
+[6.462s] 60% tests passed[0;0m, [0;31m2 tests failed[0;0m out of 5
+[6.462s] 
+[6.463s] Label Time Summary:
+[6.467s] cppcheck      =   1.31 sec*proc (1 test)
+[6.468s] gmock         =   0.86 sec*proc (1 test)
+[6.468s] lint_cmake    =   0.96 sec*proc (1 test)
+[6.470s] linter        =   5.10 sec*proc (4 tests)
+[6.471s] uncrustify    =   1.06 sec*proc (1 test)
+[6.471s] xmllint       =   1.77 sec*proc (1 test)
+[6.472s] 
+[6.472s] Total Test time (real) =   5.98 sec
+[6.472s] 
+[6.473s] The following tests FAILED:
+[6.473s] Errors while running CTest
+[6.474s] Output from these tests are in: /home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller/Testing/Temporary/LastTest.log
+[6.474s] Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+[6.474s] 	[0;31m  1 - test_load_simple_servo_controller (Failed)[0;0m
+[6.474s] 	[0;31m  4 - uncrustify (Failed)[0;0m
+[6.480s] Invoked command in '/home/shourya_srivastava/Documents/ros2_ws/build/simple_servo_controller' returned '8': /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
